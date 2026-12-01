@@ -23,7 +23,7 @@ class Component extends DCLogic {
   tween(a, b) {
     if (this.raf) cancelAnimationFrame(this.raf);
     if (a === b) return;
-    const d = Number(this.props.dur) || 900, t0 = performance.now();
+    const d = Number(this.props.dur) || 1500, t0 = performance.now();
     const step = (t) => { const k = Math.min(1, (t - t0) / d), e = 1 - Math.pow(1 - k, 3); this.setState({ shown:a + (b - a) * e }); if (k < 1) this.raf = requestAnimationFrame(step); else this.raf = null; };
     this.raf = requestAnimationFrame(step);
   }

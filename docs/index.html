@@ -412,7 +412,7 @@ html,body{margin:0;height:100%;background:#0d0408}
 .k-info .trail-base{stroke-dasharray:10 7;stroke-width:3.5}
 .k-sec .trail-base{stroke-width:6.5}
 .k-reg .trail-base{stroke-dasharray:2 7;stroke-width:3.2}
-.trail-flow{fill:none;stroke:var(--c2);stroke-width:2.4;stroke-linecap:round;stroke-dasharray:1 15;animation:flow .9s linear infinite}
+.trail-flow{fill:none;stroke:var(--c2);stroke-width:2.4;stroke-linecap:round;stroke-dasharray:1 15;animation:flow 1.8s linear infinite}
 .k-sec .trail-flow{stroke:#6b4a08;stroke-dasharray:none;stroke-width:1.6;animation:none}
 @keyframes flow{to{stroke-dashoffset:-16}}
 .trail-arrow{fill:var(--c);stroke:#18090F;stroke-width:1.4;stroke-linejoin:round}
@@ -429,7 +429,15 @@ html,body{margin:0;height:100%;background:#0d0408}
 .mv-sym{width:26px;height:26px;flex:none;filter:drop-shadow(0 0 6px var(--c))}
 .mv-sym svg{width:100%;height:100%;display:block}
 .mv-lbl{padding:4px 8px;border-radius:10px;font:800 12px/1 'Inter',sans-serif;font-variant-numeric:tabular-nums;background:rgba(10,3,6,.9);box-shadow:inset 0 0 0 1px var(--c);color:#fff;white-space:nowrap}
-.piece{position:absolute;width:30px;height:35px;z-index:7;pointer-events:none;transition:left .42s cubic-bezier(.3,1.25,.5,1),top .42s cubic-bezier(.3,1.25,.5,1);filter:drop-shadow(0 5px 4px rgba(0,0,0,.7))}
+.piece{position:absolute;width:52px;height:62px;z-index:12;pointer-events:none;transition:left .7s cubic-bezier(.3,1.2,.5,1),top .7s cubic-bezier(.3,1.2,.5,1)}
+.piece-disc{position:absolute;left:8px;right:8px;bottom:0;height:14px;border-radius:50%;background:var(--pc);box-shadow:0 0 0 2px #fff,0 0 14px 3px var(--pc),0 5px 8px rgba(0,0,0,.85)}
+.piece-medal{position:absolute;left:3px;top:0;width:46px;height:46px;border-radius:50%;background:radial-gradient(circle at 45% 38%,#4a1226 0%,#1a0509 68%);box-shadow:0 0 0 3px var(--pc),0 0 0 4.5px #fff,0 0 18px 4px var(--pc),0 6px 10px rgba(0,0,0,.8)}
+.piece-fig{position:absolute;left:9px;top:1px;width:34px;height:42px;filter:drop-shadow(0 0 1px #fff) drop-shadow(0 2px 2px rgba(0,0,0,.9))}
+.piece-tag{position:absolute;right:-5px;top:-6px;width:21px;height:21px;border-radius:50%;display:grid;place-items:center;font:800 11.5px/1 'Inter',sans-serif;background:var(--pc);color:#18090F;box-shadow:0 0 0 2px #fff,0 2px 6px rgba(0,0,0,.7)}
+.tap-next{align-self:flex-start;display:inline-flex;align-items:center;gap:10px;margin-top:6px;padding:13px 20px 13px 24px;font-size:14px;letter-spacing:.12em;animation:enterGlow 2.2s ease-in-out infinite}
+.tap-next svg{width:18px;height:18px}
+.ic-tok{position:relative}
+.pc-badge{position:absolute;right:-5px;top:-4px;width:18px;height:18px;border-radius:50%;display:grid;place-items:center;font:800 10px/1 'Inter',sans-serif;color:#18090F;box-shadow:0 0 0 2px #fff}
 .center{position:absolute;left:162px;top:162px;width:536px;height:536px;display:flex;flex-direction:column;padding:12px 18px 12px;gap:8px;transition:filter .45s;z-index:6}
 .cp-watermark{position:absolute;left:50%;top:50%;width:330px;height:380px;margin:-190px 0 0 -165px;opacity:.07;pointer-events:none}
 .cp-top{position:relative;display:flex;align-items:center;justify-content:space-between}
@@ -563,11 +571,11 @@ html,body{margin:0;height:100%;background:#0d0408}
 .vi-shelf{position:absolute;left:50px;right:50px;height:6px;border-radius:3px;background:linear-gradient(90deg,#8d6419,#f3d77a,#8d6419)}
 .vi-stack{position:absolute;left:50%;bottom:92px;display:flex;gap:10px;transform:translateX(-50%)}
 .vi-stack i{display:block;width:44px;border-radius:4px;background:repeating-linear-gradient(180deg,#f7e19a 0 5px,#b8892a 5px 7px);box-shadow:0 0 12px rgba(243,215,122,.5);height:0;transition:height .9s cubic-bezier(.3,1.2,.5,1)}
-.vault-door{position:absolute;left:16px;top:16px;width:428px;height:428px;transform-origin:2% 50%;transform:perspective(1600px) rotateY(-102deg);transition:transform 1.4s cubic-bezier(.65,0,.3,1);filter:drop-shadow(14px 20px 22px rgba(0,0,0,.65))}
+.vault-door{position:absolute;left:16px;top:16px;width:428px;height:428px;transform-origin:2% 50%;transform:perspective(1600px) rotateY(-102deg);transition:transform 1.9s cubic-bezier(.65,0,.3,1);filter:drop-shadow(14px 20px 22px rgba(0,0,0,.65))}
 .vault-door svg{width:100%;height:100%;display:block;overflow:visible}
 .v-wheel,.v-ring,.v-bolt{transform-box:view-box;transform-origin:214px 214px}
-.v-wheel{transition:transform 1.3s cubic-bezier(.5,0,.3,1)}
-.v-ring{transition:transform 1.3s cubic-bezier(.5,0,.3,1)}
+.v-wheel{transition:transform 1.8s cubic-bezier(.5,0,.3,1)}
+.v-ring{transition:transform 1.8s cubic-bezier(.5,0,.3,1)}
 .v-bolt{transition:transform .5s cubic-bezier(.3,1.5,.5,1)}
 .v-bolt.vb-n{transform:translateY(26px)}.v-bolt.vb-s{transform:translateY(-26px)}.v-bolt.vb-e{transform:translateX(-26px)}.v-bolt.vb-w{transform:translateX(26px)}
 .vault-ov.closed .vault-door{transform:perspective(1600px) rotateY(0deg)}
@@ -578,11 +586,11 @@ html,body{margin:0;height:100%;background:#0d0408}
 .vcoin{position:absolute;left:320px;top:314px;display:flex;align-items:center;gap:6px;margin:-17px 0 0 -17px;opacity:0}
 .vcoin>span{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:800 17px/1 'Inter',sans-serif;color:#fff;background:radial-gradient(circle at 35% 30%,#6ff0a9,#1f9d5c 60%,#0d5a33);box-shadow:0 0 0 2px #bff5d6,0 0 18px rgba(47,191,113,.8)}
 .vcoin>b{padding:4px 8px;border-radius:10px;font:800 13px/1 'Inter',sans-serif;background:rgba(10,3,6,.9);box-shadow:inset 0 0 0 1px #2fbf71;color:#fff;white-space:nowrap}
-.vcoin.in{animation:coinIn 1.3s cubic-bezier(.4,.1,.3,1) both}
+.vcoin.in{animation:coinIn 2.1s cubic-bezier(.4,.1,.3,1) both}
 @keyframes coinIn{0%{opacity:0;transform:translate(-300px,var(--sy)) scale(.7)}15%{opacity:1}55%{transform:translate(-120px,calc(var(--sy) * .4 - 70px)) scale(1)}90%{opacity:1}100%{opacity:0;transform:translate(0,0) scale(.5)}}
-.vcoin.out{animation:coinOut 1.5s cubic-bezier(.5,0,.4,1) both}
+.vcoin.out{animation:coinOut 2.3s cubic-bezier(.5,0,.4,1) both}
 @keyframes coinOut{0%{opacity:0;transform:translate(0,0) scale(.5)}12%{opacity:1}100%{opacity:0;transform:translate(320px,var(--sy)) scale(1)}}
-.vcoin.back{animation:coinBack 1.5s cubic-bezier(.5,0,.4,1) both}
+.vcoin.back{animation:coinBack 2.3s cubic-bezier(.5,0,.4,1) both}
 @keyframes coinBack{0%{opacity:0;transform:translate(0,0) scale(.5)}12%{opacity:1}100%{opacity:0;transform:translate(-300px,var(--sy)) scale(1)}}
 .vcoin.back>span{background:radial-gradient(circle at 35% 30%,#a8d0ff,#2d7be0 60%,#123f7a);box-shadow:0 0 0 2px #d4e8ff,0 0 18px rgba(79,163,255,.8)}
 .vcoin.back>b{box-shadow:inset 0 0 0 1px #4fa3ff}
@@ -1081,7 +1089,7 @@ html,body{margin:0;height:100%;background:#0d0408}
 <div class="intro-menu">
 <button class="btn btn-gold btn-xl enter-btn" onClick="{{ startGame }}">Enter the Market</button>
 <div class="intro-sub">
-<button class="btn btn-ghost" onClick="{{ startDemo }}">Gallery Demo Mode · 3 min</button>
+<button class="btn btn-ghost" onClick="{{ startDemo }}">Gallery Demo Mode</button>
 <button class="btn btn-ghost" onClick="{{ openExplore }}">Explore Institutions</button>
 <button class="btn btn-ghost" onClick="{{ openReality }}">Reality Check</button>
 </div>
@@ -1365,7 +1373,7 @@ html,body{margin:0;height:100%;background:#0d0408}
 </sc-if>
 </div>
 </div>
-<div class="br-progress"><i style="{{ br.barStyle }}" key="{{ br.key }}"></i></div>
+<sc-if value="{{ br.showBar }}"><div class="br-progress"><i style="{{ br.barStyle }}" key="{{ br.key }}"></i></div></sc-if>
 <div class="br-ctl">
 <button class="btn btn-ghost" onClick="{{ br.back }}" disabled="{{ br.first }}">Back</button>
 <div class="br-dots" aria-hidden="true"><sc-for list="{{ br.dots }}" as="d" hint-placeholder-count="3"><i class="{{ d.cls }}"></i></sc-for></div>
@@ -1472,7 +1480,7 @@ html,body{margin:0;height:100%;background:#0d0408}
 <sc-for list="{{ bd.regLines }}" as="rl" hint-placeholder-count="0"><path class="reg-line" d="{{ rl.d }}"></path></sc-for>
 </svg>
 <sc-for list="{{ bd.pieces }}" as="p" hint-placeholder-count="0">
-<div class="piece art" style="{{ p.style }}"><dc-import name="Token" kind="{{ p.token }}" hint-size="100%,100%"></dc-import></div>
+<div class="piece" style="{{ p.style }}"><span class="piece-disc"></span><span class="piece-medal"></span><span class="piece-fig art"><dc-import name="Token" kind="{{ p.token }}" hint-size="100%,100%"></dc-import></span><span class="piece-tag">{{ p.initial }}</span></div>
 </sc-for>
 <div class="center">
 <svg class="cp-watermark" viewBox="0 0 120 140" aria-hidden="true"><path d="M38 31 H82 L79 22 H41 Z M41 22 L44 7 L52 17 L60 3 L68 17 L76 7 L79 22 Z" fill="#e8c96a"></path><path d="M60 35 C74 40 90 40 100 36 L100 78 C100 106 84 124 60 134 C36 124 20 106 20 78 L20 36 C30 40 46 40 60 35 Z" fill="none" stroke="#e8c96a" stroke-width="4"></path><text x="60" y="98" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="46" font-weight="800" fill="#e8c96a">₹</text></svg>
@@ -1500,6 +1508,7 @@ html,body{margin:0;height:100%;background:#0d0408}
 <h3 class="cp-capt">{{ cp.capTitle }}</h3>
 <p class="cp-capx">{{ cp.capText }}</p>
 <div class="cp-flows"><sc-for list="{{ cp.flows }}" as="f" hint-placeholder-count="0"><span class="flow-chip k-{{ f.kind }}"><i></i>{{ f.label }}</span></sc-for></div>
+<sc-if value="{{ cp.tap }}"><button class="btn btn-gold tap-next" onClick="{{ cp.tap.act }}" aria-label="{{ cp.tap.aria }}"><span>{{ cp.tap.label }}</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4 L13 10 L7 16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></button></sc-if>
 </div>
 </div>
 </sc-if>
@@ -1565,7 +1574,7 @@ html,body{margin:0;height:100%;background:#0d0408}
 <sc-for list="{{ dash.cards }}" as="c" hint-placeholder-count="3">
 <div class="icard {{ c.cls }}" style="{{ c.vars }}" key="{{ c.key }}">
 <div class="ic-row1">
-<span class="ic-tok art"><dc-import name="Token" kind="{{ c.token }}" hint-size="100%,100%"></dc-import></span>
+<span class="ic-tok art"><dc-import name="Token" kind="{{ c.token }}" hint-size="100%,100%"></dc-import><span class="pc-badge" style="{{ c.pcStyle }}">{{ c.initial }}</span></span>
 <div class="ic-id">
 <div class="ic-name">{{ c.name }}</div>
 <div class="ic-house"><span class="ic-crest art"><dc-import name="Crest" kind="{{ c.house }}" hint-size="100%,100%"></dc-import></span><b>{{ c.houseName }}</b><span class="muted">₹{{ c.priceFmt }} × {{ c.lot }} shares per lot</span></div>
@@ -2157,6 +2166,7 @@ html,body{margin:0;height:100%;background:#0d0408}
 <div class="set-row"><label for="volSfx">Sound effects</label><input id="volSfx" type="range" min="0" max="100" step="1" value="{{ vol.sfx }}" onChange="{{ vol.onSfx }}"><span class="tab">{{ vol.sfx }}</span></div>
 <div class="set-row"><span>Sound</span><button class="btn btn-ghost" onClick="{{ toggleMute }}" aria-pressed="{{ muted }}">{{ muteLabel }}</button></div>
 <div class="set-row"><span>Reduced motion</span><button class="btn btn-ghost" onClick="{{ toggleRM }}" aria-pressed="{{ rmOn }}">{{ rmLabel }}</button></div>
+<div class="set-row"><span>Money trail</span><button class="btn btn-ghost" onClick="{{ toggleAutoPlay }}" aria-pressed="{{ autoPlayOn }}">{{ autoPlayLabel }}</button></div>
 <sc-if value="{{ noAudio }}"><p class="set-note">Web Audio is not available in this browser, so the game runs silently.</p></sc-if>
 <p class="set-note">Settings persist for this session. Every sound is synthesised live in your browser; no audio files are loaded.</p>
 </div>
@@ -2680,6 +2690,7 @@ const mkParticles = (n) => { const a = []; for (let i = 0; i < n; i++) { const w
   a.push({ s:'left:' + (Math.random() * 100).toFixed(1) + '%;width:' + w + 'px;height:' + w + 'px;animation-duration:' + (9 + Math.random() * 10).toFixed(1) + 's;animation-delay:-' + (Math.random() * 16).toFixed(1) + 's;--dx:' + Math.round(Math.random() * 120 - 60) + 'px' }); } return a; };
 const OUT = { full:{ title:'Golden Triumph', sub:'Full allotment', short:'Full', cls:'o-full', sfx:'triumph' }, partial:{ title:'The Balanced Verdict', sub:'Partial allotment', short:'Partial', cls:'o-partial', sfx:'balanced' }, none:{ title:'Capital Preserved', sub:'No allotment', short:'None', cls:'o-none', sfx:'calm' } };
 const ACTION_OF = { apply:1, applyTrail:1, applyDone:1, blockReq:2, mandate:2, blockTrail:2, vault:2, blockConfirm:2, blockDone:2, revealTrail:3, allotTrail:3, revealDone:3, settleTrail:4, settleVault:4, settle2:4, done:4 };
+const PCOL = ['#ff6b8a','#4fc3ff','#7ff0b2','#ffd34d','#d2b4ff'];
 const DECKS = [ { key:'inner', who:'chancellor', name:'The Inner Circle' }, { key:'shock', who:'knight', name:'Market Shock' }, { key:'edge', who:'scholar', name:'The Edge' }, { key:'verdict', who:'keeper', name:'The Verdict' } ];
 
 class Component extends DCLogic {
@@ -2693,17 +2704,17 @@ class Component extends DCLogic {
     if (saved.vol) this.snd.vol = { ...this.snd.vol, ...saved.vol };
     this.snd.muted = !!saved.muted;
     this.state = { phase:'launch', trans:'', scale:1, rm, rc:saved.rc || {}, src:saved.src || {}, fee:saved.fee || {}, files:{}, vol:{ ...this.snd.vol }, muted:this.snd.muted, noAudio:false, settings:false,
-      introCls:'run', introSkippable:true, introSeen:false, realityFrom:'intro', stepKey:0, ...this.gameKeys() };
+      introCls:'run', introSkippable:true, introSeen:false, realityFrom:'intro', stepKey:0, autoPlay:!!saved.autoPlay, ...this.gameKeys() };
     try { if (window.__ipoTest) window.__ipoTest.game = this; } catch (e) {}
   }
   gameKeys() { return { demo:false, auto:false, paused:false, count:3, players:[0,1,2,3,4].map(newPlayer), regErr:{}, exTurn:0, hover:'aureon', spot:null, br:0, brKey:0, bellNum:'', bellKey:0, bellCls:'count',
     stage:'apply', seqActive:false, step:null, focus:[], support:[], trails:[], history:[], tok:1, visited:[1], regOn:false, regAuto:false, regNote:'', boardEnter:false, open:{}, flash:0,
-    closed:false, processing:false, released:false, ov:{}, revealed:{}, opening:{}, vdFocus:null, vdFirst:false, edgeIdx:0 }; }
+    closed:false, processing:false, released:false, ov:{}, revealed:{}, opening:{}, vdFocus:null, vdFirst:false, edgeIdx:0, stepWait:false, stepN:0, stepOf:0 }; }
   /* ---- lifecycle ---- */
   componentDidMount() { this.onResize = () => { const w = window.innerWidth, h = window.innerHeight, s = Math.min(w / 1600, h / 900); this.setState({ scale: s > 0 ? s : 1, portrait: h > w && w < 820 }); }; window.addEventListener('resize', this.onResize); window.addEventListener('orientationchange', this.onResize); this.onResize(); }
   componentWillUnmount() { window.removeEventListener('resize', this.onResize); window.removeEventListener('orientationchange', this.onResize); this.clearTimers(); this.tms.forEach(id => clearTimeout(id)); this.tms.clear(); this.snd.close(); Object.values(this.state.files || {}).forEach(f => { try { URL.revokeObjectURL(f.url); } catch (e) {} }); }
   load() { try { return JSON.parse(window.localStorage.getItem('ipoMonopoly.v1') || 'null'); } catch (e) { return null; } }
-  save() { try { const s = this.state; window.localStorage.setItem('ipoMonopoly.v1', JSON.stringify({ vol:s.vol, muted:s.muted, rc:s.rc, src:s.src, fee:s.fee })); } catch (e) {} }
+  save() { try { const s = this.state; window.localStorage.setItem('ipoMonopoly.v1', JSON.stringify({ vol:s.vol, muted:s.muted, rc:s.rc, src:s.src, fee:s.fee, autoPlay:s.autoPlay })); } catch (e) {} }
   /* ---- timers: plain + pausable ---- */
   tm(fn, ms) { const id = setTimeout(() => { this.tms.delete(id); fn(); }, ms); this.tms.add(id); return id; }
   later(fn, ms) { const id = ++this.pid, t = { fn, rem:ms, start:Date.now(), h:null }; this.pts.set(id, t);
@@ -2713,9 +2724,12 @@ class Component extends DCLogic {
   resumeTimers() { this.pts.forEach((t, id) => { if (!t.h) { t.start = Date.now(); t.h = setTimeout(() => { this.pts.delete(id); t.fn(); }, t.rem); } }); }
   clearTimers() { this.pts.forEach(t => clearTimeout(t.h)); this.pts.clear(); this.seq = null; this.autoFn = null; this.autoId = null; }
   isAuto() { return this.state.demo || this.state.auto; }
-  k() { return this.isAuto() ? 0.72 : 1; }
-  autoDo(fn, ms) { if (!this.isAuto()) return; if (this.autoId) this.cancel(this.autoId); this.autoFn = fn; this.autoId = this.later(() => { this.autoId = null; const f = this.autoFn; this.autoFn = null; if (f) f(); }, ms * this.k()); }
-  demoNext() { if (this.seq) return this.skipSeq(); const v = this.state.ov.vault; if (v && !v.done) return this.vaultSkip();
+  k() { return this.state.autoPlay ? 1.4 : 1; }
+  autoDo(fn, ms, force) { if (!this.isAuto()) return; if (this.autoId) this.cancel(this.autoId); this.autoId = null; this.autoFn = fn;
+    if (force || this.state.autoPlay) this.autoId = this.later(() => { this.autoId = null; const f = this.autoFn; this.autoFn = null; if (f) f(); }, ms * (force ? 1 : this.k())); }
+  toggleAutoPlay() { const on = !this.state.autoPlay; this.setState({ autoPlay:on }); this.save(); this.sfx('click');
+    if (on && this.seq && this.seq.waiting) this.tapNext(true); else if (on && this.autoFn && !this.autoId) { const f = this.autoFn; this.autoFn = null; f(); } }
+  demoNext() { if (this.seq) return this.seq.waiting ? this.tapNext(true) : this.skipSeq(); const v = this.state.ov.vault; if (v && !v.done) return this.vaultSkip();
     if (this.autoFn) { this.cancel(this.autoId); this.autoId = null; const f = this.autoFn; this.autoFn = null; f(); } }
   sfx(n, a) { this.snd.sfx(n, a); }
   b(name) { return this.h[name] || (this.h[name] = (...args) => this[name](...args)); }
@@ -2740,7 +2754,7 @@ class Component extends DCLogic {
       this.snd.setMood('entrance'); const q = o.quick ? .5 : 1;
       this.later(() => this.sfx('whoosh'), 1900 * q); this.later(() => this.sfx('impact'), 4100 * q); this.later(() => this.sfx('shimmer'), 5100 * q);
       [6000,6350,6700,7050].forEach((t, i) => this.later(() => this.sfx('chime', i * 2), t * q));
-      this.later(() => { this.setState({ introSkippable:false, introSeen:true }); this.snd.setMood('menu'); if (o.quick) this.autoDo(() => this.go('exchange'), 900); }, 7700 * q);
+      this.later(() => { this.setState({ introSkippable:false, introSeen:true }); this.snd.setMood('menu'); if (o.quick) this.autoDo(() => this.go('exchange'), 900, true); }, 7700 * q);
     } else if (phase === 'register') { this.snd.setMood('register'); }
     else if (phase === 'exchange') { this.snd.setMood('exchange'); const idx = this.active().findIndex(p => !p.house); this.setState({ exTurn:idx < 0 ? 0 : idx, spot:null }); this.autoDo(() => this.go('briefing'), 6500); }
     else if (phase === 'briefing') { this.snd.setMood('briefing'); this.setState({ br:0, brKey:this.state.brKey + 1 }); this.schedBr(); }
@@ -2757,7 +2771,7 @@ class Component extends DCLogic {
   /* ---- launch & menu ---- */
   launch() { const ok = this.snd.init(); this.snd.apply(); this.setState({ noAudio:!ok }); this.enter('intro'); }
   launchSilent() { const ok = this.snd.init(); this.snd.muted = true; this.snd.apply(); this.setState({ noAudio:!ok, muted:true }); this.enter('intro'); }
-  skipIntro() { this.clearTimers(); this.setState({ introCls:'done', introSkippable:false, introSeen:true }); this.snd.setMood('menu'); if (this.isAuto()) this.autoDo(() => this.go('exchange'), 700); }
+  skipIntro() { this.clearTimers(); this.setState({ introCls:'done', introSkippable:false, introSeen:true }); this.snd.setMood('menu'); if (this.isAuto()) this.autoDo(() => this.go('exchange'), 700, true); }
   startGame() { this.clearTimers(); this.setState({ ...this.gameKeys() }); this.plan = null; this.go('register'); }
   startDemo() { this.clearTimers(); const ps = [0,1,2,3,4].map(newPlayer);
     DEMO_PLAYERS.forEach((d, i) => { ps[i] = { ...ps[i], name:d.name, token:d.token, house:d.house, member:true, lots:d.lots }; });
@@ -2795,7 +2809,7 @@ class Component extends DCLogic {
   spotDone() { if (this.spotTimer) { this.cancel(this.spotTimer); this.spotTimer = null; } if (!this.state.spot) return; const idx = this.active().findIndex(p => !p.house); this.setState({ spot:null, exTurn:idx < 0 ? this.state.exTurn : idx }); if (idx < 0) this.sfx('shimmer'); }
   proceedEx() { if (!this.active().every(p => p.house)) return; this.go('briefing'); }
   /* ---- briefing ---- */
-  schedBr() { if (this.brTimer) this.cancel(this.brTimer); this.brTimer = this.later(() => this.brNext(), this.isAuto() ? 3400 : 5600); }
+  schedBr() { if (this.brTimer) this.cancel(this.brTimer); this.brTimer = null; if (!(this.isAuto() && this.state.autoPlay)) return; this.brTimer = this.later(() => this.brNext(), 6000); }
   brNext() { if (this.state.br < 2) { this.setState({ br:this.state.br + 1, brKey:this.state.brKey + 1 }); this.sfx('parchment'); this.schedBr(); } else this.go('bell'); }
   brBack() { if (this.state.br > 0) { this.setState({ br:this.state.br - 1, brKey:this.state.brKey + 1 }); this.sfx('parchment'); this.schedBr(); } }
   brSkip() { this.go('bell'); }
@@ -2808,15 +2822,18 @@ class Component extends DCLogic {
       const ps = this.state.players.map((p, i) => { if (i >= this.state.count) return p; const keep = { id:p.id, idx:p.idx, name:p.name, token:p.token, house:p.house, member:true };
         return { ...newPlayer(i), ...keep, lots:this.plan && this.plan[p.id] ? this.plan[p.id].lots : 2 }; });
       this.setState({ ...base, players:ps, tok:1, visited:[1], history:[], closed:false, processing:false, released:false, revealed:{}, open:{} });
-      if (this.isAuto()) this.autoDo(() => { this.allP(FIN.confirm); this.sfx('chime'); this.autoDo(() => this.submitApps(), 1700); }, 2600);
+      if (this.isAuto()) this.autoDo(() => { this.allP(FIN.confirm); this.sfx('chime'); this.autoDo(() => this.submitApps(), 1700); }, 2600, true);
     } else { this.setState(base); this.later(() => this.beginSettle(), 900); }
   }
   mkTrail(kind, from, to, labels, dir) { const g = trailGeom(from, to, kind === 'info' ? 142 : 156, dir), id = 't' + (++this.tid);
-    const dur = Math.max(2.4, Math.min(5, g.len / 170)); const ls = labels && labels.length ? labels : [''];
-    return { id, kind, d:g.d, arrow:g.arrow, sx:g.sx, sy:g.sy, movers:ls.map((lb, i) => ({ kind, label:lb, key:id + 'm' + i, style:"offset-path:path('" + g.d + "');animation-duration:" + dur.toFixed(2) + 's;animation-delay:' + (i * .6).toFixed(2) + 's' })) }; }
+    const dur = Math.max(4.6, Math.min(9.5, g.len / 85)); const ls = labels && labels.length ? labels : [''];
+    return { id, kind, d:g.d, arrow:g.arrow, sx:g.sx, sy:g.sy, movers:ls.map((lb, i) => ({ kind, label:lb, key:id + 'm' + i, style:"offset-path:path('" + g.d + "');animation-duration:" + dur.toFixed(2) + 's;animation-delay:' + (i * dur / ls.length).toFixed(2) + 's' })) }; }
   runSeq(name, make, done) { if (this.seq) this.cancel(this.seq.timer); this.lastSeq = { name, make }; this.seq = { name, steps:make(), i:-1, done:done || null, timer:null };
     this.setState({ seqActive:true }); this.nextStep(); }
-  nextStep() { const q = this.seq; if (!q) return; q.i++; if (q.i >= q.steps.length) return this.finishSeq(); const s = q.steps[q.i]; this.applyStep(s); q.timer = this.later(() => this.nextStep(), (s.dur || 6000) * this.k()); }
+  nextStep() { const q = this.seq; if (!q) return; q.i++; if (q.i >= q.steps.length) return this.finishSeq(); const s = q.steps[q.i]; this.applyStep(s);
+    if (this.state.autoPlay) { q.waiting = false; q.timer = this.later(() => this.nextStep(), (s.dur || 6000) * this.k()); this.setState({ stepWait:false, stepN:q.i + 1, stepOf:q.steps.length }); }
+    else { q.waiting = true; q.readyAt = Date.now() + 900; this.setState({ stepWait:true, stepN:q.i + 1, stepOf:q.steps.length }); } }
+  tapNext(force) { const q = this.seq; if (!q || !q.waiting) return; if (!force && Date.now() < q.readyAt) return; q.waiting = false; this.setState({ stepWait:false }); this.sfx('click'); this.nextStep(); }
   applyStep(s) { const st = this.state; const trails = (s.trails || []).map(t => this.mkTrail(t[0], t[1], t[2], t[3], t[4]));
     const hist = st.history.concat(st.trails.map(t => ({ kind:t.kind, d:t.d }))).slice(-18);
     const prevCard = st.step && st.step.card;
@@ -2826,7 +2843,7 @@ class Component extends DCLogic {
     if (s.sfx) this.sfx(s.sfx); else if (trails.length) this.sfx(trails[0].kind === 'money' ? 'coins' : trails[0].kind === 'sec' ? 'credit' : 'scroll');
     if (s.commit) s.commit(); }
   finishSeq() { const q = this.seq; this.seq = null; const st = this.state;
-    this.setState({ history:st.history.concat(st.trails.map(t => ({ kind:t.kind, d:t.d }))).slice(-18), trails:[], seqActive:false, focus:[], support:[], regAuto:false, regNote:'' });
+    this.setState({ history:st.history.concat(st.trails.map(t => ({ kind:t.kind, d:t.d }))).slice(-18), trails:[], seqActive:false, focus:[], support:[], regAuto:false, regNote:'', stepWait:false });
     if (q && q.done) q.done(); }
   skipSeq() { const q = this.seq; if (!q) return; this.cancel(q.timer); const extra = [];
     for (let i = Math.max(q.i + 1, 0); i < q.steps.length; i++) { const s = q.steps[i]; (s.trails || []).forEach(t => { const g = trailGeom(t[1], t[2], t[0] === 'info' ? 142 : 156, t[4]); extra.push({ kind:t[0], d:g.d }); }); if (s.tok) this.setState({ tok:s.tok, visited:this.addVisited(s.tok) }); if (s.commit) s.commit(); }
@@ -2837,7 +2854,7 @@ class Component extends DCLogic {
   addVisited(n) { const v = this.state.visited; return v.indexOf(n) >= 0 ? v : v.concat([n]); }
   walkTo(n) { const cur = this.state.tok; if (cur === n) return; const path = []; let c = cur, g = 0; while (c !== n && g < 16) { c = c % 16 + 1; path.push(c); g++; }
     if (path.length > 9) { this.setState({ tok:n, visited:this.addVisited(n) }); return; }
-    path.forEach((c2, i) => this.tm(() => this.setState({ tok:c2, visited:this.addVisited(c2) }), i * 240)); }
+    path.forEach((c2, i) => this.tm(() => this.setState({ tok:c2, visited:this.addVisited(c2) }), i * 420)); }
   /* ---- action 1: apply ---- */
   lotsBy(id, d) { const p = this.P(id); if (!p || p.status !== 'draft') return; const np = FIN.setLots(p, p.lots + d); if (np && np.lots !== p.lots) { this.setP(np); this.sfx('click'); } else this.sfx('deny'); }
   confirmApp(id) { const p = this.P(id); if (!p) return; if (p.status === 'draft') { if (this.updP(id, FIN.confirm)) this.sfx('chime'); } else if (p.status === 'confirmed' && this.state.stage === 'apply') { this.updP(id, FIN.unconfirm); this.sfx('click'); } }
@@ -2862,7 +2879,7 @@ class Component extends DCLogic {
       trails:[['info',5,6,this.lbl(p => p.name + ' · UPI bid')]], dur:6500 },
     { tok:7, focus:[6,7], card:'upi', kicker:'Action 2 · Information flow', title:'A mandate request reaches each investor', text:'Through NPCI, the sponsor bank sends a UPI mandate request to every investor’s UPI app, asking them to block — not pay — the application amount.', flows:[['info','Mandate request'],['money','Still ₹0 moved']],
       trails:[['info',6,7,this.lbl(p => p.name + ': block ₹' + fmt(p.appAmount))]], dur:6000 } ]; }
-  openMandates() { this.setOv({ mandate:true }); this.sfx('cardflip'); if (this.isAuto()) this.active().forEach((p, i) => this.later(() => this.authorize(p.id), (1100 + i * 900) * this.k())); }
+  openMandates() { this.setOv({ mandate:true }); this.sfx('cardflip'); if (this.isAuto() && this.state.autoPlay) this.active().forEach((p, i) => this.later(() => this.authorize(p.id), (1100 + i * 900) * this.k())); }
   authorize(id) { const p = this.P(id); if (!p || p.status !== 'submitted' || this.state.stage !== 'mandate') return; this.updP(id, FIN.authorize); this.sfx('stamp');
     if (this.active().every(q => sIdx(q.status) >= sIdx('authorized'))) this.later(() => { if (this.state.stage !== 'mandate') return; this.setOv({ mandate:false }); this.setState({ stage:'blockTrail' });
       this.runSeq('blockAuth', () => this.mkBlockAuth(), () => this.openVault('block')); }, 1300); }
@@ -2874,20 +2891,20 @@ class Component extends DCLogic {
     const V = (patch) => { const cur = this.state.ov.vault; if (cur && cur.key === key) this.setOv({ vault:{ ...cur, ...patch } }); };
     const act = this.active(), n = act.length, sy = (i) => ((i - (n - 1) / 2) * 52).toFixed(0);
     if (mode === 'block') {
-      this.later(() => { V({ fill:1, coins:act.map((p, i) => ({ cls:'in', key:key + 'c' + i, label:'₹' + fmt(p.appAmount), style:'--sy:' + sy(i) + 'px;animation-delay:' + (i * .25).toFixed(2) + 's' })) }); this.sfx('coins'); }, 600);
-      this.later(() => { V({ cls:'closed' }); this.sfx('whoosh'); this.sfx('vaultSpin'); }, 2300);
-      this.later(() => V({ cls:'closed locked' }), 3500);
-      this.later(() => { this.vaultCommit(); V({ cls:'closed locked stamped' }); this.sfx('vaultLock'); }, 3950);
-      this.later(() => { V({ done:true }); this.sfx('chime', 2); this.autoDo(() => this.vaultCont(), 2600); }, 4900);
+      this.later(() => { V({ fill:1, coins:act.map((p, i) => ({ cls:'in', key:key + 'c' + i, label:'₹' + fmt(p.appAmount), style:'--sy:' + sy(i) + 'px;animation-delay:' + (i * .45).toFixed(2) + 's' })) }); this.sfx('coins'); }, 600);
+      this.later(() => { V({ cls:'closed' }); this.sfx('whoosh'); this.sfx('vaultSpin'); }, 3600);
+      this.later(() => V({ cls:'closed locked' }), 5000);
+      this.later(() => { this.vaultCommit(); V({ cls:'closed locked stamped' }); this.sfx('vaultLock'); }, 5600);
+      this.later(() => { V({ done:true }); this.sfx('chime', 2); this.autoDo(() => this.vaultCont(), 2600); }, 6500);
     } else {
-      this.later(() => { V({ cls:'closed' }); this.sfx('vaultSpin'); }, 500);
-      this.later(() => { V({ cls:'' }); this.sfx('whoosh'); }, 1700);
-      this.later(() => { const cs = []; act.forEach((p, i) => { if (p.debitDue > 0) cs.push({ cls:'out', key:key + 'd' + i, label:'₹' + fmt(p.debitDue) + ' debited', style:'--sy:' + sy(i) + 'px;animation-delay:' + (i * .22).toFixed(2) + 's' });
-          if (p.unblockDue > 0) cs.push({ cls:'back', key:key + 'u' + i, label:'₹' + fmt(p.unblockDue) + ' unblocked', style:'--sy:' + sy(i) + 'px;animation-delay:' + (.5 + i * .22).toFixed(2) + 's' }); });
-        V({ coins:cs }); this.vaultCommit(1); this.sfx('coins'); }, 2800);
-      this.later(() => { this.vaultCommit(2); this.sfx('release'); }, 4300);
-      this.later(() => { V({ cls:'stamped' }); this.sfx('stamp'); }, 4700);
-      this.later(() => { V({ done:true }); this.autoDo(() => this.vaultCont(), 2600); }, 5300);
+      this.later(() => { V({ cls:'closed' }); this.sfx('vaultSpin'); }, 700);
+      this.later(() => { V({ cls:'' }); this.sfx('whoosh'); }, 2500);
+      this.later(() => { const cs = []; act.forEach((p, i) => { if (p.debitDue > 0) cs.push({ cls:'out', key:key + 'd' + i, label:'₹' + fmt(p.debitDue) + ' debited', style:'--sy:' + sy(i) + 'px;animation-delay:' + (i * .4).toFixed(2) + 's' });
+          if (p.unblockDue > 0) cs.push({ cls:'back', key:key + 'u' + i, label:'₹' + fmt(p.unblockDue) + ' unblocked', style:'--sy:' + sy(i) + 'px;animation-delay:' + (1.1 + i * .4).toFixed(2) + 's' }); });
+        V({ coins:cs }); this.vaultCommit(1); this.sfx('coins'); }, 4000);
+      this.later(() => { this.vaultCommit(2); this.sfx('release'); }, 6600);
+      this.later(() => { V({ cls:'stamped' }); this.sfx('stamp'); }, 7100);
+      this.later(() => { V({ done:true }); this.autoDo(() => this.vaultCont(), 2600); }, 7700);
     } }
   vaultCommit(phase) { const v = this.state.ov.vault; if (!v) return;
     if (v.mode === 'block') { this.allP(FIN.block); this.setState({ flash:this.state.flash + 1 }); }
@@ -2980,7 +2997,7 @@ class Component extends DCLogic {
       transCls:s.trans, demoMode:s.demo, muted:s.muted, soundOn:!s.muted, muteLabel:s.muted ? 'Unmute sound' : 'Mute sound', noAudio:s.noAudio, rmOn:s.rm, rmLabel:s.rm ? 'On — reduced' : 'Off — full motion',
       launch:B('launch'), launchSilent:B('launchSilent'), skipIntro:B('skipIntro'), startGame:B('startGame'), startDemo:B('startDemo'), openReality:B('openReality'), openExplore:this.hk('openExplore', () => { this.setOv({ explore:true }); this.sfx('cardflip'); }),
       toggleMute:B('toggleMute'), openSettings:this.hk('openSettings', () => this.setState({ settings:true })), closeSettings:this.hk('closeSettings', () => this.setState({ settings:false })), askMenu:B('askMenu'), toggleRM:B('toggleRM'), demoNext:B('demoNext'),
-      tilt:B('tilt'), untilt:B('untilt'), rotate:!!s.portrait && !s.rotateOk, dismissRotate:this.hk('rotOk', () => this.setState({ rotateOk:true })),
+      tilt:B('tilt'), untilt:B('untilt'), toggleAutoPlay:B('toggleAutoPlay'), autoPlayOn:!!s.autoPlay, autoPlayLabel:s.autoPlay ? 'Auto-play — advances by itself' : 'Tap for each step', rotate:!!s.portrait && !s.rotateOk, dismissRotate:this.hk('rotOk', () => this.setState({ rotateOk:true })),
       intro:{ cls:s.introCls, skippable:s.introSkippable },
       vol:{ master:s.vol.master, music:s.vol.music, sfx:s.vol.sfx, onMaster:this.hk('vm', e => this.setVol('master', e)), onMusic:this.hk('vmu', e => this.setVol('music', e)), onSfx:this.hk('vs', e => this.setVol('sfx', e)) },
       chrome:{ left:['register','exchange','briefing','verdict','ledger','reality'].indexOf(ph) >= 0, chapter:ch != null ? (ph === 'reality' ? 'Reality Check' : 'Chapter ' + (ch + 1) + ' · ' + CHAPTERS[ch]) : '', dots:CHAPTERS.map((c, i) => i < ch ? 'done' : i === ch ? 'now' : ''),
@@ -2994,7 +3011,7 @@ class Component extends DCLogic {
     if (is.register) vm.reg = this.vmRegister();
     if (is.exchange) vm.ex = this.vmExchange();
     if (is.briefing) { const sl = BRIEF[s.br]; vm.br = { n:s.br + 1, key:'b' + s.brKey, initial:sl.initial, title:sl.title, rest:sl.text.slice(1), text:sl.text, s1:s.br === 0, s2:s.br === 1, s3:s.br === 2,
-      barStyle:'animation-duration:' + (autoMode ? 3.4 : 5.6) + 's', back:B('brBack'), first:s.br === 0, dots:[0,1,2].map(i => ({ cls:i === s.br ? 'on' : '' })), next:B('brNext'), nextLabel:s.br < 2 ? 'Next' : 'Ring the Opening Bell', skip:B('brSkip') }; }
+      barStyle:'animation-duration:6s', showBar:autoMode && s.autoPlay, back:B('brBack'), first:s.br === 0, dots:[0,1,2].map(i => ({ cls:i === s.br ? 'on' : '' })), next:B('brNext'), nextLabel:s.br < 2 ? 'Next' : 'Ring the Opening Bell', skip:B('brSkip') }; }
     if (is.bell) vm.bell = { cls:s.bellCls, num:s.bellNum, key:'n' + s.bellKey, skip:B('bellSkip') };
     if (is.board) Object.assign(vm, this.vmBoard());
     if (is.verdict) vm.vd = this.vmVerdict();
@@ -3052,7 +3069,7 @@ class Component extends DCLogic {
       tiles.push({ n, cls, style:'left:' + (t.x + 2) + 'px;top:' + (t.y + 2) + 'px;width:' + (t.w - 4) + 'px;height:' + (t.h - 4) + 'px;--tc:' + inst.tc, icon:inst.icon, name:inst.name, royal:inst.royal,
         badge:bd ? bd[0] : '', badgeCls:bd ? bd[1] : '', shield:!!regTiles[n], aria:'Space ' + n + ': ' + inst.name + ' — open details', title:inst.name + ' · ' + inst.royal, open:this.hk('tile' + n, () => this.openInst(key)) }); }
     const movers = []; s.trails.forEach(tr => tr.movers.forEach(m => movers.push({ ...m, isMoney:m.kind === 'money', isInfo:m.kind === 'info', isSec:m.kind === 'sec', isReg:m.kind === 'reg' })));
-    const pieces = act.map((p, i) => ({ token:p.token, style:this.pieceStyle(s.tok, i, act.length) }));
+    const pieces = act.map((p, i) => ({ token:p.token, initial:(p.name || '?').charAt(0).toUpperCase(), style:this.pieceStyle(s.tok, i, act.length, PCOL[i % 5]) }));
     const regLines = []; if (regOn) REG_SHIELDS.forEach(r => r.tiles.forEach(n => { const e = edgePt(n); regLines.push({ d:'M' + r.x + ' ' + (r.y + 25) + ' L' + e.x + ' ' + e.y }); }));
     const allConf = act.every(p => p.status === 'confirmed');
     const A = (title, text, btn, note) => ({ title, text, btn, note });
@@ -3072,7 +3089,7 @@ class Component extends DCLogic {
     const cp = { chip:'Action ' + actionN + ' of 4 · ' + ['Apply','Block','Reveal','Complete'][actionN - 1], actionMode:!trailMode, trailMode, key:'k' + s.stepKey + (trailMode ? 't' : 'a' + stage),
       title:a.title, text:a.text, btn:a.btn, note:a.note,
       card:ci ? { who:ci.who || 'chancellor', name:ci.name, royal:ci.royal, aria:'Open the full profile of ' + ci.name, open:this.hk('cpcard' + step.card, () => this.openInst(step.card)) } : null,
-      kicker:step ? step.kicker : '', capTitle:step ? step.title : '', capText:step ? step.text : '', flows:step ? step.flows.map(f => ({ kind:f[0], label:f[1] })) : [],
+      kicker:step ? (s.stepOf > 1 ? 'Step ' + s.stepN + ' of ' + s.stepOf + ' · ' : '') + step.kicker : '', tap:trailMode && s.stepWait ? { act:this.b('tapNext'), label:s.stepN >= s.stepOf ? 'Tap to continue' : 'Tap for next step', aria:(s.stepN >= s.stepOf ? 'Continue' : 'Next step') + ' (step ' + s.stepN + ' of ' + s.stepOf + ')' } : null, capTitle:step ? step.title : '', capText:step ? step.text : '', flows:step ? step.flows.map(f => ({ kind:f[0], label:f[1] })) : [],
       decks:DECKS.map(d => ({ who:d.who, name:d.name, aria:'Open the ' + d.name + ' deck', open:this.hk('deck' + d.key, () => this.openDeck(d.key)),
         cls:(d.key === 'inner' && trailMode && ci) || (d.key === 'shock' && (stage === 'revealTrail' || !!(s.ov || {}).shock)) || (d.key === 'verdict' && stage === 'revealDone') || (d.key === 'edge' && stage === 'blockDone') ? 'lit' : '' })) };
     const trk = [['Apply','Bid via broker'],['Block','Mandate & ASBA'],['Reveal','Allotment'],['Complete','Settle & own']].map((t, i) => ({ n:i + 1, label:t[0], desc:t[1], cls:i + 1 < actionN || (i + 1 === actionN && stage === 'done') ? 'done' : i + 1 === actionN ? 'now' : '' }));
@@ -3081,15 +3098,15 @@ class Component extends DCLogic {
     return { bd:{ scrCls:s.boardEnter ? 'enter' : '', boardCls:regOn ? 'reg-on' : '', tiles, history:s.history, trails:s.trails, movers, pieces, regLines, regOn,
         regShields:REG_SHIELDS.map(r => ({ name:r.name, desc:r.desc, style:'left:' + r.x + 'px;top:' + r.y + 'px' })), regNote:s.regNote || 'Regulators oversee every step — they never receive the investors’ application money.' },
       cp, dash:{ sub:subs[stage] || 'Live private-banking ledger · values update with every event', tracker:trk, cards } }; }
-  pieceStyle(n, i, c) { const t = TILES[n], sp = 22, span = (c - 1) * sp; let x, y;
-    if (n === 1) { x = 136 + i * sp; y = 126; } else if (n === 5) { x = 694 - span + i * sp; y = 126; } else if (n === 9) { x = 694 - span + i * sp; y = 699; } else if (n === 13) { x = 136 + i * sp; y = 699; }
-    else if (n < 5) { x = t.cx - 15 - span / 2 + i * sp; y = 126; } else if (n < 9) { x = 700; y = t.cy - 17 - span / 2 + i * sp; } else if (n < 13) { x = t.cx - 15 - span / 2 + i * sp; y = 699; } else { x = 130; y = t.cy - 17 - span / 2 + i * sp; }
-    return 'left:' + Math.round(x) + 'px;top:' + Math.round(y) + 'px;z-index:' + (7 + i); }
+  pieceStyle(n, i, c, col) { const t = TILES[n], sp = 36, span = (c - 1) * sp; let x, y;
+    if (n === 1) { x = 134 + i * sp; y = 98; } else if (n === 5) { x = 674 - span + i * sp; y = 98; } else if (n === 9) { x = 674 - span + i * sp; y = 680; } else if (n === 13) { x = 134 + i * sp; y = 680; }
+    else if (n < 5) { x = t.cx - 26 - span / 2 + i * sp; y = 98; } else if (n < 9) { x = 680; y = t.cy - 31 - span / 2 + i * sp; } else if (n < 13) { x = t.cx - 26 - span / 2 + i * sp; y = 680; } else { x = 128; y = t.cy - 31 - span / 2 + i * sp; }
+    return 'left:' + Math.round(x) + 'px;top:' + Math.round(y) + 'px;z-index:' + (12 + i) + ';--pc:' + col; }
   vmDashCard(p, stage) { const s = this.state, h = HOUSE[p.house] || HOUSES[0], st = this.statusOf(p), si = sIdx(p.status), open = !!s.open[p.id];
     const showLots = stage === 'apply' && si <= 1, showMandate = stage === 'mandate' && si >= 2 && si <= 3, showBal = !showLots && !showMandate && si >= 2;
     const showSettle = si >= sIdx('debited'), showShares = p.status === 'credited'; const pct = (v) => 'width:' + Math.max(0, Math.min(100, v / START_CAPITAL * 100)).toFixed(2) + '%';
     const app = appOf(p);
-    return { key:p.id, token:p.token || 'bull', name:p.name, house:h.id, houseName:h.name, priceFmt:fmt(h.price), lot:h.lot, status:st[0], statusCls:st[1], vars:'--jewel:' + h.jewel + ';--jewel2:' + h.jewel2,
+    return { key:p.id, initial:(p.name || '?').charAt(0).toUpperCase(), pcStyle:'background:' + PCOL[p.idx % 5], token:p.token || 'bull', name:p.name, house:h.id, houseName:h.name, priceFmt:fmt(h.price), lot:h.lot, status:st[0], statusCls:st[1], vars:'--jewel:' + h.jewel + ';--jewel2:' + h.jewel2,
       cls:[s.flash && si >= 4 ? 'flash' : '', open ? 'open' : ''].join(' '), open, toggle:this.hk('op' + p.id, () => this.setState({ open:{ ...this.state.open, [p.id]:!this.state.open[p.id] } })), toggleAria:(open ? 'Hide' : 'Show') + ' details for ' + p.name, chevStyle:open ? 'transform:rotate(180deg)' : '',
       showLots, lotAria:'Lots for ' + p.name, lots:p.lots, lotWord:p.lots === 1 ? 'lot' : 'lots', minus:this.hk('mi' + p.id, () => this.lotsBy(p.id, -1)), plus:this.hk('pl' + p.id, () => this.lotsBy(p.id, 1)),
       minDis:p.status !== 'draft' || p.lots <= 1, maxDis:p.status !== 'draft' || p.lots >= MAX_LOTS || (p.lots + 1) * h.lot * h.price > p.available,

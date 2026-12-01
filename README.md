@@ -8,7 +8,8 @@ An educational browser game that follows an Indian fresh-issue IPO application t
 
 - Eight screens: The Grand Entrance, Meet the Investors, The Royal Exchange, The Royal Briefing, The Opening Bell, The Royal Money Trail, The Verdict and The Royal Ledger, plus Reality Check and an institution explorer.
 - A 16-space board with four animated trails: green for money, blue for information, gold for securities and purple for regulatory oversight.
-- Gallery Demo Mode: a predetermined three-minute classroom demonstration (AUREON full allotment, NEXORA partial, VERDANT none).
+- Every transfer on the board waits for **Tap for next step**, so a presenter can explain each hop. Settings → Money trail → Auto-play makes it advance by itself.
+- Gallery Demo Mode: a predetermined classroom demonstration (AUREON full allotment, NEXORA partial, VERDANT none) that you tap through at your own pace.
 - All artwork is SVG and all sound is synthesised in the browser with the Web Audio API — there are no image or audio files to break.
 
 ## Files
