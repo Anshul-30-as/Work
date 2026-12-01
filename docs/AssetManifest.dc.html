@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>IPO Monopoly asset manifest</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&amp;family=Cormorant+Garamond:ital,wght@1,500&amp;family=Inter:wght@500;600;700&amp;display=swap">
+<style>body{margin:0}.am-art .sc-host{width:100%;height:100%}</style>
+</helmet>
+<div style="width:1600px;box-sizing:border-box;padding:56px 64px 64px;background:#18090F;color:#F5EFE3;font-family:Inter, system-ui, sans-serif;display:flex;flex-direction:column;gap:40px">
+<header style="display:flex;flex-direction:column;gap:8px">
+<h1 style="margin:0;font:700 44px/1.1 Cinzel, Georgia, serif;letter-spacing:.12em;color:#f3dc8a">ASSET MANIFEST</h1>
+<p style="margin:0;font:italic 500 22px/1.4 'Cormorant Garamond', Georgia, serif;color:#E8D3A2">Every artwork the game draws, the component that renders it, and its key. To use a painted image instead, upload it and set its address as the <code>src</code> of that key in Main’s ASSETS manifest — the SVG remains the fallback.</p>
+</header>
+<section style="display:flex;flex-direction:column;gap:16px">
+<h2 style="margin:0;font:700 22px/1 Cinzel, Georgia, serif;letter-spacing:.14em;color:#f3dc8a">Portrait · 20 royal characters</h2>
+<div style="display:grid;grid-template-columns:repeat(8, minmax(0, 1fr));gap:16px">
+<sc-for list="{{ portraits }}" as="p" hint-placeholder-count="20">
+<figure style="margin:0;display:flex;flex-direction:column;gap:8px">
+<div class="am-art" style="height:240px;border-radius:8px;overflow:hidden;box-shadow:0 0 0 2px #c9a043"><dc-import name="Portrait" who="{{ p.key }}" hint-size="100%,240px"></dc-import></div>
+<figcaption style="font:600 12.5px/1.3 Inter, sans-serif;color:#E8D3A2"><b style="color:#fff">{{ p.key }}</b><br>{{ p.role }}</figcaption>
+</figure>
+</sc-for>
+</div>
+</section>
+<section style="display:flex;flex-direction:column;gap:16px">
+<h2 style="margin:0;font:700 22px/1 Cinzel, Georgia, serif;letter-spacing:.14em;color:#f3dc8a">Crest · houses and investors</h2>
+<div style="display:grid;grid-template-columns:repeat(13, minmax(0, 1fr));gap:14px">
+<sc-for list="{{ crests }}" as="c" hint-placeholder-count="13">
+<figure style="margin:0;display:flex;flex-direction:column;align-items:center;gap:6px">
+<div class="am-art" style="width:90px;height:105px"><dc-import name="Crest" kind="{{ c }}" hint-size="100%,100%"></dc-import></div>
+<figcaption style="font:600 12px/1 Inter, sans-serif;color:#E8D3A2">{{ c }}</figcaption>
+</figure>
+</sc-for>
+</div>
+</section>
+<section style="display:flex;gap:48px;align-items:flex-start">
+<div style="display:flex;flex-direction:column;gap:16px">
+<h2 style="margin:0;font:700 22px/1 Cinzel, Georgia, serif;letter-spacing:.14em;color:#f3dc8a">Token · investor figures</h2>
+<div style="display:flex;gap:18px">
+<sc-for list="{{ tokens }}" as="t" hint-placeholder-count="6">
+<figure style="margin:0;display:flex;flex-direction:column;align-items:center;gap:6px">
+<div class="am-art" style="width:100px;height:120px"><dc-import name="Token" kind="{{ t }}" hint-size="100%,100%"></dc-import></div>
+<figcaption style="font:600 12px/1 Inter, sans-serif;color:#E8D3A2">{{ t }}</figcaption>
+</figure>
+</sc-for>
+</div>
+</div>
+<div style="display:flex;flex-direction:column;gap:16px">
+<h2 style="margin:0;font:700 22px/1 Cinzel, Georgia, serif;letter-spacing:.14em;color:#f3dc8a">Outcome · allotment art</h2>
+<div style="display:flex;gap:18px">
+<sc-for list="{{ outcomes }}" as="o" hint-placeholder-count="3">
+<figure style="margin:0;display:flex;flex-direction:column;gap:6px">
+<div class="am-art" style="width:240px;height:144px;border-radius:6px;overflow:hidden;box-shadow:0 0 0 2px #c9a043"><dc-import name="Outcome" kind="{{ o }}" hint-size="100%,100%"></dc-import></div>
+<figcaption style="font:600 12px/1 Inter, sans-serif;color:#E8D3A2">{{ o }}</figcaption>
+</figure>
+</sc-for>
+</div>
+</div>
+</section>
+<section style="display:flex;flex-direction:column;gap:16px">
+<h2 style="margin:0;font:700 22px/1 Cinzel, Georgia, serif;letter-spacing:.14em;color:#f3dc8a">Emblem · luxury icon library</h2>
+<div style="display:grid;grid-template-columns:repeat(13, minmax(0, 1fr));gap:18px 14px">
+<sc-for list="{{ icons }}" as="i" hint-placeholder-count="37">
+<figure style="margin:0;display:flex;flex-direction:column;align-items:center;gap:6px">
+<div class="am-art" style="width:64px;height:64px"><dc-import name="Emblem" icon="{{ i }}" hint-size="100%,100%"></dc-import></div>
+<figcaption style="font:600 11.5px/1 Inter, sans-serif;color:#E8D3A2">{{ i }}</figcaption>
+</figure>
+</sc-for>
+</div>
+</section>
+<section style="display:flex;flex-direction:column;gap:12px">
+<h2 style="margin:0;font:700 22px/1 Cinzel, Georgia, serif;letter-spacing:.14em;color:#f3dc8a">Manifest</h2>
+<div style="display:grid;grid-template-columns:240px 200px 1fr;gap:1px;background:rgba(212,175,55,.35);border-radius:8px;overflow:hidden">
+<sc-for list="{{ rows }}" as="r" hint-placeholder-count="8">
+<div style="padding:12px 14px;background:#2a0b16;font:700 14px/1.35 Inter, sans-serif;color:#f3dc8a">{{ r.family }}</div>
+<div style="padding:12px 14px;background:#2a0b16;font:600 14px/1.35 Inter, sans-serif">{{ r.component }}</div>
+<div style="padding:12px 14px;background:#2a0b16;font:500 14px/1.45 Inter, sans-serif;color:#E8D3A2">{{ r.keys }}</div>
+</sc-for>
+</div>
+</section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1600,"height":2380}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const portraits = [['aureon','House AUREON · The Empress'],['nexora','House NEXORA · The Visionary King'],['verdant','House VERDANT · The Emerald Queen'],['atlas','House ATLAS · The Emperor'],['vantage','House VANTAGE · The Royal Treasurer'],['orbital','House ORBITAL · The Celestial Monarch'],
+      ['chancellor','Deck · The Inner Circle'],['knight','Deck · Market Shock'],['scholar','Deck · The Edge'],['keeper','Deck · The Verdict'],['strategist','Merchant banker'],['messenger','Stockbroker'],['marketchancellor','Stock exchange'],['authorizer','Sponsor bank'],
+      ['vaultkeeper','ASBA bank'],['archivist','Registrar'],['treasurer','Public issue bank'],['guardian','Depository'],['accountkeeper','Depository participant'],['protector','SEBI']].map(p => ({ key:p[0], role:p[1] }));
+    return { portraits,
+      crests:['aureon','nexora','verdant','atlas','vantage','orbital','bull','lion','monarch','diamond','eagle','strategist','blank'],
+      tokens:['bull','lion','monarch','diamond','eagle','strategist'], outcomes:['full','partial','none'],
+      icons:['crown','dcrown','bull','lion','eagle','diamond','knight','bank','exchange','merchant','broker','scroll','upi','vault','archive','depository','demat','shares','rupee','sebi','portfolio','envelope','ledger','bell','investor','company','issuer','sponsor','closes','scales','dp','rbi','orb','tree','fortress','wplanet','shield'],
+      rows:[
+        { family:'Company portraits', component:'Portrait.dc.html', keys:'aureon, nexora, verdant, atlas, vantage, orbital — replaceable through ASSETS.portraits[key].src' },
+        { family:'Mystery deck characters', component:'Portrait.dc.html', keys:'chancellor (Inner Circle), knight (Market Shock), scholar (The Edge), keeper (The Verdict)' },
+        { family:'Institution characters', component:'Portrait.dc.html', keys:'strategist, messenger, marketchancellor, authorizer, vaultkeeper, archivist, treasurer, guardian, accountkeeper, protector' },
+        { family:'Company & investor crests', component:'Crest.dc.html', keys:'six house keys, six token keys, blank' },
+        { family:'Investor tokens', component:'Token.dc.html', keys:'bull, lion, monarch, diamond, eagle, strategist — cosmetic only' },
+        { family:'Icons & board miniatures', component:'Emblem.dc.html', keys:'37 engraved icons used on board spaces, legends and cards' },
+        { family:'Allotment outcomes', component:'Outcome.dc.html', keys:'full (Golden Triumph), partial (The Balanced Verdict), none (Capital Preserved)' },
+        { family:'Environments & cinematics', component:'Main.dc.html', keys:'Grand entrance palace, membership chamber, portrait gallery, scriptorium, exchange hall and bell, board, ASBA vault, throne room, treasury ledger' },
+        { family:'Audio', component:'Main.dc.html · RoyalSound', keys:'Synthesised live with the Web Audio API: 10 music moods and 25 effects. No audio files are loaded, so none can break.' }
+      ] };
+  }
+}
+</script>
+</body>
+</html>

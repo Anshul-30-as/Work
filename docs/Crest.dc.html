@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Royal crest</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet><style>body{margin:0}</style></helmet>
+<div style="position:relative;width:100%;height:100%;min-width:20px;min-height:24px" role="img" aria-label="{{ label }}">
+<svg viewBox="0 0 120 140" preserveAspectRatio="xMidYMid meet" style="position:absolute;inset:0;width:100%;height:100%;overflow:visible" aria-hidden="true">
+<defs>
+<linearGradient id="{{ u }}g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff4c4"></stop><stop offset=".32" stop-color="#e3bf57"></stop><stop offset=".62" stop-color="#8d6419"></stop><stop offset="1" stop-color="#f2d47c"></stop></linearGradient>
+<linearGradient id="{{ u }}f" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{{ c1 }}"></stop><stop offset="1" stop-color="{{ c2 }}"></stop></linearGradient>
+<radialGradient id="{{ u }}h" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="{{ glow }}" stop-opacity=".75"></stop><stop offset="1" stop-color="{{ glow }}" stop-opacity="0"></stop></radialGradient>
+</defs>
+<sc-if value="{{ lit }}"><circle cx="60" cy="76" r="66" fill="url(#{{ u }}h)"></circle></sc-if>
+<path d="M14 120 C6 104 6 78 14 58" fill="none" stroke="url(#{{ u }}g)" stroke-width="2.4"></path>
+<path d="M106 120 C114 104 114 78 106 58" fill="none" stroke="url(#{{ u }}g)" stroke-width="2.4"></path>
+<g fill="url(#{{ u }}g)"><path d="M0 0 C3 -4 9 -4 12 0 C9 4 3 4 0 0 Z" transform="translate(13 112) rotate(-110)"></path><path d="M0 0 C3 -4 9 -4 12 0 C9 4 3 4 0 0 Z" transform="translate(9 98) rotate(-100)"></path><path d="M0 0 C3 -4 9 -4 12 0 C9 4 3 4 0 0 Z" transform="translate(9 84) rotate(-90)"></path><path d="M0 0 C3 -4 9 -4 12 0 C9 4 3 4 0 0 Z" transform="translate(107 112) rotate(-70)"></path><path d="M0 0 C3 -4 9 -4 12 0 C9 4 3 4 0 0 Z" transform="translate(111 98) rotate(-80)"></path><path d="M0 0 C3 -4 9 -4 12 0 C9 4 3 4 0 0 Z" transform="translate(111 84) rotate(-90)"></path></g>
+<path d="M60 30 C76 36 94 36 106 31 L106 80 C106 108 88 126 60 136 C32 126 14 108 14 80 L14 31 C26 36 44 36 60 30 Z" fill="url(#{{ u }}f)" stroke="url(#{{ u }}g)" stroke-width="5"></path>
+<path d="M60 39 C74 44 89 44 98 40 L98 80 C98 103 84 118 60 127 C36 118 22 103 22 80 L22 40 C31 44 46 44 60 39 Z" fill="none" stroke="#f3d77a" stroke-opacity=".5" stroke-width="1.2"></path>
+<path d="M22 58 H98" stroke="#f3d77a" stroke-opacity=".18" stroke-width="18"></path>
+<path d="M40 26 H80 L77 17 H43 Z" fill="url(#{{ u }}g)" stroke="#3a2508" stroke-width="1"></path>
+<path d="M43 17 L45 5 L53 13 L60 1 L67 13 L75 5 L77 17 Z" fill="url(#{{ u }}g)" stroke="#3a2508" stroke-width="1"></path>
+<circle cx="60" cy="3" r="2.6" fill="{{ gem }}"></circle><circle cx="52" cy="21.5" r="2" fill="{{ gem }}"></circle><circle cx="60" cy="21.5" r="2" fill="#e9f2ff"></circle><circle cx="68" cy="21.5" r="2" fill="{{ gem }}"></circle>
+</svg>
+<sc-if value="{{ hasIcon }}"><div style="position:absolute;left:24%;top:30%;width:52%;height:52%;filter:drop-shadow(0 2px 2px rgba(0,0,0,.55))"><dc-import name="Emblem" icon="{{ icon }}" style="width:100%;height:100%" hint-size="100%,100%"></dc-import></div></sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"kind":{"editor":"enum","options":["aureon","nexora","verdant","atlas","vantage","orbital","bull","lion","monarch","diamond","eagle","strategist","blank"],"default":"aureon"},"lit":{"editor":"boolean","default":false},"$preview":{"width":200,"height":240}}'>
+const CRESTS = {
+  aureon:['#b02a42','#4a0a16','dcrown','#ff8a9a','Crest of the House of AUREON'], nexora:['#2a64b0','#0a2448','orb','#9cc9ff','Crest of the House of NEXORA'],
+  verdant:['#1f8a62','#083323','tree','#9ff0c8','Crest of the House of VERDANT'], atlas:['#b88a5a','#4a2f12','fortress','#ffd27a','Crest of the House of ATLAS'],
+  vantage:['#7d52a8','#2c1648','scales','#e2c8ff','Crest of the House of VANTAGE'], orbital:['#1f5f70','#0a2229','wplanet','#8fd6e6','Crest of the House of ORBITAL'],
+  bull:['#9B2335','#3a0710','bull','#ff8a9a','Investor crest — The Bull'], lion:['#c18439','#4a2a08','lion','#ffd27a','Investor crest — The Lion'],
+  monarch:['#67408B','#24103a','crown','#e2c8ff','Investor crest — The Monarch'], diamond:['#174A8B','#081a33','diamond','#9cc9ff','Investor crest — The Diamond'],
+  eagle:['#176B4D','#06291b','eagle','#9ff0c8','Investor crest — The Eagle'], strategist:['#164653','#071a1f','knight','#8fd6e6','Investor crest — The Strategist'],
+  blank:['#5c142b','#2a0812','','#e8c96a','Unclaimed crest']
+};
+class Component extends DCLogic {
+  constructor(p) { super(p); this.uid = 'cr' + Math.random().toString(36).slice(2, 8); }
+  renderVals() { const c = CRESTS[this.props.kind] || CRESTS.blank;
+    return { u:this.uid, c1:c[0], c2:c[1], icon:c[2] || 'crown', hasIcon:!!c[2], gem:c[3], glow:c[3], label:c[4], lit:!!this.props.lit }; }
+}
+</script>
+</body>
+</html>

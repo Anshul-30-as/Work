@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Royal investor token</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet><style>body{margin:0}</style></helmet>
+<svg viewBox="0 0 100 120" preserveAspectRatio="xMidYMid meet" style="width:100%;height:100%;display:block;overflow:visible" role="img" aria-label="{{ label }}">
+<defs>
+<linearGradient id="{{ u }}m" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{{ m.a }}"></stop><stop offset=".28" stop-color="{{ m.b }}"></stop><stop offset=".55" stop-color="{{ m.c }}"></stop><stop offset=".78" stop-color="{{ m.b }}"></stop><stop offset="1" stop-color="{{ m.d }}"></stop></linearGradient>
+<linearGradient id="{{ u }}base" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1a0408"></stop><stop offset=".45" stop-color="#5c142b"></stop><stop offset="1" stop-color="#1a0408"></stop></linearGradient>
+<linearGradient id="{{ u }}rim" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6b4a12"></stop><stop offset=".5" stop-color="#fff0b0"></stop><stop offset="1" stop-color="#6b4a12"></stop></linearGradient>
+<radialGradient id="{{ u }}gem" cx=".35" cy=".3" r=".75"><stop offset="0" stop-color="#ffffff"></stop><stop offset=".45" stop-color="{{ gem }}"></stop><stop offset="1" stop-color="#0d0408"></stop></radialGradient>
+<radialGradient id="{{ u }}sh" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#000" stop-opacity=".55"></stop><stop offset="1" stop-color="#000" stop-opacity="0"></stop></radialGradient>
+</defs>
+<ellipse cx="50" cy="112" rx="44" ry="8" fill="url(#{{ u }}sh)"></ellipse>
+<path d="M16 98 V106 A34 8 0 0 0 84 106 V98 Z" fill="url(#{{ u }}base)"></path>
+<path d="M16 106 A34 8 0 0 0 84 106" fill="none" stroke="url(#{{ u }}rim)" stroke-width="2"></path>
+<ellipse cx="50" cy="98" rx="34" ry="8" fill="url(#{{ u }}m)" stroke="#3a2508" stroke-width="1"></ellipse>
+<ellipse cx="50" cy="97" rx="27" ry="5.5" fill="none" stroke="#fff4c4" stroke-opacity=".55" stroke-width="1"></ellipse>
+<circle cx="50" cy="108" r="3.4" fill="url(#{{ u }}gem)" stroke="#3a2508" stroke-width=".6"></circle>
+<path d="M38 98 L41 86 H59 L62 98 Z" fill="url(#{{ u }}m)" stroke="#3a2508" stroke-width="1"></path>
+<g fill="url(#{{ u }}m)" stroke="#3a2508" stroke-width="1.2" stroke-linejoin="round" transform="translate(18 20)">
+<sc-if value="{{ is.bull }}"><path d="M15 23 C6 19 4 9 9 3 C11 12 17 17 24 19 Z"></path><path d="M49 23 C58 19 60 9 55 3 C53 12 47 17 40 19 Z"></path><path d="M21 25 C13 24 9 29 11 32 C16 32 20 30 23 28 Z"></path><path d="M43 25 C51 24 55 29 53 32 C48 32 44 30 41 28 Z"></path><path d="M24 19 C29 16 35 16 40 19 C46 22 47 30 44 38 C42 46 38 54 35 59 C33 62 31 62 29 59 C26 54 22 46 20 38 C17 30 18 22 24 19 Z"></path><ellipse cx="32" cy="53" rx="8.5" ry="6" fill="url(#{{ u }}m)"></ellipse><ellipse cx="28.8" cy="53.5" rx="1.6" ry="2" fill="#3a2508" stroke="none"></ellipse><ellipse cx="35.2" cy="53.5" rx="1.6" ry="2" fill="#3a2508" stroke="none"></ellipse><circle cx="26" cy="32" r="2.3" fill="url(#{{ u }}gem)" stroke="none"></circle><circle cx="38" cy="32" r="2.3" fill="url(#{{ u }}gem)" stroke="none"></circle><path d="M29 60 C30 64 34 64 35 60" fill="none"></path></sc-if>
+<sc-if value="{{ is.lion }}"><path d="M32 3 L37 8 L44 5 L46 12 L53 12 L52 19 L59 23 L55 30 L59 36 L53 40 L54 47 L47 47 L45 54 L38 51 L32 58 L26 51 L19 54 L17 47 L10 47 L11 40 L5 36 L9 30 L5 23 L12 19 L11 12 L18 12 L20 5 L27 8 Z"></path><path d="M32 15 C42 15 46 23 45 31 C44 40 39 46 32 47 C25 46 20 40 19 31 C18 23 22 15 32 15 Z" fill="url(#{{ u }}m)"></path><path d="M27.5 34 H36.5 L32 39.5 Z" fill="#3a2508"></path><path d="M32 39.5 V42 M28 43 Q32 46 36 43" fill="none"></path><circle cx="26.5" cy="28" r="2.2" fill="url(#{{ u }}gem)" stroke="none"></circle><circle cx="37.5" cy="28" r="2.2" fill="url(#{{ u }}gem)" stroke="none"></circle><path d="M28 58 V66 H36 V58" fill="url(#{{ u }}m)"></path></sc-if>
+<sc-if value="{{ is.monarch }}"><path d="M20 66 C22 56 24 46 22 36 H42 C40 46 42 56 44 66 Z"></path><ellipse cx="32" cy="36" rx="13" ry="3.5"></ellipse><ellipse cx="32" cy="56" rx="11" ry="3" fill="url(#{{ u }}m)"></ellipse><path d="M16 33 H48 L45 24 H19 Z"></path><path d="M19 24 L17 9 L25 17 L32 4 L39 17 L47 9 L45 24 Z"></path><circle cx="32" cy="4" r="2.6" fill="url(#{{ u }}gem)"></circle><circle cx="17" cy="9" r="2" fill="url(#{{ u }}gem)"></circle><circle cx="47" cy="9" r="2" fill="url(#{{ u }}gem)"></circle><circle cx="32" cy="29" r="2.4" fill="url(#{{ u }}gem)"></circle></sc-if>
+<sc-if value="{{ is.diamond }}"><path d="M26 66 L32 58 L38 66 Z"></path><path d="M10 26 L20 12 H44 L54 26 L32 62 Z" fill="url(#{{ u }}gem)" stroke="#1a2e52"></path><path d="M10 26 H54 M20 12 L26 26 L32 62 L38 26 L44 12 M26 26 L32 12 L38 26" fill="none" stroke="#e9f2ff" stroke-opacity=".7" stroke-width=".9"></path><path d="M24 15 L29 15 L25 22 Z" fill="#fff" stroke="none" opacity=".95"></path><path d="M8 27 L4 31 M56 27 L60 31" fill="none" stroke-width="2"></path></sc-if>
+<sc-if value="{{ is.eagle }}"><path d="M27 24 C18 17 8 17 2 23 C7 25 9 28 5 32 C11 32 13 35 10 39 C17 38 22 36 27 33 Z"></path><path d="M37 24 C46 17 56 17 62 23 C57 25 55 28 59 32 C53 32 51 35 54 39 C47 38 42 36 37 33 Z"></path><path d="M32 15 C36 15 38 19 37 23 L40 40 L36 50 L32 58 L28 50 L24 40 L27 23 C26 19 28 15 32 15 Z"></path><path d="M26 50 L22 62 L32 57 L42 62 L38 50"></path><circle cx="32" cy="11" r="5.5"></circle><path d="M36.5 10 L42 12 L36.5 14 Z" fill="url(#{{ u }}gem)"></path><circle cx="33.5" cy="10" r="1.3" fill="#2a0812" stroke="none"></circle><path d="M8 28 L20 29 M10 34 L22 33 M56 28 L44 29 M54 34 L42 33" fill="none" stroke-width=".9"></path></sc-if>
+<sc-if value="{{ is.strategist }}"><path d="M17 66 H47 V58 H17 Z"></path><path d="M20 58 C20 46 24 40 24 32 L18 35 L13 31 C13 23 17 15 23 11 L24 4 L28 9 C39 9 47 17 47 29 C47 40 43 48 43 58 Z"></path><circle cx="27" cy="18" r="2.2" fill="url(#{{ u }}gem)" stroke="none"></circle><path d="M33 12 C38 16 41 22 41 30 M36 13 C41 18 43 24 43 32" fill="none" stroke-width=".9"></path></sc-if>
+</g>
+<path d="M30 30 C28 40 28 52 31 62" fill="none" stroke="#fffbe0" stroke-opacity=".45" stroke-width="3" stroke-linecap="round"></path>
+</svg>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"kind":{"editor":"enum","options":["bull","lion","monarch","diamond","eagle","strategist"],"default":"lion"},"$preview":{"width":160,"height":190}}'>
+const METALS = {
+  gold:{ a:'#fff4c4', b:'#e2be55', c:'#8d6419', d:'#f7e19a' }, bronze:{ a:'#ffe0b0', b:'#c58a4a', c:'#6b3f18', d:'#e9b87a' },
+  platinum:{ a:'#ffffff', b:'#cfc9c2', c:'#6f6862', d:'#ece8e2' }
+};
+const KINDS = { bull:['gold','#d43a52','The Bull — Ambition'], lion:['bronze','#e0a42e','The Lion — Leadership'], monarch:['gold','#9b4fd6','The Monarch — Authority'],
+  diamond:['platinum','#4f8fe0','The Diamond — Precision'], eagle:['gold','#2fbf71','The Eagle — Vision'], strategist:['platinum','#1f9d8a','The Strategist — Intelligence'] };
+class Component extends DCLogic {
+  constructor(p) { super(p); this.uid = 'tk' + Math.random().toString(36).slice(2, 8); }
+  renderVals() { const k = KINDS[this.props.kind] ? this.props.kind : 'lion', d = KINDS[k]; const is = {}; is[k] = true; return { u:this.uid, is, m:METALS[d[0]], gem:d[1], label:d[2] }; }
+}
+</script>
+</body>
+</html>

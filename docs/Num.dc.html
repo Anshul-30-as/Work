@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Animated rupee figure</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&amp;display=swap">
+<style>body{margin:0}</style>
+</helmet>
+<span style="font-family:Inter, system-ui, sans-serif;font-variant-numeric:tabular-nums;white-space:nowrap;color:inherit">{{ text }}</span>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"value":{"editor":"int","default":100000},"prefix":{"editor":"text","default":"₹"},"from":{"editor":null},"dur":{"editor":null},"$preview":{"width":240,"height":64}}'>
+class Component extends DCLogic {
+  constructor(p) { super(p); const v = Number(p && p.value) || 0; const f = p && p.from != null ? Number(p.from) : v; this.state = { shown:f }; this.raf = null; }
+  componentDidMount() { if (this.state.shown !== this.target()) this.tween(this.state.shown, this.target()); }
+  componentDidUpdate(prev) { if (prev && prev.value !== this.props.value) this.tween(this.state.shown, this.target()); }
+  componentWillUnmount() { if (this.raf) cancelAnimationFrame(this.raf); }
+  target() { return Number(this.props.value) || 0; }
+  tween(a, b) {
+    if (this.raf) cancelAnimationFrame(this.raf);
+    if (a === b) return;
+    const d = Number(this.props.dur) || 900, t0 = performance.now();
+    const step = (t) => { const k = Math.min(1, (t - t0) / d), e = 1 - Math.pow(1 - k, 3); this.setState({ shown:a + (b - a) * e }); if (k < 1) this.raf = requestAnimationFrame(step); else this.raf = null; };
+    this.raf = requestAnimationFrame(step);
+  }
+  renderVals() { const pre = this.props.prefix != null ? String(this.props.prefix) : ''; return { text:pre + Math.round(this.state.shown).toLocaleString('en-IN') }; }
+}
+</script>
+</body>
+</html>
