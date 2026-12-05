@@ -4,8 +4,6 @@ An educational browser game that follows an Indian fresh-issue IPO application t
 
 **Play:** https://anshul-30-as.github.io/Work/ (desktop or laptop browser; sound optional)
 
-**Teacher’s Guide:** https://anshul-30-as.github.io/Work/guide.html — also as a printable [PDF](docs/Teacher-Guide.pdf). It is not linked from inside the game.
-
 ## What is inside
 
 - Eight screens: The Grand Entrance, Meet the Investors, The Royal Exchange, The Royal Briefing, The Opening Bell, The Royal Money Trail, The Verdict and The Royal Ledger, plus an institution explorer.
@@ -24,7 +22,6 @@ The site lives in [`docs/`](docs/):
 | File | Purpose |
 | --- | --- |
 | `index.html` | The game — screens, financial engine, audio and sequencing |
-| `guide.html`, `Teacher-Guide.pdf` | The Teacher’s Guide, as a web page and a printable PDF |
 | `Portrait.dc.html`, `Crest.dc.html`, `Token.dc.html`, `Emblem.dc.html`, `Outcome.dc.html`, `Num.dc.html` | Art components the game loads |
 | `AssetManifest.dc.html` | Gallery of every artwork and its key |
 | `dc-runtime.js`, `support.js` | The Design canvas runtime (bundles React 18) that renders the `.dc.html` files |
