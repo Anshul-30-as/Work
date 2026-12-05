@@ -869,6 +869,65 @@ html,body{margin:0;height:100%;background:#0d0408}
 .rc-preview{display:flex;align-items:center;gap:10px;padding:6px 8px;border-radius:6px;background:rgba(92,20,43,.08);font:600 13px/1.2 'Inter',sans-serif}
 .rc-thumb{width:64px;height:48px;flex:none;border-radius:4px;background-position:center;background-size:cover;background-repeat:no-repeat;box-shadow:0 0 0 1px rgba(90,50,10,.4)}
 .rc-foot{margin:0;font:italic 500 17px/1.4 'Cormorant Garamond',serif;color:#E8D3A2;text-align:center}
+/* ===== 19. SIMPLIFIED, ONE-BUTTON LAYOUT ===== */
+.tile-royal{display:none!important}
+.tile-art{width:50px;height:50px}
+.tile.s-v .tile-art{width:60px;height:60px;margin-top:14px}
+.tile.s-c .tile-art{width:44px;height:44px}
+.tile-name{font-size:15px;margin-top:6px;line-height:1.15}
+.tile.s-c .tile-name{font-size:13.5px}
+.tile.dim{filter:brightness(.42) saturate(.5)}
+.track{display:none}
+.trail-hist{opacity:.2}
+.center{padding:16px 22px 14px;gap:10px}
+.cp-step{font:700 13px/1 'Inter',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#E8D3A2}
+.cp-trail{gap:20px}
+.ic-card{width:138px;height:208px}
+.ic-art{height:150px}
+.ic-band{height:58px}
+.cp-capt{font-size:25px;line-height:1.2}
+.cp-capx{font-size:17px;line-height:1.5}
+.cp-moved{display:inline-flex;align-items:center;gap:9px;align-self:flex-start;margin-top:4px;padding:9px 15px;border-radius:18px;font:700 14.5px/1.2 'Inter',sans-serif;background:rgba(10,3,6,.78);box-shadow:inset 0 0 0 1.5px var(--c);color:var(--c2)}
+.cp-moved i{width:11px;height:11px;border-radius:50%;background:var(--c);flex:none}
+.cp-title{font-size:30px}
+.cp-text{font-size:18px}
+.cp-note{font-size:19px}
+.cp-foot{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;padding-top:10px;border-top:1px solid rgba(212,175,55,.25)}
+.cp-decks{gap:10px;justify-content:flex-start}
+.deck{gap:13px}
+.deck-stack{width:50px;height:70px}
+.deck-name{font-size:9.5px;width:76px;letter-spacing:.06em}
+.cp-legend{display:grid;grid-template-columns:repeat(2,auto);gap:6px}
+.side{height:722px}
+.ex-plaque{right:440px}
+.reg-foot{left:40px;right:auto;bottom:34px;align-items:flex-start}
+.vd-note{top:744px}
+.vault-panel{height:730px;margin-bottom:70px}
+.intro-hint{font:500 17px/1.3 'Inter',sans-serif;color:#F5EFE3;margin-top:-6px;padding:7px 18px;border-radius:18px;background:rgba(14,4,8,.82);box-shadow:inset 0 0 0 1px rgba(212,175,55,.45)}
+.dock.stack{flex-direction:column;align-items:flex-end;gap:8px}
+.dock.stack .dock-hint{max-width:360px}
+.board.reg-on .center{filter:brightness(.6)}
+.board.reg-on .center .cp-main,.board.reg-on .center .cp-foot{visibility:hidden}
+a.btn{text-decoration:none;display:inline-flex;align-items:center}
+.ph-wait{margin-top:auto;width:100%;padding:11px 0;border-radius:4px;text-align:center;font:700 12px/1 'Inter',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#9cc9ff;box-shadow:inset 0 0 0 1px rgba(156,201,255,.5)}
+.md-state{flex:none;font:800 11px/1 'Inter',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#a8d0ff}
+.help-btn{font:800 20px/1 'Cinzel',serif}
+.dock{position:absolute;right:20px;bottom:14px;z-index:240;display:flex;align-items:center;gap:14px}
+.dock-hint{max-width:400px;padding:11px 18px;border-radius:24px;background:rgba(14,4,8,.92);box-shadow:inset 0 0 0 1px rgba(212,175,55,.6),0 8px 20px rgba(0,0,0,.5);font:600 15.5px/1.3 'Inter',sans-serif;color:#F5EFE3;text-align:right}
+.dock-btn{position:relative;overflow:hidden;width:200px;height:66px;display:flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:12px;cursor:pointer;color:#2a0912;font:800 24px/1 'Cinzel',serif;letter-spacing:.18em;text-transform:uppercase;background:linear-gradient(180deg,#fbecb6 0%,#e9c96c 24%,#d4af37 50%,#b4892b 76%,#ead083 100%);box-shadow:0 0 0 1px #6b4a12,inset 0 1px 0 rgba(255,255,255,.75),0 12px 26px rgba(0,0,0,.55)}
+.dock-btn svg{width:24px;height:24px}
+.dock.is-ready .dock-btn{animation:enterGlow 2s ease-in-out infinite}
+.dock-btn:disabled{cursor:default;filter:grayscale(.6) brightness(.62)}
+.dock-bar{position:absolute;left:0;bottom:0;height:7px;width:0;background:#fff3c4;opacity:0}
+.dock.is-wait .dock-bar{opacity:.95;animation:dockFill linear forwards}
+@keyframes dockFill{from{width:0}to{width:100%}}
+.howto-panel{width:980px;display:flex;flex-direction:column;gap:12px}
+.howto-list{margin:6px 0 0;padding:0 0 0 28px;display:flex;flex-direction:column;gap:16px;font:500 19px/1.5 'Inter',sans-serif;color:#F5EFE3}
+.howto-list b{color:#f3dc8a}
+.hk{display:inline-block;margin:8px 8px 0 0;padding:4px 11px;border-radius:12px;font:700 14px/1.3 'Inter',sans-serif;background:rgba(10,3,6,.7);box-shadow:inset 0 0 0 1.5px var(--c);color:var(--c2)}
+.howto-foot{margin:6px 0 0;font:500 16px/1.5 'Inter',sans-serif;color:#E8D3A2}
+.howto-foot a{color:#f3dc8a}
+
 /* ===== 18. MOTION PREFERENCES ===== */
 .ipo-root.paused .board-scr *,.ipo-root.paused .ov-cine *{animation-play-state:paused!important}
 .ipo-root.rm .particles,.ipo-root.rm .intro-rays,.ipo-root.rm .vd-rays,.ipo-root.rm .spot-rays,.ipo-root.rm .smoke,.ipo-root.rm .hcard-sparks{display:none}
@@ -1087,9 +1146,11 @@ html,body{margin:0;height:100%;background:#0d0408}
 </div>
 <div class="intro-tag" aria-label="Apply. Block. Allot. Own."><span class="w1">APPLY.</span><span class="w2">BLOCK.</span><span class="w3">ALLOT.</span><span class="w4">OWN.</span></div>
 <div class="intro-menu">
-<button class="btn btn-gold btn-xl enter-btn" onClick="{{ startGame }}">Enter the Market</button>
+<button class="btn btn-gold btn-xl enter-btn" onClick="{{ startDemo }}">Start the Guided Tour</button>
+<div class="intro-hint">Three investors, every step explained — just keep pressing NEXT</div>
 <div class="intro-sub">
-<button class="btn btn-ghost" onClick="{{ startDemo }}">Gallery Demo Mode</button>
+<button class="btn btn-ghost" onClick="{{ startGame }}">Play with your own investors</button>
+<a class="btn btn-ghost" href="https://anshul-30-as.github.io/Work/guide.html" target="_blank" rel="noopener">Teacher’s Guide</a>
 <button class="btn btn-ghost" onClick="{{ openExplore }}">Explore Institutions</button>
 <button class="btn btn-ghost" onClick="{{ openReality }}">Reality Check</button>
 </div>
@@ -1141,10 +1202,10 @@ html,body{margin:0;height:100%;background:#0d0408}
 <header class="reg-head">
 <h1 class="scr-title gold-text">Meet the Investors</h1>
 <p class="scr-sub">Membership of the Royal Exchange Society — every member begins with ₹1,00,000</p>
-<div class="count-sel" role="group" aria-label="Number of investors">
+<sc-if value="{{ reg.showCount }}"><div class="count-sel" role="group" aria-label="Number of investors">
 <span>Investors</span>
 <sc-for list="{{ reg.counts }}" as="n" hint-placeholder-count="4"><button class="count-btn {{ n.cls }}" onClick="{{ n.pick }}" aria-pressed="{{ n.on }}" aria-label="{{ n.aria }}">{{ n.n }}</button></sc-for>
-</div>
+</div></sc-if>
 </header>
 <div class="reg-cards">
 <sc-for list="{{ reg.cards }}" as="c" hint-placeholder-count="3">
@@ -1167,7 +1228,6 @@ html,body{margin:0;height:100%;background:#0d0408}
 </div>
 <div class="tok-virtue">{{ c.virtue }}</div>
 <sc-if value="{{ c.err }}"><p class="merr" role="alert">{{ c.err }}</p></sc-if>
-<button class="btn btn-gold btn-sm" onClick="{{ c.confirm }}">Confirm membership</button>
 </div>
 </sc-if>
 <sc-if value="{{ c.confirmed }}">
@@ -1176,17 +1236,14 @@ html,body{margin:0;height:100%;background:#0d0408}
 <div class="mtoken-line"><span class="mtoken art"><dc-import name="Token" kind="{{ c.token }}" hint-size="100%,100%"></dc-import></span><span>{{ c.tokenLabel }} · {{ c.virtueShort }}</span></div>
 <div class="capital"><span>Starting capital</span><b class="numw tab"><dc-import name="Num" value="{{ c.capital }}" from="{{ zero }}" prefix="₹" dur="1400"></dc-import></b></div>
 <p class="welcome">Welcome to the Royal Exchange, {{ c.name }}. Your capital awaits.</p>
-<button class="btn-link" onClick="{{ c.edit }}">Edit membership</button>
+<sc-if value="{{ c.canEdit }}"><button class="btn-link" onClick="{{ c.edit }}">Edit membership</button></sc-if>
 </div>
 </sc-if>
 </div>
 </div>
 </sc-for>
 </div>
-<footer class="reg-foot">
-<p class="reg-status" aria-live="polite">{{ reg.status }}</p>
-<button class="btn btn-gold btn-lg" onClick="{{ reg.proceed }}" disabled="{{ reg.blocked }}">Proceed to the Royal Exchange</button>
-</footer>
+<footer class="reg-foot"><p class="reg-status" aria-live="polite">{{ reg.status }}</p></footer>
 </section>
 </sc-if>
 
@@ -1275,7 +1332,6 @@ html,body{margin:0;height:100%;background:#0d0408}
 </div>
 </sc-if>
 <sc-if value="{{ ex.hint }}"><div class="plq-hint">{{ ex.hint }}</div></sc-if>
-<sc-if value="{{ ex.allDone }}"><div class="plq-cta"><button class="btn btn-gold btn-lg" onClick="{{ ex.proceed }}">Proceed to the Royal Briefing</button></div></sc-if>
 </div>
 <sc-if value="{{ ex.spot }}">
 <div class="spot" style="{{ ex.spot.vars }}" role="dialog" aria-modal="true" aria-label="House secured">
@@ -1300,7 +1356,6 @@ html,body{margin:0;height:100%;background:#0d0408}
 </div>
 <div class="spot-investor"><span class="spot-tok art"><dc-import name="Token" kind="{{ ex.spot.token }}" hint-size="100%,100%"></dc-import></span>{{ ex.spot.investor }}</div>
 <p class="spot-note">“House Secured” means {{ ex.spot.investor }} has chosen {{ ex.spot.name }} exclusively within this game. No IPO shares have been allotted — allotment is decided only after the issue closes.</p>
-<button class="btn btn-gold btn-sm" onClick="{{ ex.spotDone }}">{{ ex.spot.btn }}</button>
 </div>
 </div>
 </div>
@@ -1377,7 +1432,6 @@ html,body{margin:0;height:100%;background:#0d0408}
 <div class="br-ctl">
 <button class="btn btn-ghost" onClick="{{ br.back }}" disabled="{{ br.first }}">Back</button>
 <div class="br-dots" aria-hidden="true"><sc-for list="{{ br.dots }}" as="d" hint-placeholder-count="3"><i class="{{ d.cls }}"></i></sc-for></div>
-<button class="btn btn-gold btn-sm" onClick="{{ br.next }}">{{ br.nextLabel }}</button>
 </div>
 <button class="btn-link br-skip" onClick="{{ br.skip }}">Skip the briefing</button>
 </section>
@@ -1484,13 +1538,12 @@ html,body{margin:0;height:100%;background:#0d0408}
 </sc-for>
 <div class="center">
 <svg class="cp-watermark" viewBox="0 0 120 140" aria-hidden="true"><path d="M38 31 H82 L79 22 H41 Z M41 22 L44 7 L52 17 L60 3 L68 17 L76 7 L79 22 Z" fill="#e8c96a"></path><path d="M60 35 C74 40 90 40 100 36 L100 78 C100 106 84 124 60 134 C36 124 20 106 20 78 L20 36 C30 40 46 40 60 35 Z" fill="none" stroke="#e8c96a" stroke-width="4"></path><text x="60" y="98" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="46" font-weight="800" fill="#e8c96a">₹</text></svg>
-<div class="cp-top"><span class="cp-word gold-text">IPO MONOPOLY</span><span class="cp-chip">{{ cp.chip }}</span></div>
+<div class="cp-top"><span class="cp-chip">{{ cp.chip }}</span><sc-if value="{{ cp.stepTxt }}"><span class="cp-step">{{ cp.stepTxt }}</span></sc-if></div>
 <div class="cp-main">
 <sc-if value="{{ cp.actionMode }}">
 <div class="cp-action" key="{{ cp.key }}">
 <h2 class="cp-title">{{ cp.title }}</h2>
 <p class="cp-text">{{ cp.text }}</p>
-<sc-if value="{{ cp.btn }}"><button class="btn btn-gold btn-lg" onClick="{{ cp.btn.act }}" disabled="{{ cp.btn.dis }}">{{ cp.btn.label }}</button></sc-if>
 <sc-if value="{{ cp.note }}"><p class="cp-note">{{ cp.note }}</p></sc-if>
 </div>
 </sc-if>
@@ -1504,15 +1557,14 @@ html,body{margin:0;height:100%;background:#0d0408}
 </button>
 </sc-if>
 <div class="cp-cap" aria-live="polite">
-<div class="cp-kicker">{{ cp.kicker }}</div>
 <h3 class="cp-capt">{{ cp.capTitle }}</h3>
 <p class="cp-capx">{{ cp.capText }}</p>
-<div class="cp-flows"><sc-for list="{{ cp.flows }}" as="f" hint-placeholder-count="0"><span class="flow-chip k-{{ f.kind }}"><i></i>{{ f.label }}</span></sc-for></div>
-<sc-if value="{{ cp.tap }}"><button class="btn btn-gold tap-next" onClick="{{ cp.tap.act }}" aria-label="{{ cp.tap.aria }}"><span>{{ cp.tap.label }}</span><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7 4 L13 10 L7 16" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></button></sc-if>
+<sc-if value="{{ cp.moved }}"><div class="cp-moved k-{{ cp.moved.kind }}"><i></i><span>{{ cp.moved.text }}</span></div></sc-if>
 </div>
 </div>
 </sc-if>
 </div>
+<div class="cp-foot">
 <div class="cp-decks">
 <sc-for list="{{ cp.decks }}" as="d" hint-placeholder-count="4">
 <button class="deck {{ d.cls }}" onClick="{{ d.open }}" aria-label="{{ d.aria }}">
@@ -1526,6 +1578,7 @@ html,body{margin:0;height:100%;background:#0d0408}
 <span class="lgd k-info"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M5 3 H17 L22 8 V23 H5 Z" fill="#e3efff" stroke="#2d7be0" stroke-width="1.6"></path><path d="M8.5 12 H18.5 M8.5 15.5 H18.5 M8.5 19 H15" stroke="#2d7be0" stroke-width="1.6" stroke-linecap="round"></path></svg>Information</span>
 <span class="lgd k-sec"><svg viewBox="0 0 26 26" aria-hidden="true"><rect x="2.5" y="4" width="21" height="16" rx="2" fill="#ffe07a" stroke="#7a5408" stroke-width="1.4"></rect><path d="M6 15 L10 11 L13 13.5 L19 8" fill="none" stroke="#8a5a00" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>Securities</span>
 <button class="lgd lgd-btn k-reg" onClick="{{ ctl.reg }}" aria-pressed="{{ bd.regOn }}"><svg viewBox="0 0 26 26" aria-hidden="true"><path d="M13 2 L22 5.5 V12 C22 18 18 22 13 24 C8 22 4 18 4 12 V5.5 Z" fill="#7b45d6" stroke="#ecdfff" stroke-width="1.4"></path><path d="M9 13 L12 16 L17.5 10" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Regulation</button>
+</div>
 </div>
 </div>
 <div class="movers">
@@ -1557,12 +1610,11 @@ html,body{margin:0;height:100%;background:#0d0408}
 <div class="side-sub">{{ dash.sub }}</div>
 </div>
 <div class="ctl-row">
-<button class="icon-btn" onClick="{{ ctl.togglePause }}" aria-label="{{ ctl.pauseLabel }}" title="{{ ctl.pauseLabel }}" disabled="{{ ctl.noPause }}">
+<sc-if value="{{ ctl.showPause }}"><button class="icon-btn" onClick="{{ ctl.togglePause }}" aria-label="{{ ctl.pauseLabel }}" title="{{ ctl.pauseLabel }}">
 <sc-if value="{{ ctl.paused }}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 4 L16 10 L6 16 Z" fill="currentColor"></path></svg></sc-if>
 <sc-if value="{{ ctl.running }}"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="5" y="4" width="3.6" height="12" fill="currentColor"></rect><rect x="11.4" y="4" width="3.6" height="12" fill="currentColor"></rect></svg></sc-if>
-</button>
+</button></sc-if>
 <button class="icon-btn" onClick="{{ ctl.replay }}" aria-label="Replay the current trail" title="Replay the current trail" disabled="{{ ctl.noReplay }}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.2 10 A5.8 5.8 0 1 0 6 5.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path><path d="M3 2.8 V7.4 H7.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
-<button class="icon-btn" onClick="{{ ctl.skip }}" aria-label="Skip animation" title="Skip animation" disabled="{{ ctl.noSkip }}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 4 L10 10 L3 16 Z M10 4 L17 10 L10 16 Z" fill="currentColor"></path></svg></button>
 <button class="icon-btn" onClick="{{ ctl.reg }}" aria-pressed="{{ bd.regOn }}" aria-label="Regulatory lens" title="Show regulatory oversight"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.5 L17 4 V9.5 C17 14 13.8 17 10 18.5 C6.2 17 3 14 3 9.5 V4 Z" fill="none" stroke="currentColor" stroke-width="1.8"></path><path d="M6.8 10 L9.2 12.4 L13.4 7.6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
 <button class="icon-btn" onClick="{{ openExplore }}" aria-label="Explore institutions" title="Explore institutions"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 7 L10 2.5 L18 7 Z" fill="currentColor"></path><path d="M4.5 8.5 V15 M8.2 8.5 V15 M11.8 8.5 V15 M15.5 8.5 V15" stroke="currentColor" stroke-width="2"></path><path d="M2 17 H18" stroke="currentColor" stroke-width="2"></path></svg></button>
 </div>
@@ -1577,7 +1629,7 @@ html,body{margin:0;height:100%;background:#0d0408}
 <span class="ic-tok art"><dc-import name="Token" kind="{{ c.token }}" hint-size="100%,100%"></dc-import><span class="pc-badge" style="{{ c.pcStyle }}">{{ c.initial }}</span></span>
 <div class="ic-id">
 <div class="ic-name">{{ c.name }}</div>
-<div class="ic-house"><span class="ic-crest art"><dc-import name="Crest" kind="{{ c.house }}" hint-size="100%,100%"></dc-import></span><b>{{ c.houseName }}</b><span class="muted">₹{{ c.priceFmt }} × {{ c.lot }} shares per lot</span></div>
+<div class="ic-house"><span class="ic-crest art"><dc-import name="Crest" kind="{{ c.house }}" hint-size="100%,100%"></dc-import></span><b>{{ c.houseName }}</b><span class="muted">{{ c.houseNote }}</span></div>
 </div>
 <span class="ic-status {{ c.statusCls }}">{{ c.status }}</span>
 <button class="icon-btn sm" onClick="{{ c.toggle }}" aria-expanded="{{ c.open }}" aria-label="{{ c.toggleAria }}"><svg viewBox="0 0 20 20" aria-hidden="true" style="{{ c.chevStyle }}"><path d="M5 8 L10 13 L15 8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
@@ -1591,19 +1643,18 @@ html,body{margin:0;height:100%;background:#0d0408}
 </div>
 <div class="kv"><span>Shares applied</span><b class="tab">{{ c.sharesApplied }}</b></div>
 <div class="kv"><span>Application amount</span><b class="tab">₹{{ c.appFmt }}</b></div>
-<button class="btn btn-sm {{ c.confirmCls }}" onClick="{{ c.confirm }}">{{ c.confirmLabel }}</button>
 </div>
 </sc-if>
 <sc-if value="{{ c.showMandate }}">
 <div class="ic-mandate">
 <span class="md-ico"><svg viewBox="0 0 28 28" aria-hidden="true"><circle cx="14" cy="14" r="12.5" fill="#174A8B" stroke="#a8d0ff" stroke-width="1.5"></circle><rect x="9" y="13" width="10" height="8" rx="1.5" fill="#fff"></rect><path d="M10.8 13 V10.5 A3.2 3.2 0 0 1 17.2 10.5 V13" fill="none" stroke="#fff" stroke-width="1.8"></path></svg></span>
 <span class="md-txt">UPI mandate: block <b>₹{{ c.appFmt }}</b> · {{ c.upiId }} <span class="muted">(fictional)</span></span>
-<button class="btn btn-gold btn-xs" onClick="{{ c.authorize }}" disabled="{{ c.authDis }}">{{ c.authLabel }}</button>
+<span class="md-state">{{ c.authLabel }}</span>
 </div>
 </sc-if>
 <sc-if value="{{ c.showBal }}">
 <div class="ic-bal" style="{{ c.colsStyle }}">
-<div class="kv"><span>Total bank balance</span><b class="numw tab"><dc-import name="Num" value="{{ c.total }}" prefix="₹" hint-size="80px,17px"></dc-import></b></div>
+<div class="kv"><span>Bank balance</span><b class="numw tab"><dc-import name="Num" value="{{ c.total }}" prefix="₹" hint-size="80px,17px"></dc-import></b></div>
 <div class="kv kv-avail"><span>Available</span><b class="numw tab"><dc-import name="Num" value="{{ c.available }}" prefix="₹" hint-size="80px,17px"></dc-import></b></div>
 <div class="kv kv-blocked"><span>Blocked</span><b class="numw tab"><dc-import name="Num" value="{{ c.blocked }}" prefix="₹" hint-size="80px,17px"></dc-import></b></div>
 <sc-if value="{{ c.showSettle }}">
@@ -1707,10 +1758,6 @@ html,body{margin:0;height:100%;background:#0d0408}
 </sc-if>
 </div>
 </sc-for>
-</div>
-<div class="vd-foot">
-<sc-if value="{{ vd.canRevealAll }}"><button class="btn btn-ghost" onClick="{{ vd.revealAll }}">Reveal all remaining seals</button></sc-if>
-<sc-if value="{{ vd.allRevealed }}"><button class="btn btn-gold btn-xl" onClick="{{ vd.complete }}">Complete the Money Trail</button></sc-if>
 </div>
 <sc-if value="{{ vd.allRevealed }}"><p class="vd-note">Nothing has been debited yet. Settlement happens next: allotted amounts are debited, unused amounts are unblocked.</p></sc-if>
 <sc-if value="{{ vd.focus }}">
@@ -1892,13 +1939,12 @@ html,body{margin:0;height:100%;background:#0d0408}
 <div class="ph-amt">₹{{ ph.amt }}</div>
 <div class="ph-kind">Block only — this is not a payment</div>
 <div class="ph-dl"><span class="dk">For</span><span class="dv">{{ ph.house }} IPO</span><span class="dk">UPI ID</span><span class="dv">{{ ph.upi }}</span><span class="dk">Valid until</span><span class="dv">Allotment is finalised</span><span class="dk">Sent by</span><span class="dv">Sponsor bank via NPCI</span></div>
-<sc-if value="{{ ph.pending }}"><button class="btn btn-gold btn-sm ph-btn" onClick="{{ ph.approve }}">Approve · simulated PIN</button></sc-if>
+<sc-if value="{{ ph.pending }}"><div class="ph-wait">Waiting for approval…</div></sc-if>
 <sc-if value="{{ ph.done }}"><div class="ph-seal"><svg viewBox="0 0 120 120" aria-label="Authorized" role="img"><circle cx="60" cy="60" r="54" fill="#174A8B" stroke="#a8d0ff" stroke-width="4"></circle><circle cx="60" cy="60" r="44" fill="none" stroke="#d4e8ff" stroke-width="1.5" stroke-dasharray="3 4"></circle><path d="M38 61 L53 76 L84 44" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"></path><text x="60" y="102" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="2" fill="#d4e8ff">AUTHORIZED</text></svg></div></sc-if>
 </div>
 </sc-for>
 </div>
 <div class="md-foot">
-<button class="btn btn-ghost" onClick="{{ ov.mandate.approveAll }}" disabled="{{ ov.mandate.allDone }}">Approve all</button>
 <span class="md-note">Each bank blocks the amount only after its investor approves.</span>
 </div>
 </div>
@@ -1981,10 +2027,6 @@ html,body{margin:0;height:100%;background:#0d0408}
 <p class="vault-explain">{{ ov.vault.explain }}</p>
 </div>
 </div>
-<div class="vault-foot">
-<button class="btn btn-ghost" onClick="{{ ov.vault.skip }}" disabled="{{ ov.vault.done }}">Skip animation</button>
-<button class="btn btn-gold btn-sm" onClick="{{ ov.vault.cont }}" disabled="{{ ov.vault.notDone }}">Continue</button>
-</div>
 </div>
 </div>
 </sc-if>
@@ -2008,7 +2050,6 @@ html,body{margin:0;height:100%;background:#0d0408}
 <h3>Market Shock</h3>
 <p>{{ ov.shock.note }}</p>
 <p style="font-size:15px;color:#ffc9b5">Operational risks — mandate not approved, insufficient funds, incorrect details, fake “guaranteed allotment” offers — can be inspected in the Market Shock deck on the board.</p>
-<button class="btn btn-gold btn-sm" onClick="{{ ov.shock.cont }}">Continue</button>
 </div>
 </div>
 </div>
@@ -2046,7 +2087,6 @@ html,body{margin:0;height:100%;background:#0d0408}
 </sc-for>
 </div>
 <p class="final-note">The journey ends with electronic ownership. Trading after listing belongs to the secondary market — beyond this game.</p>
-<button class="btn btn-gold btn-lg" onClick="{{ ov.final.cont }}">Open the Royal Ledger</button>
 </div>
 </div>
 </sc-if>
@@ -2172,22 +2212,45 @@ html,body{margin:0;height:100%;background:#0d0408}
 </div>
 </div>
 </sc-if>
+<sc-if value="{{ ov.howto }}">
+<div class="ov" style="z-index:230" role="dialog" aria-modal="true" aria-label="How to use IPO Monopoly">
+<div class="ov-dim"></div>
+<div class="ov-panel howto-panel">
+<h2 class="ov-title">How to use IPO Monopoly</h2>
+<p class="ov-sub">One button does everything.</p>
+<ol class="howto-list">
+<li><b>Press the gold NEXT button</b> in the bottom-right corner to move forward. You never need to press anything else.</li>
+<li><b>Watch the board.</b> Each step shows one transfer, and NEXT lights up once it has played.<br><span class="hk k-money">Green = money</span><span class="hk k-info">Blue = information</span><span class="hk k-sec">Gold = shares</span><span class="hk k-reg">Purple = regulators</span></li>
+<li><b>Read the ledger on the right.</b> It shows each investor’s bank balance. “Blocked” money is still in the investor’s account — it is only set aside.</li>
+<li><b>Want more detail?</b> Tap any space on the board to read about that institution.</li>
+</ol>
+<p class="howto-foot">The guided tour takes about ten minutes at a comfortable pace. <a href="https://anshul-30-as.github.io/Work/guide.html" target="_blank" rel="noopener">Open the printable Teacher’s Guide</a></p>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{ dock }}">
+<div class="dock {{ dock.cls }}">
+<div class="dock-hint" aria-live="polite">{{ dock.hint }}</div>
+<button class="dock-btn" onClick="{{ dock.act }}" disabled="{{ dock.dis }}" aria-label="{{ dock.aria }}">
+<span class="dock-bar" style="{{ dock.barStyle }}" key="{{ dock.barKey }}"></span>
+<span>Next</span>
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4 L16 12 L8 20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+</button>
+</div>
+</sc-if>
 <sc-if value="{{ chrome.left }}">
 <div class="chrome-left" aria-hidden="true">
 <svg viewBox="0 0 120 140"><path d="M38 31 H82 L79 22 H41 Z M41 22 L44 7 L52 17 L60 3 L68 17 L76 7 L79 22 Z" fill="#e8c96a"></path><path d="M60 35 C74 40 90 40 100 36 L100 78 C100 106 84 124 60 134 C36 124 20 106 20 78 L20 36 C30 40 46 40 60 35 Z" fill="#5c142b" stroke="#e8c96a" stroke-width="6"></path><text x="60" y="98" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="46" font-weight="800" fill="#e8c96a">₹</text></svg>
 <span class="chrome-title">IPO MONOPOLY</span>
-<sc-if value="{{ chrome.pillLeft }}"><span class="demo-pill">Gallery Demo · predetermined educational demonstration</span></sc-if>
+<sc-if value="{{ chrome.pillLeft }}"><span class="demo-pill">Guided Tour · predetermined demonstration</span></sc-if>
 <sc-if value="{{ chrome.noPill }}"><span class="chrome-chapter">{{ chrome.chapter }}</span>
 <span class="chapters"><sc-for list="{{ chrome.dots }}" as="d" hint-placeholder-count="8"><i class="{{ d }}"></i></sc-for></span></sc-if>
 </div>
 </sc-if>
 <sc-if value="{{ chrome.right }}">
 <div class="chrome-right">
-<sc-if value="{{ chrome.pillRight }}"><span class="demo-pill">Gallery Demo · predetermined educational demonstration</span></sc-if>
-<sc-if value="{{ chrome.demoCtl }}">
-<button class="icon-btn" onClick="{{ ctl.togglePause }}" aria-label="{{ ctl.pauseLabel }}" title="{{ ctl.pauseLabel }}"><sc-if value="{{ ctl.paused }}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 4 L16 10 L6 16 Z" fill="currentColor"></path></svg></sc-if><sc-if value="{{ ctl.running }}"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="5" y="4" width="3.6" height="12" fill="currentColor"></rect><rect x="11.4" y="4" width="3.6" height="12" fill="currentColor"></rect></svg></sc-if></button>
-<button class="icon-btn" onClick="{{ demoNext }}" aria-label="Next demo step" title="Next demo step"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 4 L12 10 L4 16 Z" fill="currentColor"></path><rect x="13" y="4" width="3" height="12" fill="currentColor"></rect></svg></button>
-</sc-if>
+<sc-if value="{{ chrome.pillRight }}"><span class="demo-pill">Guided Tour · predetermined demonstration</span></sc-if>
+<button class="icon-btn help-btn" onClick="{{ openHowto }}" aria-label="How to use this game" title="How to use this game">?</button>
 <button class="icon-btn" onClick="{{ toggleMute }}" aria-label="{{ muteLabel }}" aria-pressed="{{ muted }}" title="{{ muteLabel }}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 7.5 H6.5 L11 4 V16 L6.5 12.5 H3 Z" fill="currentColor"></path><sc-if value="{{ muted }}"><path d="M13.5 7.5 L18 12.5 M18 7.5 L13.5 12.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"></path></sc-if><sc-if value="{{ soundOn }}"><path d="M13.5 7 Q16 10 13.5 13 M15.5 5 Q19.5 10 15.5 15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></sc-if></svg></button>
 <button class="icon-btn" onClick="{{ openSettings }}" aria-label="Sound and accessibility settings" title="Settings"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5 H17 M3 10 H17 M3 15 H17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path><circle cx="7" cy="5" r="2.2" fill="#18090F" stroke="currentColor" stroke-width="1.6"></circle><circle cx="13" cy="10" r="2.2" fill="#18090F" stroke="currentColor" stroke-width="1.6"></circle><circle cx="8" cy="15" r="2.2" fill="#18090F" stroke="currentColor" stroke-width="1.6"></circle></svg></button>
 <sc-if value="{{ chrome.menu }}"><button class="icon-btn" onClick="{{ askMenu }}" aria-label="Return to main menu" title="Main menu"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 15 H17 L16 8 L12.5 11 L10 5 L7.5 11 L4 8 Z" fill="currentColor"></path></svg></button></sc-if>
@@ -2507,6 +2570,7 @@ const RC_SECTIONS = [
 /* ---------------- Financial state engine (pure functions; every transition is guarded) ---------------- */
 const STATUS = ['draft','confirmed','submitted','authorized','blocked','allotted','debited','unblocked','credited'];
 const sIdx = (s) => STATUS.indexOf(s);
+const STEP_WAIT = 1800;
 const fmt = (n) => Math.round(n || 0).toLocaleString('en-IN');
 function newPlayer(i) {
   return { id:'p' + (i + 1), idx:i, name:'', token:null, house:null, member:false, lots:2, status:'draft', sharesApplied:0, appAmount:0,
@@ -2709,7 +2773,7 @@ class Component extends DCLogic {
   }
   gameKeys() { return { demo:false, auto:false, paused:false, count:3, players:[0,1,2,3,4].map(newPlayer), regErr:{}, exTurn:0, hover:'aureon', spot:null, br:0, brKey:0, bellNum:'', bellKey:0, bellCls:'count',
     stage:'apply', seqActive:false, step:null, focus:[], support:[], trails:[], history:[], tok:1, visited:[1], regOn:false, regAuto:false, regNote:'', boardEnter:false, open:{}, flash:0,
-    closed:false, processing:false, released:false, ov:{}, revealed:{}, opening:{}, vdFocus:null, vdFirst:false, edgeIdx:0, stepWait:false, stepN:0, stepOf:0 }; }
+    closed:false, processing:false, released:false, ov:{}, revealed:{}, opening:{}, vdFocus:null, vdFirst:false, edgeIdx:0, stepWait:false, stepReady:false, stepN:0, stepOf:0 }; }
   /* ---- lifecycle ---- */
   componentDidMount() { this.onResize = () => { const w = window.innerWidth, h = window.innerHeight, s = Math.min(w / 1600, h / 900); this.setState({ scale: s > 0 ? s : 1, portrait: h > w && w < 820 }); }; window.addEventListener('resize', this.onResize); window.addEventListener('orientationchange', this.onResize); this.onResize(); }
   componentWillUnmount() { window.removeEventListener('resize', this.onResize); window.removeEventListener('orientationchange', this.onResize); this.clearTimers(); this.tms.forEach(id => clearTimeout(id)); this.tms.clear(); this.snd.close(); Object.values(this.state.files || {}).forEach(f => { try { URL.revokeObjectURL(f.url); } catch (e) {} }); }
@@ -2746,7 +2810,7 @@ class Component extends DCLogic {
     this.tm(() => { this.enter(phase, o || {}); this.setState({ trans:'in' }); this.tm(() => { this.going = false; this.setState({ trans:'' }); }, 680); }, 430); }
   enter(phase, o) {
     this.clearTimers(); o = o || {};
-    this.setState({ phase, paused:false, ov:{}, settings:false });
+    this.setState({ phase, paused:false, ov:o.howto ? { howto:true } : {}, settings:false });
     if (phase === 'intro') {
       const cls = o.quick ? 'run quick' : ((o.done || this.state.introSeen) ? 'done' : 'run');
       this.setState({ introCls:cls, introSkippable:cls !== 'done' });
@@ -2772,11 +2836,12 @@ class Component extends DCLogic {
   launch() { const ok = this.snd.init(); this.snd.apply(); this.setState({ noAudio:!ok }); this.enter('intro'); }
   launchSilent() { const ok = this.snd.init(); this.snd.muted = true; this.snd.apply(); this.setState({ noAudio:!ok, muted:true }); this.enter('intro'); }
   skipIntro() { this.clearTimers(); this.setState({ introCls:'done', introSkippable:false, introSeen:true }); this.snd.setMood('menu'); if (this.isAuto()) this.autoDo(() => this.go('exchange'), 700, true); }
-  startGame() { this.clearTimers(); this.setState({ ...this.gameKeys() }); this.plan = null; this.go('register'); }
+  freshPlayers() { const names = ['Asha','Rohan','Priya','Vikram','Neha']; return [0,1,2,3,4].map(i => ({ ...newPlayer(i), name:names[i], token:TOKENS[i].id })); }
+  startGame() { this.clearTimers(); this.setState({ ...this.gameKeys(), players:this.freshPlayers() }); this.plan = null; this.go('register'); }
   startDemo() { this.clearTimers(); const ps = [0,1,2,3,4].map(newPlayer);
     DEMO_PLAYERS.forEach((d, i) => { ps[i] = { ...ps[i], name:d.name, token:d.token, house:d.house, member:true, lots:d.lots }; });
     this.plan = {}; DEMO_PLAYERS.forEach((d, i) => { this.plan[ps[i].id] = { lots:d.lots, shares:d.allotLots * HOUSE[d.house].lot }; });
-    this.setState({ ...this.gameKeys(), demo:true, count:3, players:ps }); this.go('intro', { quick:true }); }
+    this.setState({ ...this.gameKeys(), demo:true, count:3, players:ps }); this.go('register', { howto:true }); }
   openReality() { this.setState({ realityFrom:this.state.phase === 'ledger' ? 'ledger' : 'intro' }); this.go('reality'); }
   realityBack() { const f = this.state.realityFrom; this.go(f, f === 'intro' ? { done:true } : {}); }
   askMenu() { if (this.state.phase === 'intro') return; if (this.state.phase === 'ledger' || this.state.phase === 'reality') return this.menuGo(); this.setOv({ menu:true }); }
@@ -2822,22 +2887,22 @@ class Component extends DCLogic {
       const ps = this.state.players.map((p, i) => { if (i >= this.state.count) return p; const keep = { id:p.id, idx:p.idx, name:p.name, token:p.token, house:p.house, member:true };
         return { ...newPlayer(i), ...keep, lots:this.plan && this.plan[p.id] ? this.plan[p.id].lots : 2 }; });
       this.setState({ ...base, players:ps, tok:1, visited:[1], history:[], closed:false, processing:false, released:false, revealed:{}, open:{} });
-      if (this.isAuto()) this.autoDo(() => { this.allP(FIN.confirm); this.sfx('chime'); this.autoDo(() => this.submitApps(), 1700); }, 2600, true);
+      if (this.isAuto()) this.autoDo(() => this.sendBids(), 3600);
     } else { this.setState(base); this.later(() => this.beginSettle(), 900); }
   }
   mkTrail(kind, from, to, labels, dir) { const g = trailGeom(from, to, kind === 'info' ? 142 : 156, dir), id = 't' + (++this.tid);
     const dur = Math.max(4.6, Math.min(9.5, g.len / 85)); const ls = labels && labels.length ? labels : [''];
     return { id, kind, d:g.d, arrow:g.arrow, sx:g.sx, sy:g.sy, movers:ls.map((lb, i) => ({ kind, label:lb, key:id + 'm' + i, style:"offset-path:path('" + g.d + "');animation-duration:" + dur.toFixed(2) + 's;animation-delay:' + (i * dur / ls.length).toFixed(2) + 's' })) }; }
   runSeq(name, make, done) { if (this.seq) this.cancel(this.seq.timer); this.lastSeq = { name, make }; this.seq = { name, steps:make(), i:-1, done:done || null, timer:null };
-    this.setState({ seqActive:true }); this.nextStep(); }
+    if (['apply','blockReq','reveal1','settle1'].indexOf(name) >= 0) this.setState({ history:[] }); this.setState({ seqActive:true }); this.nextStep(); }
   nextStep() { const q = this.seq; if (!q) return; q.i++; if (q.i >= q.steps.length) return this.finishSeq(); const s = q.steps[q.i]; this.applyStep(s);
     if (this.state.autoPlay) { q.waiting = false; q.timer = this.later(() => this.nextStep(), (s.dur || 6000) * this.k()); this.setState({ stepWait:false, stepN:q.i + 1, stepOf:q.steps.length }); }
-    else { q.waiting = true; q.readyAt = Date.now() + 900; this.setState({ stepWait:true, stepN:q.i + 1, stepOf:q.steps.length }); } }
+    else { q.waiting = true; q.readyAt = Date.now() + STEP_WAIT; this.setState({ stepWait:true, stepReady:false, stepN:q.i + 1, stepOf:q.steps.length }); this.later(() => { if (this.seq === q) this.setState({ stepReady:true }); }, STEP_WAIT); } }
   tapNext(force) { const q = this.seq; if (!q || !q.waiting) return; if (!force && Date.now() < q.readyAt) return; q.waiting = false; this.setState({ stepWait:false }); this.sfx('click'); this.nextStep(); }
   applyStep(s) { const st = this.state; const trails = (s.trails || []).map(t => this.mkTrail(t[0], t[1], t[2], t[3], t[4]));
     const hist = st.history.concat(st.trails.map(t => ({ kind:t.kind, d:t.d }))).slice(-18);
     const prevCard = st.step && st.step.card;
-    this.setState({ trails, history:hist, focus:s.focus || [], support:s.support || [], step:{ card:s.card || null, kicker:s.kicker || '', title:s.title || '', text:s.text || '', flows:s.flows || [] }, stepKey:st.stepKey + 1, regAuto:!!s.reg, regNote:s.regNote || '' });
+    this.setState({ trails, history:hist, focus:s.focus || [], support:s.support || [], step:{ card:s.card || null, title:s.title || '', text:s.text || '', moved:s.moved || null }, stepKey:st.stepKey + 1, regAuto:!!s.reg, regNote:s.regNote || '' });
     if (s.tok) this.walkTo(s.tok);
     if (s.card && s.card !== prevCard) this.sfx('cardflip');
     if (s.sfx) this.sfx(s.sfx); else if (trails.length) this.sfx(trails[0].kind === 'money' ? 'coins' : trails[0].kind === 'sec' ? 'credit' : 'scroll');
@@ -2859,32 +2924,31 @@ class Component extends DCLogic {
   lotsBy(id, d) { const p = this.P(id); if (!p || p.status !== 'draft') return; const np = FIN.setLots(p, p.lots + d); if (np && np.lots !== p.lots) { this.setP(np); this.sfx('click'); } else this.sfx('deny'); }
   confirmApp(id) { const p = this.P(id); if (!p) return; if (p.status === 'draft') { if (this.updP(id, FIN.confirm)) this.sfx('chime'); } else if (p.status === 'confirmed' && this.state.stage === 'apply') { this.updP(id, FIN.unconfirm); this.sfx('click'); } }
   submitApps() { if (this.state.stage !== 'apply' || !this.active().every(p => p.status === 'confirmed')) return; this.allP(FIN.submit); this.setState({ stage:'applyTrail' });
-    this.runSeq('apply', () => this.mkApply(), () => { this.setState({ stage:'applyDone' }); this.autoDo(() => this.beginBlock(), 2200); }); }
+    this.runSeq('apply', () => this.mkApply(), () => { this.setState({ stage:'applyDone' }); this.beginBlock(); }); }
   lbl(fn) { return this.active().map(fn).filter(Boolean); }
-  mkApply() { const L = (s) => s;
-    return [
-      { tok:4, focus:[1,4], card:'broker', kicker:'Action 1 · Information flow', title:'Bids travel to the stockbroker', text:'Each investor places a bid in their broker’s app — company, lots, price and UPI ID. Only information moves: no money leaves any bank account.', flows:[['info','Bid details'],['money','₹0 moved']],
+  mkApply() { return [
+      { tok:4, focus:[1,4], card:'broker', title:'The bids go to the stockbroker', text:'Each investor applies through a stockbroker’s app: the company, the number of shares, the price and a UPI ID. This is only a message — no money leaves the bank.', moved:['info','Information only · ₹0 moved'],
         trails:[['info',1,4,this.lbl(p => p.name + ' · ' + p.lots + ' lot' + (p.lots > 1 ? 's' : ''))]], dur:6500 },
-      { tok:5, focus:[4,5], card:'exchange', kicker:'Action 1 · Information flow', title:'The broker uploads every bid', text:'The stock exchange records each bid on its electronic IPO platform and validates the PAN and demat details with the depositories.', flows:[['info','Bids to the bidding platform']],
-        trails:[['info',4,5,this.lbl(p => HOUSE[p.house].name + ' bid · ' + p.sharesApplied + ' sh')]], dur:6500, commit:() => this.setState({ visited:this.addVisited(5) }) },
-      { focus:[3], support:[2,5], card:'merchant', kicker:'Supporting participants', title:'Behind the scenes: the merchant banker', text:'The issuer’s merchant banker manages the issue — due diligence, the offer document and coordination with SEBI, the exchanges and the registrar. It never handles application money.', flows:[['info','Offer document'],['info','Issue timetable']],
-        trails:[['info',3,2,[L('Offer document')]],['info',3,5,[L('Issue details')]]], dur:7000 },
-      { focus:[], card:'sebi', reg:true, regNote:'SEBI sets the issue rules and registers every intermediary on this board. Regulators oversee the trail — they never receive the money.', kicker:'Regulatory oversight', title:'Who keeps the trail honest?', text:'Purple marks oversight, never money.', flows:[['reg','Oversight only']], dur:5600 }
+      { tok:5, focus:[4,5], card:'exchange', title:'The broker passes the bids to the stock exchange', text:'The stock exchange records every bid on its IPO platform and checks each investor’s PAN and demat account details.', moved:['info','Information only · ₹0 moved'],
+        trails:[['info',4,5,this.lbl(p => HOUSE[p.house].name + ' · ' + p.sharesApplied + ' shares')]], dur:6500, commit:() => this.setState({ visited:this.addVisited(5) }) },
+      { focus:[3], support:[2,5], card:'merchant', title:'Behind the scenes: the merchant banker', text:'The merchant banker manages the IPO for the company. It prepares the offer document and works with SEBI, the exchange and the registrar. It never handles the investors’ money.', moved:['info','Documents only · ₹0 moved'],
+        trails:[['info',3,2,['Offer document']],['info',3,5,['Issue details']]], dur:7000 },
+      { focus:[], card:'sebi', reg:true, regNote:'SEBI makes the IPO rules and registers every institution on this board. Regulators supervise — they never receive the money.', title:'SEBI watches over every step', text:'SEBI writes the IPO rules and registers every institution on this board. Purple lines mean supervision, not money.', moved:['reg','Supervision only · no money'], dur:5600 }
     ]; }
   /* ---- action 2: block ---- */
   beginBlock() { if (this.state.stage !== 'applyDone') return; this.setState({ stage:'blockReq' });
     this.runSeq('blockReq', () => this.mkBlockReq(), () => { this.setState({ stage:'mandate' }); this.openMandates(); }); }
   mkBlockReq() { return [
-    { tok:6, focus:[5,6], card:'sponsor', kicker:'Action 2 · Information flow', title:'The exchange alerts the sponsor bank', text:'For UPI bids, the exchange passes each bid to the sponsor bank — the issuer’s appointed bank linking the exchanges with NPCI’s UPI system.', flows:[['info','Bid & UPI details']],
+    { tok:6, focus:[5,6], card:'sponsor', title:'The exchange informs the sponsor bank', text:'For UPI applications, the exchange passes each bid to the sponsor bank — the bank the company appoints to connect the exchange with the UPI system run by NPCI.', moved:['info','Information only · ₹0 moved'],
       trails:[['info',5,6,this.lbl(p => p.name + ' · UPI bid')]], dur:6500 },
-    { tok:7, focus:[6,7], card:'upi', kicker:'Action 2 · Information flow', title:'A mandate request reaches each investor', text:'Through NPCI, the sponsor bank sends a UPI mandate request to every investor’s UPI app, asking them to block — not pay — the application amount.', flows:[['info','Mandate request'],['money','Still ₹0 moved']],
+    { tok:7, focus:[6,7], card:'upi', title:'A UPI request reaches each investor’s phone', text:'Each investor receives a request in their UPI app. It asks them to block the application amount — not to pay it.', moved:['info','Request only · still ₹0 moved'],
       trails:[['info',6,7,this.lbl(p => p.name + ': block ₹' + fmt(p.appAmount))]], dur:6000 } ]; }
   openMandates() { this.setOv({ mandate:true }); this.sfx('cardflip'); if (this.isAuto() && this.state.autoPlay) this.active().forEach((p, i) => this.later(() => this.authorize(p.id), (1100 + i * 900) * this.k())); }
   authorize(id) { const p = this.P(id); if (!p || p.status !== 'submitted' || this.state.stage !== 'mandate') return; this.updP(id, FIN.authorize); this.sfx('stamp');
     if (this.active().every(q => sIdx(q.status) >= sIdx('authorized'))) this.later(() => { if (this.state.stage !== 'mandate') return; this.setOv({ mandate:false }); this.setState({ stage:'blockTrail' });
       this.runSeq('blockAuth', () => this.mkBlockAuth(), () => this.openVault('block')); }, 1300); }
   approveAll() { this.active().forEach((p, i) => this.later(() => this.authorize(p.id), i * 380)); }
-  mkBlockAuth() { return [ { tok:8, focus:[7,8], card:'asba', kicker:'Action 2 · Authorisation', title:'Approval reaches each investor’s bank', text:'Approving with the UPI PIN instructs the investor’s own bank to block the application amount. Watch the vault.', flows:[['info','Authorisation'],['money','Funds about to be blocked — not moved']],
+  mkBlockAuth() { return [ { tok:8, focus:[7,8], card:'asba', title:'The approval reaches each investor’s bank', text:'Entering the UPI PIN tells the investor’s own bank to set the application amount aside. Next, we look inside the bank’s vault.', moved:['info','Approval only · no money moved'],
       trails:[['info',7,8,this.lbl(p => p.name + ' approved')]], dur:5200 } ]; }
   openVault(mode) { const key = 'v' + (++this.tid); this.setState({ stage:mode === 'block' ? 'vault' : 'settleVault' });
     this.setOv({ vault:{ mode, key, cls:mode === 'block' ? '' : 'closed locked', stage:0, done:false, coins:[], fill:mode === 'block' ? 0 : 1, committed:0 } });
@@ -2895,7 +2959,7 @@ class Component extends DCLogic {
       this.later(() => { V({ cls:'closed' }); this.sfx('whoosh'); this.sfx('vaultSpin'); }, 3600);
       this.later(() => V({ cls:'closed locked' }), 5000);
       this.later(() => { this.vaultCommit(); V({ cls:'closed locked stamped' }); this.sfx('vaultLock'); }, 5600);
-      this.later(() => { V({ done:true }); this.sfx('chime', 2); this.autoDo(() => this.vaultCont(), 2600); }, 6500);
+      this.later(() => { V({ done:true }); this.sfx('chime', 2); this.autoDo(() => this.vaultCont(), 2600); }, 7300);
     } else {
       this.later(() => { V({ cls:'closed' }); this.sfx('vaultSpin'); }, 700);
       this.later(() => { V({ cls:'' }); this.sfx('whoosh'); }, 2500);
@@ -2904,7 +2968,7 @@ class Component extends DCLogic {
         V({ coins:cs }); this.vaultCommit(1); this.sfx('coins'); }, 4000);
       this.later(() => { this.vaultCommit(2); this.sfx('release'); }, 6600);
       this.later(() => { V({ cls:'stamped' }); this.sfx('stamp'); }, 7100);
-      this.later(() => { V({ done:true }); this.autoDo(() => this.vaultCont(), 2600); }, 7700);
+      this.later(() => { V({ done:true }); this.autoDo(() => this.vaultCont(), 2600); }, 8400);
     } }
   vaultCommit(phase) { const v = this.state.ov.vault; if (!v) return;
     if (v.mode === 'block') { this.allP(FIN.block); this.setState({ flash:this.state.flash + 1 }); }
@@ -2913,12 +2977,12 @@ class Component extends DCLogic {
     this.vaultCommit(); this.setOv({ vault:{ ...this.state.ov.vault, cls:v.mode === 'block' ? 'closed locked stamped' : 'stamped', fill:1, coins:[], done:true } }); this.sfx(v.mode === 'block' ? 'vaultLock' : 'release');
     this.autoDo(() => this.vaultCont(), 2000); }
   vaultCont() { const v = this.state.ov.vault; if (!v || !v.done) return; this.setOv({ vault:null });
-    if (v.mode === 'block') { this.setState({ stage:'blockConfirm' }); this.runSeq('blockConfirm', () => this.mkBlockConfirm(), () => this.openEdge(0, () => { this.setState({ stage:'blockDone' }); this.autoDo(() => this.beginReveal(), 2000); })); }
+    if (v.mode === 'block') { this.setState({ stage:'blockConfirm' }); this.runSeq('blockConfirm', () => this.mkBlockConfirm(), () => { this.setState({ stage:'blockDone' }); this.beginReveal(); }); }
     else { this.setState({ stage:'settle2' }); this.runSeq('settle2', () => this.mkSettle2(), () => { this.setState({ stage:'done' }); this.openFinal(); }); } }
   mkBlockConfirm() { return [
-    { tok:8, focus:[8,6,5], card:'asba', kicker:'Action 2 · Confirmation', title:'Confirmation flows back', text:'Each bank confirms the block, and the sponsor bank updates the exchange. The money is still in each investor’s account — reserved, not spent.', flows:[['info','Block confirmed'],['money','Blocked ≠ debited']],
-      trails:[['info',8,6,['Block confirmed']],['info',6,5,['Mandate status']]], dur:6200 },
-    { focus:[], card:'rbi', reg:true, regNote:'RBI regulates the banks and payment systems, and NPCI operates UPI. Neither receives the application money.', kicker:'Regulatory oversight', title:'Who watches the banks?', text:'Purple marks oversight, never money.', flows:[['reg','Oversight only']], dur:5200 } ]; }
+    { tok:8, focus:[8,6,5], card:'asba', title:'The banks confirm the block', text:'Each bank confirms that the money is set aside, and the exchange is told. The money is still in the investor’s own account — blocked, not spent.', moved:['info','Confirmation only · blocked is not debited'],
+      trails:[['info',8,6,['Block confirmed']],['info',6,5,['Status update']]], dur:6200 },
+    { focus:[], card:'rbi', reg:true, regNote:'RBI regulates the banks and payment systems, and NPCI operates UPI. Neither receives the application money.', title:'Who watches the banks?', text:'The RBI regulates banks and payment systems, and NPCI runs UPI. Neither of them receives the application money.', moved:['reg','Supervision only · no money'], dur:5200 } ]; }
   openEdge(idx, after) { this.edgeAfter = after || null; this.setOv({ edge:{ idx:idx % EDGE_FACTS.length, key:'e' + (++this.tid) } }); this.setState({ edgeIdx:(idx + 1) % EDGE_FACTS.length }); this.sfx('cardflip'); this.later(() => this.sfx('parchment'), 300);
     if (after) this.autoDo(() => this.closeEdge(), 5400); }
   edgeNext() { const e = this.state.ov.edge; if (!e) return; this.setOv({ edge:{ idx:(e.idx + 1) % EDGE_FACTS.length, key:'e' + (++this.tid) } }); this.sfx('parchment'); }
@@ -2926,17 +2990,17 @@ class Component extends DCLogic {
   /* ---- action 3: reveal ---- */
   beginReveal() { if (this.state.stage !== 'blockDone') return; this.setState({ stage:'revealTrail' });
     this.runSeq('reveal1', () => this.mkReveal1(), () => this.openShock(SHOCKS[0], () => { this.setState({ stage:'allotTrail' });
-      this.runSeq('reveal2', () => this.mkReveal2(), () => { this.setState({ stage:'revealDone' }); this.autoDo(() => this.go('verdict'), 2200); }); })); }
+      this.runSeq('reveal2', () => this.mkReveal2(), () => { this.setState({ stage:'revealDone' }); this.go('verdict'); }); })); }
   mkReveal1() { return [
-    { tok:9, focus:[9], card:'closes', kicker:'Action 3 · The issue closes', title:'The IPO closes', text:'At the cut-off on the closing day (T), bidding stops. No new bids or mandate approvals are accepted.', flows:[['info','Bid book frozen']], sfx:'gong', dur:5200, commit:() => this.setState({ closed:true }) },
-    { tok:10, focus:[5,10], support:[6], card:'registrar', kicker:'Action 3 · Information flow', title:'The registrar receives every application', text:'The exchange sends the consolidated bid file and the banks confirm the amounts blocked. The registrar validates each bid and rejects any that are invalid.', flows:[['info','Bid file'],['info','Blocking data']],
-      trails:[['info',5,10,['Bid file']],['info',6,10,['Blocking data']]], dur:7200, commit:() => this.setState({ processing:true }) } ]; }
+    { tok:9, focus:[9], card:'closes', title:'The IPO closes', text:'On the closing day, bidding stops at the cut-off time. No new bids or UPI approvals are accepted after this.', moved:['info','Bidding closed · ₹0 moved'], sfx:'gong', dur:5200, commit:() => this.setState({ closed:true }) },
+    { tok:10, focus:[5,10], support:[6], card:'registrar', title:'The registrar collects every application', text:'The exchange sends the full list of bids, and the banks report how much is blocked. The registrar checks every application and rejects any invalid ones.', moved:['info','Information only · ₹0 moved'],
+      trails:[['info',5,10,['List of bids']],['info',6,10,['Blocked amounts']]], dur:7200, commit:() => this.setState({ processing:true }) } ]; }
   openShock(card, after) { this.shockAfter = after || null; this.setOv({ shock:card }); this.sfx('thunder'); if (after) this.autoDo(() => this.closeShock(), 6200); }
   closeShock() { this.setOv({ shock:null }); const f = this.shockAfter; this.shockAfter = null; if (f) f(); }
   allotAll() { const plan = this.plan; this.allP((p) => { if (p.status !== 'blocked') return null; let sh = plan && plan[p.id] && plan[p.id].shares != null ? plan[p.id].shares : simulateShares(p); let r = FIN.allot(p, sh); if (!r) r = FIN.allot(p, p.sharesApplied); return r; });
     this.lastPlan = {}; this.active().forEach(p => { this.lastPlan[p.id] = { lots:p.lots, shares:p.sharesAllotted }; }); this.setState({ processing:false }); }
-  mkReveal2() { return [ { tok:11, focus:[10,11], support:[3,5], card:'allotment', kicker:'Action 3 · Basis of allotment', title:'The basis of allotment is finalised', text:'With the designated stock exchange and the merchant banker, the registrar decides who receives how many shares. In an oversubscribed retail category, the minimum lot goes to as many applicants as possible — by computerised draw where needed.', flows:[['info','Shares & amount payable']],
-      trails:[['info',10,11,this.lbl(p => p.name + ' · validated')]], dur:8000, commit:() => this.allotAll() } ]; }
+  mkReveal2() { return [ { tok:11, focus:[10,11], support:[3,5], card:'allotment', title:'Who gets how many shares?', text:'The registrar, the stock exchange and the merchant banker fix the basis of allotment. When too many small investors apply, as many as possible get one lot each, chosen by a computerised draw.', moved:['info','Decision only · ₹0 moved'],
+      trails:[['info',10,11,this.lbl(p => p.name + ' · checked')]], dur:8000, commit:() => this.allotAll() } ]; }
   /* ---- the verdict ---- */
   revealEnv(id) { const s = this.state; if (s.revealed[id] || s.opening[id] || s.vdFocus) return; const p = this.P(id); if (!p || !p.outcome) return;
     if (!s.vdFirst) { this.setState({ vdFocus:{ id, cls:'beat' }, vdFirst:true }); this.sfx('heartbeat'); this.later(() => this.sfx('heartbeat'), 1100);
@@ -2951,27 +3015,62 @@ class Component extends DCLogic {
   completeTrail() { if (!this.active().every(p => this.state.revealed[p.id])) return; this.go('board', { stage:'settle' }); }
   /* ---- action 4: complete ---- */
   beginSettle() { this.setState({ stage:'settleTrail' }); this.runSeq('settle1', () => this.mkSettle1(), () => this.openVault('settle')); }
-  mkSettle1() { return [ { tok:12, focus:[10,6,8], card:'registrar', kicker:'Action 4 · Settlement instructions', title:'Debit and unblock instructions', text:'The registrar sends each investor’s debit and unblock instruction to the sponsor bank, which passes it through NPCI to the investor’s own bank.', flows:[['info','Debit ₹ allotted'],['info','Unblock the rest']],
+  mkSettle1() { return [ { tok:12, focus:[10,6,8], card:'registrar', title:'Instructions: debit some, unblock the rest', text:'The registrar tells each investor’s bank — through the sponsor bank and NPCI — how much to debit for the shares allotted and how much to unblock.', moved:['info','Instructions only · ₹0 moved'],
       trails:[['info',10,6,this.lbl(p => p.name + ': debit ₹' + fmt(p.debitDue) + ' · unblock ₹' + fmt(p.unblockDue))],['info',6,8,['Via NPCI']]], dur:7500 } ]; }
   mkSettle2() { const act = this.active(), allotted = act.filter(p => p.sharesAllotted > 0);
     const byHouse = {}; act.forEach(p => { if (p.debitDue > 0) byHouse[p.house] = (byHouse[p.house] || 0) + p.debitDue; });
     const money = act.filter(p => p.debitDue > 0).map(p => '₹' + fmt(p.debitDue) + ' · ' + HOUSE[p.house].name);
+    const tot = act.reduce((a, p) => a + (p.debitDue || 0), 0), shares = allotted.reduce((a, p) => a + p.sharesAllotted, 0);
     return [
-      { tok:12, focus:[8,12], card:'issuebank', kicker:'Action 4 · Money moves', title:money.length ? 'Money moves — for the first time' : 'No allotments, no debits', text:money.length ? 'Only the allotted amounts leave the investors’ accounts, each into its issuer’s own public issue account. Unused amounts were simply unblocked — no refund transfer is needed.' : 'No investor received shares, so nothing is debited. Every blocked rupee was simply unblocked.', flows:[['money','Allotted amounts only']],
+      { tok:12, focus:[8,12], card:'issuebank', title:money.length ? 'Money moves — for the first time' : 'No shares, so no money moves', text:money.length ? 'Only the amount for the allotted shares leaves each investor’s account. It goes into the company’s public issue account. The rest was simply unblocked — no refund is needed.' : 'No investor received shares, so nothing is debited. Every blocked rupee was simply unblocked.', moved:['money', money.length ? '₹' + fmt(tot) + ' moved from investors' : '₹0 debited'],
         trails:money.length ? [['money',8,12,money]] : [], dur:7600 },
-      { tok:14, focus:[13,14], card:'depository', kicker:'Action 4 · Securities flow', title:'Shares are created electronically', text:'The issuing company allots the shares, and the registrar executes a corporate action so the depository (NSDL or CDSL) records them in electronic form.', flows:[['sec','Electronic shares']],
-        trails:allotted.length ? [['sec',13,14,allotted.map(p => p.sharesAllotted + ' ' + HOUSE[p.house].name + ' sh')]] : [], dur:6600 },
-      { tok:16, focus:[14,15,16], card:'dp', kicker:'Action 4 · Securities flow', title:'Credited to each demat account', text:'The shares land in each allottee’s demat account, held through a depository participant. The DP provides account access — it never buys or owns the shares.', flows:[['sec','Credit to demat']],
-        trails:allotted.length ? [['sec',14,16,allotted.map(p => p.sharesAllotted + ' sh → ' + p.name)]] : [], dur:7000, commit:() => this.allP(FIN.credit) },
-      { focus:[5], card:'exchange', reg:true, regNote:'The stock exchanges grant listing and trading approval — only then may the public issue accounts release the money (Companies Act, 2013, s.40).', kicker:'Listing approval', title:'Listing and trading approval', text:'Purple marks oversight, never money.', flows:[['reg','Approval, not money']], dur:5200 },
-      { focus:[12,13], card:'issuebank', kicker:'Action 4 · Money reaches the issuers', title:'Proceeds reach each issuing company', text:'After listing approval, each public issue account releases the fresh-issue proceeds to its own company. These are gross amounts — each issuer pays its issue expenses, such as merchant banker, registrar and brokerage fees.', flows:[['money','Gross proceeds']],
+      { tok:14, focus:[13,14], card:'depository', title:'The shares are created electronically', text:'The company allots the shares, and the registrar asks the depository (NSDL or CDSL) to record them electronically. There are no paper certificates.', moved:['sec', shares ? shares + ' shares created' : 'No shares to create'],
+        trails:allotted.length ? [['sec',13,14,allotted.map(p => p.sharesAllotted + ' ' + HOUSE[p.house].name + ' shares')]] : [], dur:6600 },
+      { tok:16, focus:[14,15,16], card:'dp', title:'Shares arrive in each demat account', text:'The shares are credited to each investor’s demat account, which a depository participant keeps. The DP keeps the account — it never owns the shares.', moved:['sec', shares ? shares + ' shares credited' : 'No shares credited'],
+        trails:allotted.length ? [['sec',14,16,allotted.map(p => p.sharesAllotted + ' shares → ' + p.name)]] : [], dur:7000, commit:() => this.allP(FIN.credit) },
+      { focus:[5], card:'exchange', reg:true, regNote:'The stock exchange grants listing and trading approval. Only then may the public issue account release the money (Companies Act, 2013, section 40).', title:'The exchange approves listing', text:'The stock exchange gives listing and trading approval. Only after that may the bank release the money to the company.', moved:['reg','Approval only · no money'], dur:5200 },
+      { focus:[12,13], card:'issuebank', title:'The company receives the money', text:'The public issue account releases the money to each company. This is the gross amount — each company then pays its IPO costs, such as merchant banker, registrar and broker fees.', moved:['money', tot ? '₹' + fmt(tot) + ' to the companies' : '₹0 to the companies'],
         trails:Object.keys(byHouse).length ? [['money',12,13,Object.keys(byHouse).map(h => '₹' + fmt(byHouse[h]) + ' → ' + HOUSE[h].name)]] : [], dur:8000, commit:() => this.setState({ released:true }) }
     ]; }
   openFinal() { this.setOv({ final:true }); this.sfx('triumph'); this.autoDo(() => this.finalCont(), 6000); }
   finalCont() { this.setOv({ final:false }); this.go('ledger'); }
   /* ---- ledger ---- */
-  replayGame() { this.clearTimers(); const count = this.state.count; this.setState({ ...this.gameKeys(), count }); this.plan = null; this.go('register'); }
+  replayGame() { this.clearTimers(); const count = this.state.count; this.setState({ ...this.gameKeys(), count, players:this.freshPlayers() }); this.plan = null; this.go('register'); }
   replayTrail() { const plan = this.lastPlan; if (!plan) return; this.plan = plan; this.clearTimers(); this.setState({ auto:true }); this.go('board', { stage:'apply' }); }
+  /* ---- the one NEXT button ---- */
+  openHowto() { if (this.state.autoPlay && this.seq && !this.state.paused) { this.togglePause(); this.instPaused = true; } this.setOv({ howto:true }); this.sfx('cardflip'); }
+  closeHowto() { this.setOv({ howto:false }); if (this.instPaused) { this.instPaused = false; if (this.state.paused) this.togglePause(); } }
+  sendBids() { if (this.state.stage !== 'apply') return; this.allP(p => p.status === 'draft' ? FIN.confirm(p) : null); if (!this.active().every(p => p.status === 'confirmed')) { this.sfx('deny'); return; } this.sfx('chime'); this.submitApps(); }
+  autoPick() { const s = this.state; if (s.spot) return; const act = this.active(), p = act[s.exTurn]; if (!p || p.house) return; const taken = act.map(q => q.house).filter(Boolean);
+    const h = taken.indexOf(s.hover) < 0 ? s.hover : (HOUSES.find(x => taken.indexOf(x.id) < 0) || {}).id; if (h) this.pickHouse(h); }
+  proceedAll() { const act = this.active(); for (let i = 0; i < act.length; i++) { if (!this.state.players[i].member) { this.confirmMember(i); if (!this.state.players[i].member) return; } } this.go('exchange'); }
+  nextAction() { const s = this.state, ov = s.ov || {}, ph = s.phase, act = this.active();
+    const A = (hint, fn) => ({ hint, fn }), W = (hint, ms, key) => ({ hint, fn:null, dis:true, wait:ms || 0, waitKey:key || '' });
+    if (['launch','intro','bell','ledger','reality'].indexOf(ph) >= 0 || s.settings || ov.menu) return null;
+    if (ov.howto) return A('Press NEXT to begin', () => this.closeHowto());
+    if (ov.inst || ov.deck || ov.explore || ov.history) return A('Press NEXT to close this card', () => { if (ov.inst) this.closeInst(); else this.setOv({ deck:null, explore:false, history:false }); });
+    if (ov.edge) return A('Press NEXT to close the book', () => this.closeEdge());
+    if (ov.shock) return A('Press NEXT to continue', () => this.closeShock());
+    if (ov.final) return A('Press NEXT to see the final ledger', () => this.finalCont());
+    if (ov.vault) { const v = ov.vault; return v.done ? A('Press NEXT to continue', () => this.vaultCont()) : W('Watch the vault…', v.mode === 'block' ? 7300 : 8400, v.key); }
+    if (ov.mandate) return act.every(p => p.status === 'submitted') ? A('Press NEXT to approve all the UPI requests', () => this.approveAll()) : W('Approving with the UPI PIN…');
+    if (ph === 'register') return A(s.demo ? 'Meet the three investors, then press NEXT' : 'Type new names if you like, then press NEXT', () => this.proceedAll());
+    if (ph === 'exchange') { if (s.spot) return A('Press NEXT to continue', () => this.spotDone());
+      if (act.every(p => p.house)) return A('Each investor has chosen a company. Press NEXT', () => this.go('briefing'));
+      const p = act[s.exTurn]; return A('Press NEXT to pick a company for ' + (p ? p.name : 'this investor') + ' — or tap one yourself', () => this.autoPick()); }
+    if (ph === 'briefing') return A(s.br < 2 ? 'Read the page, then press NEXT' : 'Press NEXT to ring the opening bell', () => this.brNext());
+    if (ph === 'verdict') { if (s.vdFocus || Object.keys(s.opening || {}).length) return W('Opening the envelope…', s.vdFocus ? 6000 : 750, s.vdFocus ? 'vf' + s.vdFocus.id : '');
+      const nx = act.find(p => !s.revealed[p.id]); if (nx) return A('Press NEXT to open ' + nx.name + '’s envelope', () => this.revealEnv(nx.id));
+      return A('Press NEXT to watch the money settle', () => this.completeTrail()); }
+    if (ph === 'board') { const q = this.seq;
+      if (q) { if (s.autoPlay) return A('Playing by itself — press NEXT to skip ahead', () => { this.cancel(q.timer); this.nextStep(); });
+        if (q.waiting && s.stepReady) return A(s.stepN >= s.stepOf ? 'Press NEXT to continue' : 'Press NEXT for the next step', () => this.tapNext(true));
+        return W('Watch the board…', STEP_WAIT, 'sw' + s.stepKey); }
+      if (s.stage === 'apply') return A(this.isAuto() ? 'Press NEXT to send the bids' : 'Choose lots on the right, then press NEXT', () => this.sendBids());
+      if (s.stage === 'done') return A('Press NEXT to see the results', () => this.openFinal());
+      return W('Watch the board…'); }
+    return null; }
+  advance() { if (this.going) return; const a = this.nextAction(); if (!a || a.dis || !a.fn) return; this.sfx('click'); a.fn(); }
   /* ---- institutions & decks ---- */
   openInst(key) { if (this.seq && !this.state.paused) { this.togglePause(); this.instPaused = true; } this.setOv({ inst:key }); this.sfx('cardflip'); }
   closeInst() { this.setOv({ inst:null }); if (this.instPaused) { this.instPaused = false; if (this.state.paused) this.togglePause(); } }
@@ -2996,7 +3095,7 @@ class Component extends DCLogic {
       rootCls:[s.rm ? 'rm' : '', s.paused ? 'paused' : ''].join(' '), stageStyle:'transform:translate(-50%,-50%) scale(' + s.scale.toFixed(4) + ')',
       transCls:s.trans, demoMode:s.demo, muted:s.muted, soundOn:!s.muted, muteLabel:s.muted ? 'Unmute sound' : 'Mute sound', noAudio:s.noAudio, rmOn:s.rm, rmLabel:s.rm ? 'On — reduced' : 'Off — full motion',
       launch:B('launch'), launchSilent:B('launchSilent'), skipIntro:B('skipIntro'), startGame:B('startGame'), startDemo:B('startDemo'), openReality:B('openReality'), openExplore:this.hk('openExplore', () => { this.setOv({ explore:true }); this.sfx('cardflip'); }),
-      toggleMute:B('toggleMute'), openSettings:this.hk('openSettings', () => this.setState({ settings:true })), closeSettings:this.hk('closeSettings', () => this.setState({ settings:false })), askMenu:B('askMenu'), toggleRM:B('toggleRM'), demoNext:B('demoNext'),
+      toggleMute:B('toggleMute'), openSettings:this.hk('openSettings', () => this.setState({ settings:true })), closeSettings:this.hk('closeSettings', () => this.setState({ settings:false })), askMenu:B('askMenu'), toggleRM:B('toggleRM'), demoNext:B('demoNext'), openHowto:B('openHowto'),
       tilt:B('tilt'), untilt:B('untilt'), toggleAutoPlay:B('toggleAutoPlay'), autoPlayOn:!!s.autoPlay, autoPlayLabel:s.autoPlay ? 'Auto-play — advances by itself' : 'Tap for each step', rotate:!!s.portrait && !s.rotateOk, dismissRotate:this.hk('rotOk', () => this.setState({ rotateOk:true })),
       intro:{ cls:s.introCls, skippable:s.introSkippable },
       vol:{ master:s.vol.master, music:s.vol.music, sfx:s.vol.sfx, onMaster:this.hk('vm', e => this.setVol('master', e)), onMusic:this.hk('vmu', e => this.setVol('music', e)), onSfx:this.hk('vs', e => this.setVol('sfx', e)) },
@@ -3004,7 +3103,7 @@ class Component extends DCLogic {
         pillLeft:s.demo && ['register','exchange','briefing','verdict','ledger','reality'].indexOf(ph) >= 0, noPill:!s.demo, pillRight:s.demo && (is.board || is.bell),
         right:!is.launch, demoCtl:autoMode && !is.intro && !is.launch, menu:!is.intro && !is.launch },
       ctl:{ paused:s.paused, running:!s.paused, pauseLabel:s.paused ? 'Resume' : 'Pause', togglePause:B('togglePause'), replay:B('replay'), skip:this.hk('skipAny', () => { if (this.seq) this.skipSeq(); else if (this.state.ov.vault) this.vaultSkip(); }),
-        noPause:false, noReplay:!this.lastSeq, noSkip:!(s.seqActive || (ov.vault && !ov.vault.done)), reg:B('toggleReg') },
+        noPause:false, showPause:!!s.autoPlay && (s.seqActive || !!ov.vault), noReplay:!this.lastSeq, noSkip:!(s.seqActive || (ov.vault && !ov.vault.done)), reg:B('toggleReg') },
       ov:{ settings:s.settings }
     };
     vm.ov.settings = s.settings;
@@ -3018,17 +3117,19 @@ class Component extends DCLogic {
     if (is.ledger) vm.led = this.vmLedger();
     if (is.reality) vm.rc = this.vmReality();
     Object.assign(vm.ov, this.vmOverlays());
+    const na = (s.portrait && !s.rotateOk) ? null : this.nextAction();
+    vm.dock = na ? { hint:na.hint, act:B('advance'), dis:!!na.dis, aria:'Next. ' + na.hint, cls:(na.dis ? (na.wait ? 'is-wait' : 'is-off') : 'is-ready') + (s.phase === 'exchange' ? ' stack' : ''), barStyle:na.wait ? 'animation-duration:' + na.wait + 'ms' : '', barKey:'w' + (na.waitKey || 'x') } : null;
     return vm;
   }
   vmRegister() { const s = this.state, act = this.active();
     const cards = act.map((p, i) => { const tok = TOKEN[p.token];
       return { key:p.id, num:String(i + 1).padStart(2, '0'), cls:p.member ? 'confirmed' : '', crestKind:p.token || 'blank', confirmed:p.member, editing:!p.member, inputId:'nm-' + p.id, name:p.name,
-        onName:this.hk('nm' + i, e => this.onName(i, e)), virtue:tok ? tok.label + ' — ' + tok.virtue : 'Choose the figure that represents you', err:s.regErr[i] || '', confirm:this.hk('cm' + i, () => this.confirmMember(i)), edit:this.hk('ed' + i, () => this.editMember(i)),
+        onName:this.hk('nm' + i, e => this.onName(i, e)), virtue:tok ? tok.label + ' — ' + tok.virtue : 'Choose the figure that represents you', err:s.regErr[i] || '', confirm:this.hk('cm' + i, () => this.confirmMember(i)), edit:this.hk('ed' + i, () => this.editMember(i)), canEdit:!s.demo,
         token:p.token || 'bull', tokenLabel:tok ? tok.label : '', virtueShort:tok ? tok.virtue : '', capital:START_CAPITAL,
         tokens:TOKENS.map(t => { const taken = act.some((q, j) => j !== i && q.token === t.id); return { id:t.id, label:t.label.replace('The ', ''), cls:p.token === t.id ? 'sel' : '', taken, sel:p.token === t.id, aria:t.label + ' — ' + t.virtue + (taken ? ' (taken)' : ''), pick:this.hk('tk' + i + t.id, () => this.pickToken(i, t.id)) }; }) }; });
     const done = act.filter(p => p.member).length;
     return { cards, counts:[2,3,4,5].map(n => ({ n, on:s.count === n, cls:s.count === n ? 'on' : '', aria:n + ' investors', pick:this.hk('cnt' + n, () => this.setCount(n)) })),
-      status:done === act.length ? 'All ' + act.length + ' members are registered. The Royal Exchange awaits.' : done + ' of ' + act.length + ' members registered', blocked:done !== act.length, proceed:this.b('proceedReg') }; }
+      status:done === act.length ? 'All ' + act.length + ' investors are ready. Each starts with ₹1,00,000.' : act.length + ' investors · names and tokens can be changed', blocked:done !== act.length, proceed:this.b('proceedReg'), showCount:!s.demo }; }
   vmExchange() { const s = this.state, act = this.active(), spotH = s.spot ? HOUSE[s.spot.id] : null;
     const houses = HOUSES.map(h => { const owner = act.find(p => p.house === h.id);
       return { id:h.id, src:ASSETS.portraits[h.id].src || '', name:h.name, title:h.title, sector:h.sector, priceFmt:fmt(h.price), lot:h.lot, minFmt:fmt(h.price * h.lot), taken:!!owner, takenBy:owner ? owner.name : '', takenToken:owner ? owner.token : 'bull',
@@ -3042,7 +3143,7 @@ class Component extends DCLogic {
       spot:spotH ? (() => { const p = this.P(s.spot.pid); return { id:spotH.id, src:ASSETS.portraits[spotH.id].src || '', name:spotH.name, title:spotH.title, character:spotH.character, token:p.token, investor:p.name, vars:'--jewel:' + spotH.jewel + ';--jewel2:' + spotH.jewel2, btn:act.every(q => q.house) ? 'Continue' : 'Next investor' }; })() : null }; }
   statusOf(p) { const s = this.state;
     switch (p.status) {
-      case 'draft': return ['Choosing lots','st-draft']; case 'confirmed': return ['Ready','st-info']; case 'submitted': return ['Bid submitted','st-info']; case 'authorized': return ['Mandate approved','st-info'];
+      case 'draft': return this.isAuto() ? ['Ready to apply','st-info'] : ['Choosing lots','st-draft']; case 'confirmed': return ['Ready','st-info']; case 'submitted': return ['Bid submitted','st-info']; case 'authorized': return ['Mandate approved','st-info'];
       case 'blocked': return ['Funds blocked','st-block']; case 'allotted': return s.revealed[p.id] ? [OUT[p.outcome].sub,'st-' + (p.outcome === 'full' ? 'full' : p.outcome === 'partial' ? 'part' : 'none')] : ['Verdict sealed','st-wait'];
       case 'debited': case 'unblocked': return ['Settling','st-block'];
       case 'credited': return p.sharesCredited > 0 ? ['Shares owned','st-done'] : ['Capital preserved','st-none']; }
@@ -3075,43 +3176,44 @@ class Component extends DCLogic {
     const A = (title, text, btn, note) => ({ title, text, btn, note });
     let a;
     switch (stage) {
-      case 'apply': a = A('Place your bids', 'Choose between one and six lots for each investor on the right, then confirm. Application amount = issue price × lot size × number of lots.', { label:'Submit Applications', act:this.b('submitApps'), dis:!allConf }, allConf ? 'Every application is confirmed. Nothing has been debited.' : 'No money moves at this stage.'); break;
+      case 'apply': a = this.isAuto() ? A('Send the bids', 'Each investor applies for shares in one company. Every bank balance on the right starts at ₹1,00,000.', null, 'No money moves at this stage.') : A('Choose how many lots', 'Use − and + on the right to set the lots for each investor. Amount = issue price × shares per lot × lots.', null, 'No money moves at this stage.'); break;
       case 'applyDone': a = A('Applications submitted', 'Every bid is recorded on the exchange’s bidding platform — and not a single rupee has left any bank account.', { label:'Begin Action 2 · Block', act:this.b('beginBlock'), dis:false }, 'Next: authorise UPI mandates and block funds.'); break;
-      case 'mandate': a = A('Authorize your mandates', 'Each investor has a UPI mandate request. Approving it lets the bank block — not pay — the application amount.', { label:'Open Mandate Requests', act:this.hk('om', () => this.setOv({ mandate:true })), dis:false }, 'You can also approve from each investor’s row.'); break;
+      case 'mandate': a = A('Approve the UPI requests', 'Each investor’s phone shows a request to block — not pay — the application amount.', null, ''); break;
       case 'blockDone': a = A('Funds blocked, not debited', 'Each application amount is reserved inside its investor’s own bank account. Total balances are unchanged; available balances are lower.', { label:'Begin Action 3 · Reveal', act:this.b('beginReveal'), dis:false }, 'Next: the issue closes and the registrar takes over.'); break;
       case 'revealDone': a = A('The verdicts are sealed', 'The basis of allotment is final. Break the royal seals in the throne room to discover each simulated outcome.', { label:'Enter the Verdict', act:this.hk('gv', () => this.go('verdict')), dis:false }, 'Nothing is debited until settlement.'); break;
       case 'done': a = A('Ownership complete', 'Allotted money has reached the issuers, unused funds are free again and shares sit in demat accounts.', { label:'Open the Royal Ledger', act:this.hk('gl', () => this.go('ledger')), dis:false }, ''); break;
-      case 'vault': case 'settleVault': a = A('Inside the Golden ASBA Vault', 'The vault shows what happens inside each investor’s own bank account.', null, ''); break;
-      default: a = A('The trail is moving', 'Watch the board: green is money, blue is information, gold is securities, purple is oversight.', null, '');
+      case 'done': a = A('The journey is complete', 'The companies have their money, unused money is free again, and the shares sit in demat accounts.', null, ''); break;
+      case 'vault': case 'settleVault': a = A('Inside the investor’s bank', 'The vault shows what happens inside each investor’s own bank account.', null, ''); break;
+      default: a = A('Watch the board', 'Green is money, blue is information, gold is shares and purple is supervision.', null, '');
     }
     const step = s.step, trailMode = s.seqActive && !!step;
     const ci = step && step.card ? INST[step.card] : null;
-    const cp = { chip:'Action ' + actionN + ' of 4 · ' + ['Apply','Block','Reveal','Complete'][actionN - 1], actionMode:!trailMode, trailMode, key:'k' + s.stepKey + (trailMode ? 't' : 'a' + stage),
-      title:a.title, text:a.text, btn:a.btn, note:a.note,
+    const cp = { chip:'Action ' + actionN + ' of 4 · ' + ['Apply','Block','Reveal','Complete'][actionN - 1], stepTxt:trailMode && s.stepOf > 1 ? 'Step ' + s.stepN + ' of ' + s.stepOf : '', actionMode:!trailMode, trailMode, key:'k' + s.stepKey + (trailMode ? 't' : 'a' + stage),
+      title:a.title, text:a.text, note:a.note, moved:step && step.moved ? { kind:step.moved[0], text:step.moved[1] } : null,
       card:ci ? { who:ci.who || 'chancellor', name:ci.name, royal:ci.royal, aria:'Open the full profile of ' + ci.name, open:this.hk('cpcard' + step.card, () => this.openInst(step.card)) } : null,
-      kicker:step ? (s.stepOf > 1 ? 'Step ' + s.stepN + ' of ' + s.stepOf + ' · ' : '') + step.kicker : '', tap:trailMode && s.stepWait ? { act:this.b('tapNext'), label:s.stepN >= s.stepOf ? 'Tap to continue' : 'Tap for next step', aria:(s.stepN >= s.stepOf ? 'Continue' : 'Next step') + ' (step ' + s.stepN + ' of ' + s.stepOf + ')' } : null, capTitle:step ? step.title : '', capText:step ? step.text : '', flows:step ? step.flows.map(f => ({ kind:f[0], label:f[1] })) : [],
+      capTitle:step ? step.title : '', capText:step ? step.text : '',
       decks:DECKS.map(d => ({ who:d.who, name:d.name, aria:'Open the ' + d.name + ' deck', open:this.hk('deck' + d.key, () => this.openDeck(d.key)),
         cls:(d.key === 'inner' && trailMode && ci) || (d.key === 'shock' && (stage === 'revealTrail' || !!(s.ov || {}).shock)) || (d.key === 'verdict' && stage === 'revealDone') || (d.key === 'edge' && stage === 'blockDone') ? 'lit' : '' })) };
-    const trk = [['Apply','Bid via broker'],['Block','Mandate & ASBA'],['Reveal','Allotment'],['Complete','Settle & own']].map((t, i) => ({ n:i + 1, label:t[0], desc:t[1], cls:i + 1 < actionN || (i + 1 === actionN && stage === 'done') ? 'done' : i + 1 === actionN ? 'now' : '' }));
-    const subs = { apply:'Action 1 · choose lots, then confirm each investor', applyDone:'Bids recorded — no money has moved', mandate:'Action 2 · approve each simulated UPI mandate', blockDone:'Funds blocked inside each bank account', revealDone:'Allotment sealed — awaiting the Verdict', done:'Journey complete — balances are final' };
+    const trk = [['Apply','Send the bids'],['Block','Set money aside'],['Reveal','Allot shares'],['Complete','Pay & own']].map((t, i) => ({ n:i + 1, label:t[0], desc:t[1], cls:i + 1 < actionN || (i + 1 === actionN && stage === 'done') ? 'done' : i + 1 === actionN ? 'now' : '' }));
+    const subs = { apply:'Each investor starts with ₹1,00,000', mandate:'Waiting for UPI approval', done:'Journey complete — balances are final' };
     const cards = act.map(p => this.vmDashCard(p, stage));
     return { bd:{ scrCls:s.boardEnter ? 'enter' : '', boardCls:regOn ? 'reg-on' : '', tiles, history:s.history, trails:s.trails, movers, pieces, regLines, regOn,
         regShields:REG_SHIELDS.map(r => ({ name:r.name, desc:r.desc, style:'left:' + r.x + 'px;top:' + r.y + 'px' })), regNote:s.regNote || 'Regulators oversee every step — they never receive the investors’ application money.' },
-      cp, dash:{ sub:subs[stage] || 'Live private-banking ledger · values update with every event', tracker:trk, cards } }; }
+      cp, dash:{ sub:subs[stage] || 'Bank balances update as money moves', tracker:trk, cards } }; }
   pieceStyle(n, i, c, col) { const t = TILES[n], sp = 36, span = (c - 1) * sp; let x, y;
     if (n === 1) { x = 134 + i * sp; y = 98; } else if (n === 5) { x = 674 - span + i * sp; y = 98; } else if (n === 9) { x = 674 - span + i * sp; y = 680; } else if (n === 13) { x = 134 + i * sp; y = 680; }
     else if (n < 5) { x = t.cx - 26 - span / 2 + i * sp; y = 98; } else if (n < 9) { x = 680; y = t.cy - 31 - span / 2 + i * sp; } else if (n < 13) { x = t.cx - 26 - span / 2 + i * sp; y = 680; } else { x = 128; y = t.cy - 31 - span / 2 + i * sp; }
     return 'left:' + Math.round(x) + 'px;top:' + Math.round(y) + 'px;z-index:' + (12 + i) + ';--pc:' + col; }
   vmDashCard(p, stage) { const s = this.state, h = HOUSE[p.house] || HOUSES[0], st = this.statusOf(p), si = sIdx(p.status), open = !!s.open[p.id];
-    const showLots = stage === 'apply' && si <= 1, showMandate = stage === 'mandate' && si >= 2 && si <= 3, showBal = !showLots && !showMandate && si >= 2;
+    const showLots = stage === 'apply' && si <= 1 && !this.isAuto(), showMandate = stage === 'mandate' && si >= 2 && si <= 3, showBal = !showLots && !showMandate;
     const showSettle = si >= sIdx('debited'), showShares = p.status === 'credited'; const pct = (v) => 'width:' + Math.max(0, Math.min(100, v / START_CAPITAL * 100)).toFixed(2) + '%';
     const app = appOf(p);
-    return { key:p.id, initial:(p.name || '?').charAt(0).toUpperCase(), pcStyle:'background:' + PCOL[p.idx % 5], token:p.token || 'bull', name:p.name, house:h.id, houseName:h.name, priceFmt:fmt(h.price), lot:h.lot, status:st[0], statusCls:st[1], vars:'--jewel:' + h.jewel + ';--jewel2:' + h.jewel2,
+    return { key:p.id, initial:(p.name || '?').charAt(0).toUpperCase(), pcStyle:'background:' + PCOL[p.idx % 5], token:p.token || 'bull', name:p.name, house:h.id, houseName:h.name, priceFmt:fmt(h.price), lot:h.lot, houseNote:'applies for ' + (si >= 2 ? p.sharesApplied : p.lots * h.lot) + ' shares · ₹' + fmt(si >= 2 ? p.appAmount : app), status:st[0], statusCls:st[1], vars:'--jewel:' + h.jewel + ';--jewel2:' + h.jewel2,
       cls:[s.flash && si >= 4 ? 'flash' : '', open ? 'open' : ''].join(' '), open, toggle:this.hk('op' + p.id, () => this.setState({ open:{ ...this.state.open, [p.id]:!this.state.open[p.id] } })), toggleAria:(open ? 'Hide' : 'Show') + ' details for ' + p.name, chevStyle:open ? 'transform:rotate(180deg)' : '',
       showLots, lotAria:'Lots for ' + p.name, lots:p.lots, lotWord:p.lots === 1 ? 'lot' : 'lots', minus:this.hk('mi' + p.id, () => this.lotsBy(p.id, -1)), plus:this.hk('pl' + p.id, () => this.lotsBy(p.id, 1)),
       minDis:p.status !== 'draft' || p.lots <= 1, maxDis:p.status !== 'draft' || p.lots >= MAX_LOTS || (p.lots + 1) * h.lot * h.price > p.available,
       sharesApplied:p.lots * h.lot, appFmt:fmt(si >= 2 ? p.appAmount : app), confirm:this.hk('cf' + p.id, () => this.confirmApp(p.id)), confirmCls:p.status === 'confirmed' ? 'btn-done' : 'btn-gold', confirmLabel:p.status === 'confirmed' ? 'Confirmed ✓' : 'Confirm',
-      showMandate, upiId:(p.name || 'investor').toLowerCase().replace(/[^a-z]/g, '').slice(0, 10) + '@royalbank', authorize:this.hk('au' + p.id, () => this.authorize(p.id)), authDis:p.status !== 'submitted', authLabel:p.status === 'submitted' ? 'Authorize' : 'Authorized',
+      showMandate, upiId:(p.name || 'investor').toLowerCase().replace(/[^a-z]/g, '').slice(0, 10) + '@royalbank', authorize:this.hk('au' + p.id, () => this.authorize(p.id)), authDis:p.status !== 'submitted', authLabel:p.status === 'submitted' ? 'Waiting' : 'Approved ✓',
       showBal, colsStyle:'--cols:' + (showShares ? 6 : showSettle ? 5 : 3), total:p.total, available:p.available, blocked:p.blocked, showSettle, debited:p.debited, unblocked:p.unblocked, showShares, owned:p.sharesCredited,
       barAvail:pct(p.available), barBlocked:pct(p.blocked), barDebit:pct(START_CAPITAL - p.total),
       details:[['Application amount','₹' + fmt(si >= 2 ? p.appAmount : app)],['Shares applied',String(si >= 2 ? p.sharesApplied : p.lots * h.lot)],['Total bank balance','₹' + fmt(p.total)],['Available funds','₹' + fmt(p.available)],['Blocked funds','₹' + fmt(p.blocked)],['Shares allotted',si >= 5 && s.revealed[p.id] !== false && (s.revealed[p.id] || si >= 6) ? String(p.sharesAllotted) : '—'],['Amount debited','₹' + fmt(p.debited)],['Amount unblocked','₹' + fmt(p.unblocked)]].map(d => ({ k:d[0], v:d[1] })),
@@ -3169,6 +3271,7 @@ class Component extends DCLogic {
         tags:[i.typeShort, typeof i.n === 'number' ? 'Board space ' + i.n : 'Oversight layer', 'Primary market'], flows:(i.flows || []).map(f => ({ kind:f[0], label:f[1] })), rows:rows.map(r => ({ k:r[0], v:r[1], cls:r[2] || '' })),
         sources:i.sources, srcVal:s.src[k] || '', onSrc:this.hk('src' + k, e => this.srcSet(k, e)), hasFee:/verify/i.test(i.fee), feeVal:s.fee[k] || '', onFee:this.hk('fee' + k, e => this.feeSet(k, e)), close:this.b('closeInst') }; }
     if (ov.history) o.history = { close:this.hk('ch', () => this.setOv({ history:false })), players:act.map(p => ({ token:p.token, name:p.name, houseName:(HOUSE[p.house] || HOUSES[0]).name, items:p.history })) };
+    if (ov.howto) o.howto = true;
     if (ov.menu) o.menu = { stay:this.hk('ms', () => this.setOv({ menu:false })), go:this.b('menuGo') };
     return o; }
 }
