@@ -4,11 +4,12 @@ An educational browser game that follows an Indian fresh-issue IPO application t
 
 **Play:** https://anshul-30-as.github.io/Work/ (desktop or laptop browser; sound optional)
 
-**Teacher’s Guide:** https://anshul-30-as.github.io/Work/guide.html — also as a printable [PDF](docs/Teacher-Guide.pdf).
+**Teacher’s Guide:** https://anshul-30-as.github.io/Work/guide.html — also as a printable [PDF](docs/Teacher-Guide.pdf). It is not linked from inside the game.
 
 ## What is inside
 
-- Eight screens: The Grand Entrance, Meet the Investors, The Royal Exchange, The Royal Briefing, The Opening Bell, The Royal Money Trail, The Verdict and The Royal Ledger, plus Reality Check and an institution explorer.
+- Eight screens: The Grand Entrance, Meet the Investors, The Royal Exchange, The Royal Briefing, The Opening Bell, The Royal Money Trail, The Verdict and The Royal Ledger, plus an institution explorer.
+- The board fills most of the screen. The investors’ bank balances live in a pull-out panel on the right: click **Investors** to open it and **Hide** to close it.
 - A 16-space board with four animated trails: green for money, blue for information, gold for securities and purple for regulatory oversight.
 - One gold **NEXT** button in the bottom-right corner drives the whole game. The message beside it says what it will do, and it stays grey while something is still moving. Settings → Money trail → Auto-play makes it advance by itself.
 - The **Guided Tour** is a predetermined classroom demonstration (Ananya · AUREON full allotment, Kabir · NEXORA partial, Meera · VERDANT none) that takes 34 presses of NEXT, about ten minutes.

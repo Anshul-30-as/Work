@@ -928,6 +928,41 @@ a.btn{text-decoration:none;display:inline-flex;align-items:center}
 .howto-foot{margin:6px 0 0;font:500 16px/1.5 'Inter',sans-serif;color:#E8D3A2}
 .howto-foot a{color:#f3dc8a}
 
+/* ===== 20. WIDE BOARD + PULL-OUT INVESTOR PANEL ===== */
+.board{transition:width .55s cubic-bezier(.2,.8,.2,1)}
+.tile{transition:box-shadow .35s,filter .35s,left .55s cubic-bezier(.2,.8,.2,1),width .55s cubic-bezier(.2,.8,.2,1)}
+.trail-svg,.movers,.reg-layer{width:100%;height:100%}
+.center{left:162px;top:162px;right:162px;bottom:162px;width:auto;height:auto}
+.board-inner{left:130px;top:130px;right:130px;bottom:130px;width:auto;height:auto;transition:none}
+.board-scr.panel-off .cp-trail{justify-content:center;gap:28px}
+.board-scr.panel-off .cp-cap{flex:0 1 640px}
+.board-scr.panel-off .cp-capt{font-size:29px}
+.board-scr.panel-off .cp-capx{font-size:19px;line-height:1.55}
+.board-scr.panel-off .cp-text{max-width:680px;font-size:20px}
+.board-scr.panel-off .cp-title{font-size:34px}
+.board-scr.panel-off .ic-card{width:160px;height:240px}
+.board-scr.panel-off .ic-art{height:176px}
+.board-scr.panel-off .ic-band{height:64px}
+.board-scr.panel-off .tile-name{font-size:17px}
+.board-scr.panel-off .tile.s-h .tile-art{width:56px;height:56px}
+.side{transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .35s ease,visibility 0s}
+.board-scr.panel-off .side{transform:translateX(110%);opacity:0;visibility:hidden;pointer-events:none;transition:transform .5s cubic-bezier(.2,.8,.2,1),opacity .35s ease,visibility 0s linear .5s}
+.side-hide{padding:8px 12px;margin-right:4px}
+.strip{position:absolute;left:1340px;right:20px;top:74px;display:flex;flex-direction:column;align-items:stretch;gap:14px;z-index:20;animation:fadeIn .5s ease .25s both}
+.strip-note{align-self:flex-end;max-width:240px;padding:8px 12px;border-radius:14px;background:rgba(103,64,139,.9);box-shadow:inset 0 0 0 1px rgba(232,211,162,.55);font:700 11px/1.35 'Inter',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#fff;text-align:center}
+.panel-tab{position:relative;margin-top:150px;display:flex;flex-direction:column;align-items:center;gap:6px;padding:20px 14px 18px 30px;border:0;border-radius:14px 0 0 14px;margin-right:-20px;cursor:pointer;color:#F5EFE3;background:linear-gradient(180deg,rgba(90,21,48,.97),rgba(38,7,15,.97));box-shadow:inset 0 0 0 1.5px rgba(212,175,55,.75),0 14px 30px rgba(0,0,0,.5);transition:transform .25s,box-shadow .25s}
+.panel-tab:hover{transform:translateX(-6px);box-shadow:inset 0 0 0 1.5px #f3dc8a,0 14px 30px rgba(0,0,0,.5)}
+.panel-tab b{font:700 21px/1.1 'Cinzel',serif;letter-spacing:.08em;color:#f3dc8a}
+.panel-tab small{font:600 14px/1.2 'Inter',sans-serif;color:#E8D3A2}
+.pt-arrow{position:absolute;left:8px;top:50%;margin-top:-18px;font:700 30px/36px 'Inter',sans-serif;color:#f3dc8a;animation:nudge 1.8s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(-5px)}}
+.pt-faces{display:flex;gap:4px;margin-bottom:4px}
+.pt-faces i{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:800 14px/1 'Inter',sans-serif;font-style:normal;color:#1a0408;box-shadow:0 0 0 2px #fff,0 2px 6px rgba(0,0,0,.5)}
+.strip-btn{display:flex;align-items:center;justify-content:center;gap:8px;padding:12px 10px;border:0;border-radius:10px;cursor:pointer;font:700 15px/1 'Inter',sans-serif;color:#F5EFE3;background:rgba(24,9,15,.85);box-shadow:inset 0 0 0 1px rgba(212,175,55,.6)}
+.strip-btn svg{width:18px;height:18px}
+.strip-btn:disabled{opacity:.4;cursor:default}
+.dock.narrow .dock-hint{max-width:240px;font-size:15px}
+
 /* ===== 18. MOTION PREFERENCES ===== */
 .ipo-root.paused .board-scr *,.ipo-root.paused .ov-cine *{animation-play-state:paused!important}
 .ipo-root.rm .particles,.ipo-root.rm .intro-rays,.ipo-root.rm .vd-rays,.ipo-root.rm .spot-rays,.ipo-root.rm .smoke,.ipo-root.rm .hcard-sparks{display:none}
@@ -1150,9 +1185,7 @@ a.btn{text-decoration:none;display:inline-flex;align-items:center}
 <div class="intro-hint">Three investors, every step explained — just keep pressing NEXT</div>
 <div class="intro-sub">
 <button class="btn btn-ghost" onClick="{{ startGame }}">Play with your own investors</button>
-<a class="btn btn-ghost" href="https://anshul-30-as.github.io/Work/guide.html" target="_blank" rel="noopener">Teacher’s Guide</a>
 <button class="btn btn-ghost" onClick="{{ openExplore }}">Explore Institutions</button>
-<button class="btn btn-ghost" onClick="{{ openReality }}">Reality Check</button>
 </div>
 </div>
 </div>
@@ -1498,12 +1531,12 @@ a.btn{text-decoration:none;display:inline-flex;align-items:center}
 </sc-if>
 <sc-if value="{{ is.board }}">
 <section class="scr board-scr {{ bd.scrCls }}" aria-label="The Royal Money Trail">
-<div class="board {{ bd.boardCls }}">
+<div class="board {{ bd.boardCls }}" style="{{ bd.style }}">
 <div class="board-inner"></div>
 <svg class="board-corner" style="left:136px;top:136px" viewBox="0 0 46 46" aria-hidden="true"><path d="M2 44 V2 H44" fill="none" stroke="#d4af37" stroke-width="2"></path><path d="M8 38 V8 H38" fill="none" stroke="#d4af37" stroke-opacity=".5" stroke-width="1"></path><path d="M2 2 L14 14" stroke="#d4af37" stroke-width="1.5"></path><circle cx="16" cy="16" r="3" fill="#e8c96a"></circle></svg>
-<svg class="board-corner" style="left:678px;top:136px;transform:scaleX(-1)" viewBox="0 0 46 46" aria-hidden="true"><path d="M2 44 V2 H44" fill="none" stroke="#d4af37" stroke-width="2"></path><path d="M8 38 V8 H38" fill="none" stroke="#d4af37" stroke-opacity=".5" stroke-width="1"></path><path d="M2 2 L14 14" stroke="#d4af37" stroke-width="1.5"></path><circle cx="16" cy="16" r="3" fill="#e8c96a"></circle></svg>
-<svg class="board-corner" style="left:136px;top:678px;transform:scaleY(-1)" viewBox="0 0 46 46" aria-hidden="true"><path d="M2 44 V2 H44" fill="none" stroke="#d4af37" stroke-width="2"></path><path d="M8 38 V8 H38" fill="none" stroke="#d4af37" stroke-opacity=".5" stroke-width="1"></path><path d="M2 2 L14 14" stroke="#d4af37" stroke-width="1.5"></path><circle cx="16" cy="16" r="3" fill="#e8c96a"></circle></svg>
-<svg class="board-corner" style="left:678px;top:678px;transform:scale(-1,-1)" viewBox="0 0 46 46" aria-hidden="true"><path d="M2 44 V2 H44" fill="none" stroke="#d4af37" stroke-width="2"></path><path d="M8 38 V8 H38" fill="none" stroke="#d4af37" stroke-opacity=".5" stroke-width="1"></path><path d="M2 2 L14 14" stroke="#d4af37" stroke-width="1.5"></path><circle cx="16" cy="16" r="3" fill="#e8c96a"></circle></svg>
+<svg class="board-corner" style="right:136px;top:136px;transform:scaleX(-1)" viewBox="0 0 46 46" aria-hidden="true"><path d="M2 44 V2 H44" fill="none" stroke="#d4af37" stroke-width="2"></path><path d="M8 38 V8 H38" fill="none" stroke="#d4af37" stroke-opacity=".5" stroke-width="1"></path><path d="M2 2 L14 14" stroke="#d4af37" stroke-width="1.5"></path><circle cx="16" cy="16" r="3" fill="#e8c96a"></circle></svg>
+<svg class="board-corner" style="left:136px;bottom:136px;transform:scaleY(-1)" viewBox="0 0 46 46" aria-hidden="true"><path d="M2 44 V2 H44" fill="none" stroke="#d4af37" stroke-width="2"></path><path d="M8 38 V8 H38" fill="none" stroke="#d4af37" stroke-opacity=".5" stroke-width="1"></path><path d="M2 2 L14 14" stroke="#d4af37" stroke-width="1.5"></path><circle cx="16" cy="16" r="3" fill="#e8c96a"></circle></svg>
+<svg class="board-corner" style="right:136px;bottom:136px;transform:scale(-1,-1)" viewBox="0 0 46 46" aria-hidden="true"><path d="M2 44 V2 H44" fill="none" stroke="#d4af37" stroke-width="2"></path><path d="M8 38 V8 H38" fill="none" stroke="#d4af37" stroke-opacity=".5" stroke-width="1"></path><path d="M2 2 L14 14" stroke="#d4af37" stroke-width="1.5"></path><circle cx="16" cy="16" r="3" fill="#e8c96a"></circle></svg>
 <sc-for list="{{ bd.tiles }}" as="t" hint-placeholder-count="16">
 <button class="tile {{ t.cls }}" style="{{ t.style }}" onClick="{{ t.open }}" aria-label="{{ t.aria }}" title="{{ t.title }}">
 <span class="tile-glow"></span>
@@ -1517,9 +1550,8 @@ a.btn{text-decoration:none;display:inline-flex;align-items:center}
 <sc-if value="{{ t.shield }}"><span class="tile-shield" aria-hidden="true"><svg viewBox="0 0 20 22"><path d="M10 1 L18 4 V10 C18 15 14 19 10 21 C6 19 2 15 2 10 V4 Z" fill="#7b45d6" stroke="#ecdfff" stroke-width="1.2"></path></svg></span></sc-if>
 </button>
 </sc-for>
-<svg class="trail-svg" viewBox="0 0 860 860" aria-hidden="true">
+<svg class="trail-svg" aria-hidden="true">
 <defs><filter id="tBlur" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="3.5"></feGaussianBlur></filter></defs>
-<path class="track" d="M146 146 H714 V714 H146 Z"></path>
 <sc-for list="{{ bd.history }}" as="h" hint-placeholder-count="0"><path class="trail-hist k-{{ h.kind }}" d="{{ h.d }}"></path></sc-for>
 <sc-for list="{{ bd.trails }}" as="tr" hint-placeholder-count="0">
 <g class="trail k-{{ tr.kind }}" key="{{ tr.id }}">
@@ -1603,6 +1635,18 @@ a.btn{text-decoration:none;display:inline-flex;align-items:center}
 </div>
 </sc-if>
 </div>
+<sc-if value="{{ bd.panelOff }}">
+<div class="strip">
+<sc-if value="{{ bd.demoNote }}"><div class="strip-note">Guided Tour · predetermined demonstration</div></sc-if>
+<button class="panel-tab" onClick="{{ bd.togglePanel }}" aria-label="Show the investors’ bank balances">
+<span class="pt-arrow" aria-hidden="true">‹</span>
+<span class="pt-faces"><sc-for list="{{ bd.pieces }}" as="p" hint-placeholder-count="3"><i style="{{ p.bg }}">{{ p.initial }}</i></sc-for></span>
+<b>Investors</b>
+<small>Show bank balances</small>
+</button>
+<button class="strip-btn" onClick="{{ ctl.replay }}" disabled="{{ ctl.noReplay }}" aria-label="Watch the current steps again"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.2 10 A5.8 5.8 0 1 0 6 5.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path><path d="M3 2.8 V7.4 H7.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>Watch again</button>
+</div>
+</sc-if>
 <aside class="side" aria-label="Live investor dashboard">
 <div class="side-head">
 <div>
@@ -1610,6 +1654,7 @@ a.btn{text-decoration:none;display:inline-flex;align-items:center}
 <div class="side-sub">{{ dash.sub }}</div>
 </div>
 <div class="ctl-row">
+<button class="btn btn-ghost btn-xs side-hide" onClick="{{ bd.togglePanel }}" aria-label="Hide the investor panel">Hide ›</button>
 <sc-if value="{{ ctl.showPause }}"><button class="icon-btn" onClick="{{ ctl.togglePause }}" aria-label="{{ ctl.pauseLabel }}" title="{{ ctl.pauseLabel }}">
 <sc-if value="{{ ctl.paused }}"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6 4 L16 10 L6 16 Z" fill="currentColor"></path></svg></sc-if>
 <sc-if value="{{ ctl.running }}"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="5" y="4" width="3.6" height="12" fill="currentColor"></rect><rect x="11.4" y="4" width="3.6" height="12" fill="currentColor"></rect></svg></sc-if>
@@ -1878,7 +1923,6 @@ a.btn{text-decoration:none;display:inline-flex;align-items:center}
 <button class="btn btn-gold btn-sm" onClick="{{ led.replayGame }}">Replay Game</button>
 <button class="btn btn-ghost" onClick="{{ led.replayTrail }}">Replay Money Trail</button>
 <button class="btn btn-ghost" onClick="{{ openExplore }}">Explore Institutions</button>
-<button class="btn btn-ghost" onClick="{{ openReality }}">Reality Check</button>
 <button class="btn btn-ghost" onClick="{{ led.history }}">Transaction History</button>
 <button class="btn btn-ghost" onClick="{{ led.menu }}">Return to Main Menu</button>
 </div>
@@ -2221,10 +2265,10 @@ a.btn{text-decoration:none;display:inline-flex;align-items:center}
 <ol class="howto-list">
 <li><b>Press the gold NEXT button</b> in the bottom-right corner to move forward. You never need to press anything else.</li>
 <li><b>Watch the board.</b> Each step shows one transfer, and NEXT lights up once it has played.<br><span class="hk k-money">Green = money</span><span class="hk k-info">Blue = information</span><span class="hk k-sec">Gold = shares</span><span class="hk k-reg">Purple = regulators</span></li>
-<li><b>Read the ledger on the right.</b> It shows each investor’s bank balance. “Blocked” money is still in the investor’s account — it is only set aside.</li>
+<li><b>Want to see the bank balances?</b> On the board, click the <b>Investors</b> tab on the right. “Blocked” money is still in the investor’s account — it is only set aside. Click <b>Hide</b> to close it again.</li>
 <li><b>Want more detail?</b> Tap any space on the board to read about that institution.</li>
 </ol>
-<p class="howto-foot">The guided tour takes about ten minutes at a comfortable pace. <a href="https://anshul-30-as.github.io/Work/guide.html" target="_blank" rel="noopener">Open the printable Teacher’s Guide</a></p>
+<p class="howto-foot">The guided tour takes about ten minutes at a comfortable pace.</p>
 </div>
 </div>
 </sc-if>
@@ -2607,22 +2651,26 @@ function simulateShares(p) { const h = HOUSE[p.house], r = Math.random();
 
 /* ---------------- Board geometry ---------------- */
 const r1 = (v) => Math.round(v * 10) / 10;
-const TILES = (() => { const t = [null], C = 130, E = 200;
-  [[1,0,0,C,C,'c'],[2,130,0,E,C,'h'],[3,330,0,E,C,'h'],[4,530,0,E,C,'h'],[5,730,0,C,C,'c'],[6,730,130,C,E,'v'],[7,730,330,C,E,'v'],[8,730,530,C,E,'v'],
-   [9,730,730,C,C,'c'],[10,530,730,E,C,'h'],[11,330,730,E,C,'h'],[12,130,730,E,C,'h'],[13,0,730,C,C,'c'],[14,0,530,C,E,'v'],[15,0,330,C,E,'v'],[16,0,130,C,E,'v']]
-   .forEach(([n,x,y,w,h,k]) => { t[n] = { n, x, y, w, h, k, cx:x + w / 2, cy:y + h / 2 }; }); return t; })();
-function ringPt(n, k) { const L = 860 - 2 * k, t = TILES[n], R = 860 - k;
-  if (n === 1) return { x:k, y:k, s:0 }; if (n === 5) return { x:R, y:k, s:L }; if (n === 9) return { x:R, y:R, s:2 * L }; if (n === 13) return { x:k, y:R, s:3 * L };
-  if (n < 5) return { x:t.cx, y:k, s:t.cx - k }; if (n < 9) return { x:R, y:t.cy, s:L + (t.cy - k) }; if (n < 13) return { x:t.cx, y:R, s:2 * L + (R - t.cx) }; return { x:k, y:t.cy, s:3 * L + (R - t.cy) }; }
-function edgePt(n) { const t = TILES[n];
-  if (n === 1) return { x:130, y:130 }; if (n === 5) return { x:730, y:130 }; if (n === 9) return { x:730, y:730 }; if (n === 13) return { x:130, y:730 };
-  if (n < 5) return { x:t.cx, y:130 }; if (n < 9) return { x:730, y:t.cy }; if (n < 13) return { x:t.cx, y:730 }; return { x:130, y:t.cy }; }
-function trailGeom(a, b, k, dir) {
-  const L = 860 - 2 * k, P = 4 * L, A = ringPt(a, k), B = ringPt(b, k), R = 860 - k;
+function mkGeo(W) { const H = 860, C = 130, Eh = (W - 2 * C) / 3, Ev = (H - 2 * C) / 3, R = W - C, B = H - C, t = [null];
+  const hx = (i) => C + i * Eh, vy = (i) => C + i * Ev;
+  [[1,0,0,C,C,'c'],[2,hx(0),0,Eh,C,'h'],[3,hx(1),0,Eh,C,'h'],[4,hx(2),0,Eh,C,'h'],[5,R,0,C,C,'c'],[6,R,vy(0),C,Ev,'v'],[7,R,vy(1),C,Ev,'v'],[8,R,vy(2),C,Ev,'v'],
+   [9,R,B,C,C,'c'],[10,hx(2),B,Eh,C,'h'],[11,hx(1),B,Eh,C,'h'],[12,hx(0),B,Eh,C,'h'],[13,0,B,C,C,'c'],[14,0,vy(2),C,Ev,'v'],[15,0,vy(1),C,Ev,'v'],[16,0,vy(0),C,Ev,'v']]
+   .forEach(([n,x,y,w,h,k]) => { t[n] = { n, x, y, w, h, k, cx:x + w / 2, cy:y + h / 2 }; });
+  return { W, H, C, T:t }; }
+const GEO = { narrow:mkGeo(860), wide:mkGeo(1300) };
+const TILES = GEO.narrow.T;
+function ringPt(G, n, k) { const W = G.W, H = G.H, Lw = W - 2 * k, Lh = H - 2 * k, t = G.T[n], Rx = W - k, Ry = H - k;
+  if (n === 1) return { x:k, y:k, s:0 }; if (n === 5) return { x:Rx, y:k, s:Lw }; if (n === 9) return { x:Rx, y:Ry, s:Lw + Lh }; if (n === 13) return { x:k, y:Ry, s:2 * Lw + Lh };
+  if (n < 5) return { x:t.cx, y:k, s:t.cx - k }; if (n < 9) return { x:Rx, y:t.cy, s:Lw + (t.cy - k) }; if (n < 13) return { x:t.cx, y:Ry, s:Lw + Lh + (Rx - t.cx) }; return { x:k, y:t.cy, s:2 * Lw + Lh + (Ry - t.cy) }; }
+function edgePt(G, n) { const t = G.T[n], C = G.C, R = G.W - C, B = G.H - C;
+  if (n === 1) return { x:C, y:C }; if (n === 5) return { x:R, y:C }; if (n === 9) return { x:R, y:B }; if (n === 13) return { x:C, y:B };
+  if (n < 5) return { x:t.cx, y:C }; if (n < 9) return { x:R, y:t.cy }; if (n < 13) return { x:t.cx, y:B }; return { x:C, y:t.cy }; }
+function trailGeom(G, a, b, k, dir) {
+  const Lw = G.W - 2 * k, Lh = G.H - 2 * k, P = 2 * Lw + 2 * Lh, A = ringPt(G, a, k), B = ringPt(G, b, k), Rx = G.W - k, Ry = G.H - k;
   const d1 = ((B.s - A.s) % P + P) % P, d2 = P - d1; if (!dir) dir = d1 <= d2 ? 1 : -1; const D = dir > 0 ? d1 : d2;
-  const corners = [{ s:0, x:k, y:k }, { s:L, x:R, y:k }, { s:2 * L, x:R, y:R }, { s:3 * L, x:k, y:R }];
+  const corners = [{ s:0, x:k, y:k }, { s:Lw, x:Rx, y:k }, { s:Lw + Lh, x:Rx, y:Ry }, { s:2 * Lw + Lh, x:k, y:Ry }];
   const mids = corners.map(c => ({ c, d: dir > 0 ? ((c.s - A.s) % P + P) % P : ((A.s - c.s) % P + P) % P })).filter(o => o.d > 0.5 && o.d < D - 0.5).sort((p, q) => p.d - q.d).map(o => o.c);
-  const raw = [edgePt(a), { x:A.x, y:A.y }].concat(mids.map(c => ({ x:c.x, y:c.y })), [{ x:B.x, y:B.y }, edgePt(b)]);
+  const raw = [edgePt(G, a), { x:A.x, y:A.y }].concat(mids.map(c => ({ x:c.x, y:c.y })), [{ x:B.x, y:B.y }, edgePt(G, b)]);
   const pts = []; raw.forEach(p => { const l = pts[pts.length - 1]; if (!l || Math.hypot(l.x - p.x, l.y - p.y) > 0.5) pts.push(p); });
   let d = 'M' + r1(pts[0].x) + ' ' + r1(pts[0].y), len = 0;
   for (let i = 1; i < pts.length; i++) { const p = pts[i], pr = pts[i - 1]; const l1 = Math.hypot(p.x - pr.x, p.y - pr.y); len += l1;
@@ -2634,9 +2682,9 @@ function trailGeom(a, b, k, dir) {
   return { d, len, arrow, sx:r1(pts[0].x), sy:r1(pts[0].y) };
 }
 const REG_SHIELDS = [
-  { id:'sebi', x:430, y:182, name:'SEBI', desc:'Issue rules (ICDR) and every securities intermediary, exchange and depository', tiles:[2,3,4,5,10,13,14,15] },
-  { id:'rbi', x:596, y:404, name:'RBI · NPCI', desc:'Banks, and the UPI payment system NPCI operates', tiles:[6,7,8,12] },
-  { id:'mca', x:266, y:404, name:'Companies Act, 2013', desc:'Prospectus rules; a separate public issue account (s.40)', tiles:[2,12,13] }
+  { id:'sebi', dx:0, y:182, name:'SEBI', desc:'Issue rules (ICDR) and every securities intermediary, exchange and depository', tiles:[2,3,4,5,10,13,14,15] },
+  { id:'rbi', dx:1, y:404, name:'RBI · NPCI', desc:'Banks, and the UPI payment system NPCI operates', tiles:[6,7,8,12] },
+  { id:'mca', dx:-1, y:404, name:'Companies Act, 2013', desc:'Prospectus rules; a separate public issue account (s.40)', tiles:[2,12,13] }
 ];
 
 /* ---------------- Royal sound engine (Web Audio, synthesised) ---------------- */
@@ -2768,7 +2816,7 @@ class Component extends DCLogic {
     if (saved.vol) this.snd.vol = { ...this.snd.vol, ...saved.vol };
     this.snd.muted = !!saved.muted;
     this.state = { phase:'launch', trans:'', scale:1, rm, rc:saved.rc || {}, src:saved.src || {}, fee:saved.fee || {}, files:{}, vol:{ ...this.snd.vol }, muted:this.snd.muted, noAudio:false, settings:false,
-      introCls:'run', introSkippable:true, introSeen:false, realityFrom:'intro', stepKey:0, autoPlay:!!saved.autoPlay, ...this.gameKeys() };
+      introCls:'run', introSkippable:true, introSeen:false, panel:false, realityFrom:'intro', stepKey:0, autoPlay:!!saved.autoPlay, ...this.gameKeys() };
     try { if (window.__ipoTest) window.__ipoTest.game = this; } catch (e) {}
   }
   gameKeys() { return { demo:false, auto:false, paused:false, count:3, players:[0,1,2,3,4].map(newPlayer), regErr:{}, exTurn:0, hover:'aureon', spot:null, br:0, brKey:0, bellNum:'', bellKey:0, bellCls:'count',
@@ -2890,9 +2938,12 @@ class Component extends DCLogic {
       if (this.isAuto()) this.autoDo(() => this.sendBids(), 3600);
     } else { this.setState(base); this.later(() => this.beginSettle(), 900); }
   }
-  mkTrail(kind, from, to, labels, dir) { const g = trailGeom(from, to, kind === 'info' ? 142 : 156, dir), id = 't' + (++this.tid);
-    const dur = Math.max(4.6, Math.min(9.5, g.len / 85)); const ls = labels && labels.length ? labels : [''];
-    return { id, kind, d:g.d, arrow:g.arrow, sx:g.sx, sy:g.sy, movers:ls.map((lb, i) => ({ kind, label:lb, key:id + 'm' + i, style:"offset-path:path('" + g.d + "');animation-duration:" + dur.toFixed(2) + 's;animation-delay:' + (i * dur / ls.length).toFixed(2) + 's' })) }; }
+  mkTrail(kind, a, b, labels, dir) { return { id:'t' + (++this.tid), kind, a, b, labels:labels || [], dir:dir || 0 }; }
+  geo() { return this.state.panel ? GEO.narrow : GEO.wide; }
+  drawTrail(G, t) { const g = trailGeom(G, t.a, t.b, t.kind === 'info' ? 142 : 156, t.dir), id = t.id;
+    const dur = Math.max(4.6, Math.min(9.5, g.len / 85)); const ls = t.labels && t.labels.length ? t.labels : [''];
+    return { id, kind:t.kind, d:g.d, arrow:g.arrow, sx:g.sx, sy:g.sy, movers:ls.map((lb, i) => ({ kind:t.kind, label:lb, key:id + 'm' + i, style:"offset-path:path('" + g.d + "');animation-duration:" + dur.toFixed(2) + 's;animation-delay:' + (i * dur / ls.length).toFixed(2) + 's' })) }; }
+  togglePanel() { this.setState({ panel:!this.state.panel }); this.sfx('cardflip'); }
   runSeq(name, make, done) { if (this.seq) this.cancel(this.seq.timer); this.lastSeq = { name, make }; this.seq = { name, steps:make(), i:-1, done:done || null, timer:null };
     if (['apply','blockReq','reveal1','settle1'].indexOf(name) >= 0) this.setState({ history:[] }); this.setState({ seqActive:true }); this.nextStep(); }
   nextStep() { const q = this.seq; if (!q) return; q.i++; if (q.i >= q.steps.length) return this.finishSeq(); const s = q.steps[q.i]; this.applyStep(s);
@@ -2900,7 +2951,7 @@ class Component extends DCLogic {
     else { q.waiting = true; q.readyAt = Date.now() + STEP_WAIT; this.setState({ stepWait:true, stepReady:false, stepN:q.i + 1, stepOf:q.steps.length }); this.later(() => { if (this.seq === q) this.setState({ stepReady:true }); }, STEP_WAIT); } }
   tapNext(force) { const q = this.seq; if (!q || !q.waiting) return; if (!force && Date.now() < q.readyAt) return; q.waiting = false; this.setState({ stepWait:false }); this.sfx('click'); this.nextStep(); }
   applyStep(s) { const st = this.state; const trails = (s.trails || []).map(t => this.mkTrail(t[0], t[1], t[2], t[3], t[4]));
-    const hist = st.history.concat(st.trails.map(t => ({ kind:t.kind, d:t.d }))).slice(-18);
+    const hist = st.history.concat(st.trails.map(t => ({ kind:t.kind, a:t.a, b:t.b, dir:t.dir }))).slice(-18);
     const prevCard = st.step && st.step.card;
     this.setState({ trails, history:hist, focus:s.focus || [], support:s.support || [], step:{ card:s.card || null, title:s.title || '', text:s.text || '', moved:s.moved || null }, stepKey:st.stepKey + 1, regAuto:!!s.reg, regNote:s.regNote || '' });
     if (s.tok) this.walkTo(s.tok);
@@ -2908,10 +2959,10 @@ class Component extends DCLogic {
     if (s.sfx) this.sfx(s.sfx); else if (trails.length) this.sfx(trails[0].kind === 'money' ? 'coins' : trails[0].kind === 'sec' ? 'credit' : 'scroll');
     if (s.commit) s.commit(); }
   finishSeq() { const q = this.seq; this.seq = null; const st = this.state;
-    this.setState({ history:st.history.concat(st.trails.map(t => ({ kind:t.kind, d:t.d }))).slice(-18), trails:[], seqActive:false, focus:[], support:[], regAuto:false, regNote:'', stepWait:false });
+    this.setState({ history:st.history.concat(st.trails.map(t => ({ kind:t.kind, a:t.a, b:t.b, dir:t.dir }))).slice(-18), trails:[], seqActive:false, focus:[], support:[], regAuto:false, regNote:'', stepWait:false });
     if (q && q.done) q.done(); }
   skipSeq() { const q = this.seq; if (!q) return; this.cancel(q.timer); const extra = [];
-    for (let i = Math.max(q.i + 1, 0); i < q.steps.length; i++) { const s = q.steps[i]; (s.trails || []).forEach(t => { const g = trailGeom(t[1], t[2], t[0] === 'info' ? 142 : 156, t[4]); extra.push({ kind:t[0], d:g.d }); }); if (s.tok) this.setState({ tok:s.tok, visited:this.addVisited(s.tok) }); if (s.commit) s.commit(); }
+    for (let i = Math.max(q.i + 1, 0); i < q.steps.length; i++) { const s = q.steps[i]; (s.trails || []).forEach(t => extra.push({ kind:t[0], a:t[1], b:t[2], dir:t[4] || 0 })); if (s.tok) this.setState({ tok:s.tok, visited:this.addVisited(s.tok) }); if (s.commit) s.commit(); }
     this.setState({ history:this.state.history.concat(extra).slice(-18) }); q.i = q.steps.length; this.finishSeq(); }
   replay() { const L = this.lastSeq; if (!L) return; const done = this.seq ? this.seq.done : null; if (this.state.paused) { this.setState({ paused:false }); this.resumeTimers(); } this.runSeq(L.name, L.make, done); }
   togglePause() { const p = !this.state.paused; this.setState({ paused:p }); if (p) this.pauseTimers(); else this.resumeTimers(); this.instPaused = false; }
@@ -3066,7 +3117,7 @@ class Component extends DCLogic {
       if (q) { if (s.autoPlay) return A('Playing by itself — press NEXT to skip ahead', () => { this.cancel(q.timer); this.nextStep(); });
         if (q.waiting && s.stepReady) return A(s.stepN >= s.stepOf ? 'Press NEXT to continue' : 'Press NEXT for the next step', () => this.tapNext(true));
         return W('Watch the board…', STEP_WAIT, 'sw' + s.stepKey); }
-      if (s.stage === 'apply') return A(this.isAuto() ? 'Press NEXT to send the bids' : 'Choose lots on the right, then press NEXT', () => this.sendBids());
+      if (s.stage === 'apply') return A(this.isAuto() ? 'Press NEXT to send the bids' : (s.panel ? 'Choose lots on the right, then press NEXT' : 'Press NEXT to send the bids'), () => this.sendBids());
       if (s.stage === 'done') return A('Press NEXT to see the results', () => this.openFinal());
       return W('Watch the board…'); }
     return null; }
@@ -3100,7 +3151,7 @@ class Component extends DCLogic {
       intro:{ cls:s.introCls, skippable:s.introSkippable },
       vol:{ master:s.vol.master, music:s.vol.music, sfx:s.vol.sfx, onMaster:this.hk('vm', e => this.setVol('master', e)), onMusic:this.hk('vmu', e => this.setVol('music', e)), onSfx:this.hk('vs', e => this.setVol('sfx', e)) },
       chrome:{ left:['register','exchange','briefing','verdict','ledger','reality'].indexOf(ph) >= 0, chapter:ch != null ? (ph === 'reality' ? 'Reality Check' : 'Chapter ' + (ch + 1) + ' · ' + CHAPTERS[ch]) : '', dots:CHAPTERS.map((c, i) => i < ch ? 'done' : i === ch ? 'now' : ''),
-        pillLeft:s.demo && ['register','exchange','briefing','verdict','ledger','reality'].indexOf(ph) >= 0, noPill:!s.demo, pillRight:s.demo && (is.board || is.bell),
+        pillLeft:s.demo && ['register','exchange','briefing','verdict','ledger','reality'].indexOf(ph) >= 0, noPill:!s.demo, pillRight:s.demo && ((is.board && s.panel) || is.bell),
         right:!is.launch, demoCtl:autoMode && !is.intro && !is.launch, menu:!is.intro && !is.launch },
       ctl:{ paused:s.paused, running:!s.paused, pauseLabel:s.paused ? 'Resume' : 'Pause', togglePause:B('togglePause'), replay:B('replay'), skip:this.hk('skipAny', () => { if (this.seq) this.skipSeq(); else if (this.state.ov.vault) this.vaultSkip(); }),
         noPause:false, showPause:!!s.autoPlay && (s.seqActive || !!ov.vault), noReplay:!this.lastSeq, noSkip:!(s.seqActive || (ov.vault && !ov.vault.done)), reg:B('toggleReg') },
@@ -3118,7 +3169,7 @@ class Component extends DCLogic {
     if (is.reality) vm.rc = this.vmReality();
     Object.assign(vm.ov, this.vmOverlays());
     const na = (s.portrait && !s.rotateOk) ? null : this.nextAction();
-    vm.dock = na ? { hint:na.hint, act:B('advance'), dis:!!na.dis, aria:'Next. ' + na.hint, cls:(na.dis ? (na.wait ? 'is-wait' : 'is-off') : 'is-ready') + (s.phase === 'exchange' ? ' stack' : ''), barStyle:na.wait ? 'animation-duration:' + na.wait + 'ms' : '', barKey:'w' + (na.waitKey || 'x') } : null;
+    vm.dock = na ? { hint:na.hint, act:B('advance'), dis:!!na.dis, aria:'Next. ' + na.hint, cls:(na.dis ? (na.wait ? 'is-wait' : 'is-off') : 'is-ready') + (s.phase === 'exchange' ? ' stack' : s.phase === 'board' && !s.panel ? ' stack narrow' : ''), barStyle:na.wait ? 'animation-duration:' + na.wait + 'ms' : '', barKey:'w' + (na.waitKey || 'x') } : null;
     return vm;
   }
   vmRegister() { const s = this.state, act = this.active();
@@ -3165,18 +3216,21 @@ class Component extends DCLogic {
       return null; };
     const regTiles = {}; if (regOn) REG_SHIELDS.forEach(r => r.tiles.forEach(t => { regTiles[t] = true; }));
     const busy = s.focus.length > 0;
-    const tiles = []; for (let n = 1; n <= 16; n++) { const key = SPACE_KEYS[n - 1], inst = INST[key], t = TILES[n], bd = badge(n);
+    const G = this.geo(), wide = !s.panel;
+    const tiles = []; for (let n = 1; n <= 16; n++) { const key = SPACE_KEYS[n - 1], inst = INST[key], t = G.T[n], bd = badge(n);
       const cls = ['s-' + t.k, s.focus.indexOf(n) >= 0 ? 'active' : '', s.support.indexOf(n) >= 0 ? 'support' : '', busy && s.focus.indexOf(n) < 0 && s.support.indexOf(n) < 0 && !regOn ? 'dim' : '', s.visited.indexOf(n) >= 0 ? 'visited' : '', regTiles[n] ? 'reg' : ''].join(' ');
       tiles.push({ n, cls, style:'left:' + (t.x + 2) + 'px;top:' + (t.y + 2) + 'px;width:' + (t.w - 4) + 'px;height:' + (t.h - 4) + 'px;--tc:' + inst.tc, icon:inst.icon, name:inst.name, royal:inst.royal,
         badge:bd ? bd[0] : '', badgeCls:bd ? bd[1] : '', shield:!!regTiles[n], aria:'Space ' + n + ': ' + inst.name + ' — open details', title:inst.name + ' · ' + inst.royal, open:this.hk('tile' + n, () => this.openInst(key)) }); }
-    const movers = []; s.trails.forEach(tr => tr.movers.forEach(m => movers.push({ ...m, isMoney:m.kind === 'money', isInfo:m.kind === 'info', isSec:m.kind === 'sec', isReg:m.kind === 'reg' })));
-    const pieces = act.map((p, i) => ({ token:p.token, initial:(p.name || '?').charAt(0).toUpperCase(), style:this.pieceStyle(s.tok, i, act.length, PCOL[i % 5]) }));
-    const regLines = []; if (regOn) REG_SHIELDS.forEach(r => r.tiles.forEach(n => { const e = edgePt(n); regLines.push({ d:'M' + r.x + ' ' + (r.y + 25) + ' L' + e.x + ' ' + e.y }); }));
+    const trails = s.trails.map(t => this.drawTrail(G, t)), history = s.history.filter(h => h.a).map(h => ({ kind:h.kind, d:trailGeom(G, h.a, h.b, h.kind === 'info' ? 142 : 156, h.dir).d }));
+    const movers = []; trails.forEach(tr => tr.movers.forEach(m => movers.push({ ...m, isMoney:m.kind === 'money', isInfo:m.kind === 'info', isSec:m.kind === 'sec', isReg:m.kind === 'reg' })));
+    const pieces = act.map((p, i) => ({ token:p.token, initial:(p.name || '?').charAt(0).toUpperCase(), style:this.pieceStyle(G, s.tok, i, act.length, PCOL[i % 5]), bg:'background:' + PCOL[i % 5] }));
+    const off = 0.28 * (G.W - 260), shields = REG_SHIELDS.map(r => ({ ...r, x:G.W / 2 + r.dx * off }));
+    const regLines = []; if (regOn) shields.forEach(r => r.tiles.forEach(n => { const e = edgePt(G, n); regLines.push({ d:'M' + r.x + ' ' + (r.y + 25) + ' L' + e.x + ' ' + e.y }); }));
     const allConf = act.every(p => p.status === 'confirmed');
     const A = (title, text, btn, note) => ({ title, text, btn, note });
     let a;
     switch (stage) {
-      case 'apply': a = this.isAuto() ? A('Send the bids', 'Each investor applies for shares in one company. Every bank balance on the right starts at ₹1,00,000.', null, 'No money moves at this stage.') : A('Choose how many lots', 'Use − and + on the right to set the lots for each investor. Amount = issue price × shares per lot × lots.', null, 'No money moves at this stage.'); break;
+      case 'apply': a = this.isAuto() ? A('Send the bids', 'Each investor applies for shares in one company. Every bank balance on the right starts at ₹1,00,000.', null, 'No money moves at this stage.') : A('Choose how many lots', s.panel ? 'Use − and + on the right to set the lots for each investor. Amount = issue price × shares per lot × lots.' : 'Each investor applies for 2 lots. To change that, open the Investors tab on the right and use − and +.', null, 'No money moves at this stage.'); break;
       case 'applyDone': a = A('Applications submitted', 'Every bid is recorded on the exchange’s bidding platform — and not a single rupee has left any bank account.', { label:'Begin Action 2 · Block', act:this.b('beginBlock'), dis:false }, 'Next: authorise UPI mandates and block funds.'); break;
       case 'mandate': a = A('Approve the UPI requests', 'Each investor’s phone shows a request to block — not pay — the application amount.', null, ''); break;
       case 'blockDone': a = A('Funds blocked, not debited', 'Each application amount is reserved inside its investor’s own bank account. Total balances are unchanged; available balances are lower.', { label:'Begin Action 3 · Reveal', act:this.b('beginReveal'), dis:false }, 'Next: the issue closes and the registrar takes over.'); break;
@@ -3197,12 +3251,13 @@ class Component extends DCLogic {
     const trk = [['Apply','Send the bids'],['Block','Set money aside'],['Reveal','Allot shares'],['Complete','Pay & own']].map((t, i) => ({ n:i + 1, label:t[0], desc:t[1], cls:i + 1 < actionN || (i + 1 === actionN && stage === 'done') ? 'done' : i + 1 === actionN ? 'now' : '' }));
     const subs = { apply:'Each investor starts with ₹1,00,000', mandate:'Waiting for UPI approval', done:'Journey complete — balances are final' };
     const cards = act.map(p => this.vmDashCard(p, stage));
-    return { bd:{ scrCls:s.boardEnter ? 'enter' : '', boardCls:regOn ? 'reg-on' : '', tiles, history:s.history, trails:s.trails, movers, pieces, regLines, regOn,
-        regShields:REG_SHIELDS.map(r => ({ name:r.name, desc:r.desc, style:'left:' + r.x + 'px;top:' + r.y + 'px' })), regNote:s.regNote || 'Regulators oversee every step — they never receive the investors’ application money.' },
+    return { bd:{ scrCls:(s.boardEnter ? 'enter ' : '') + (wide ? 'panel-off' : 'panel-on'), boardCls:regOn ? 'reg-on' : '', style:'width:' + G.W + 'px', tiles, history, trails, movers, pieces, regLines, regOn,
+        panelOff:wide, togglePanel:this.b('togglePanel'), demoNote:wide && s.demo,
+        regShields:shields.map(r => ({ name:r.name, desc:r.desc, style:'left:' + Math.round(r.x) + 'px;top:' + r.y + 'px' })), regNote:s.regNote || 'Regulators oversee every step — they never receive the investors’ application money.' },
       cp, dash:{ sub:subs[stage] || 'Bank balances update as money moves', tracker:trk, cards } }; }
-  pieceStyle(n, i, c, col) { const t = TILES[n], sp = 36, span = (c - 1) * sp; let x, y;
-    if (n === 1) { x = 134 + i * sp; y = 98; } else if (n === 5) { x = 674 - span + i * sp; y = 98; } else if (n === 9) { x = 674 - span + i * sp; y = 680; } else if (n === 13) { x = 134 + i * sp; y = 680; }
-    else if (n < 5) { x = t.cx - 26 - span / 2 + i * sp; y = 98; } else if (n < 9) { x = 680; y = t.cy - 31 - span / 2 + i * sp; } else if (n < 13) { x = t.cx - 26 - span / 2 + i * sp; y = 680; } else { x = 128; y = t.cy - 31 - span / 2 + i * sp; }
+  pieceStyle(G, n, i, c, col) { const t = G.T[n], sp = 36, span = (c - 1) * sp, W = G.W, H = G.H; let x, y;
+    if (n === 1) { x = 134 + i * sp; y = 98; } else if (n === 5) { x = W - 186 - span + i * sp; y = 98; } else if (n === 9) { x = W - 186 - span + i * sp; y = H - 180; } else if (n === 13) { x = 134 + i * sp; y = H - 180; }
+    else if (n < 5) { x = t.cx - 26 - span / 2 + i * sp; y = 98; } else if (n < 9) { x = W - 180; y = t.cy - 31 - span / 2 + i * sp; } else if (n < 13) { x = t.cx - 26 - span / 2 + i * sp; y = H - 180; } else { x = 128; y = t.cy - 31 - span / 2 + i * sp; }
     return 'left:' + Math.round(x) + 'px;top:' + Math.round(y) + 'px;z-index:' + (12 + i) + ';--pc:' + col; }
   vmDashCard(p, stage) { const s = this.state, h = HOUSE[p.house] || HOUSES[0], st = this.statusOf(p), si = sIdx(p.status), open = !!s.open[p.id];
     const showLots = stage === 'apply' && si <= 1 && !this.isAuto(), showMandate = stage === 'mandate' && si >= 2 && si <= 3, showBal = !showLots && !showMandate;
